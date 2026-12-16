@@ -83,8 +83,8 @@ window.PORTFOLIO_PROJECTS = {
     "description": "The Organizational Wiki Platform turns source documents into structured, editable wiki pages. Reviewers can compare the generated sections with the original document, make corrections, and publish an approved version for search.\n\n1. Document Scanner: Extracts text with OCR and identifies layout regions such as tables, figures, stamps, and signatures. It preserves page order and produces a unified layout for the next stage.\n\n2. Wiki Sectioner (Template Maker): Reconstructs the extracted text and page elements as ordered wiki sections, ready for editorial review. It can also export the structured result as Markdown or DOCX.\n\n3. Document Linker: Chunks and indexes published wiki versions, then uses BGE-M3 embeddings, Qdrant hybrid search, and reranking to find relevant sections. Draft edits stay out of the published search index.",
     "date": "Selected work",
     "images": [
-      "assets/img/portfolio/wiki_screen.png",
-      "assets/img/portfolio/5_preview_editing.png"
+      "assets/img/portfolio/document-intelligence/dashboard.png",
+      "assets/img/portfolio/document-intelligence/editor-preview.png"
     ],
     "tags": [
       "Document Scanner",
