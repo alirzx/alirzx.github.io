@@ -10,31 +10,44 @@
 # Font & Color Variables
 # Help: https://bootstrapmade.com/color-system/
 --------------------------------------------------------------*/
-/* Fonts */
-/* Font variables */
+/* Roboto for reading and controls; Georgia for academic headings. */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/roboto-latin-ext-400-700.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/roboto-latin-400-700.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
-  --default-font: "Merriweather", serif;  /* body text */
-  --heading-font: "Merriweather", serif;  /* headings */
-  --nav-font: "Roboto", sans-serif;       /* nav/menu */
+  --default-font: "Roboto", system-ui, sans-serif;
+  --heading-font: Georgia, "Times New Roman", serif;
+  --nav-font: var(--default-font);
 }
 
-/* Font weights for hierarchy */
 h1, h2, h3 {
-  font-family: var(--heading-font);
-  font-weight: 700; /* bold for headings */
-}
-
-p, li, span {
-  font-family: var(--default-font);
-  font-weight: 400; /* normal for body */
+  font-weight: 700;
 }
 
 strong {
-  font-family: var(--default-font);
-  font-weight: 600; /* slightly bold for highlights */
+  font-weight: 600;
 }
 
-
+button, input, optgroup, select, textarea {
+  font-family: inherit;
+}
 
 /* Global Colors */
 :root {
@@ -566,6 +579,7 @@ section,
 }
 
 .section-title h2 {
+  font-family: var(--default-font);
   font-size: 14px;
   font-weight: 500;
   padding: 0;
@@ -680,6 +694,12 @@ section,
   font-size: 24px;
 }
 
+.about-page .about .content p {
+  max-inline-size: 70ch;
+  font-size: clamp(1rem, 0.96rem + 0.24vw, 1.0625rem);
+  line-height: 1.65;
+}
+
 .about .content ul {
   list-style: none;
   padding: 0;
@@ -751,25 +771,28 @@ section,
 # Skills Section
 --------------------------------------------------------------*/
 .skills .progress {
-  height: 60px;
+  min-height: 60px;
+  height: auto;
   display: block;
   background: none;
   border-radius: 0;
 }
 
 .skills .progress .skill {
-  color: var(--heading-color);
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  color: var(--default-color);
   padding: 0;
-  margin: 0 0 6px 0;
-  text-transform: uppercase;
-  display: block;
-  font-weight: 600;
-  font-family: var(--heading-font);
+  margin: 0 0 6px;
+  font: 600 0.85rem/1.35 var(--default-font);
+  text-transform: none;
 }
 
 .skills .progress .skill .val {
-  float: right;
+  margin-inline-start: auto;
   font-style: normal;
+  white-space: nowrap;
 }
 
 .skills .progress-bar-wrap {
