@@ -40,138 +40,233 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
   <style>
+    .index-page {
+      --home-ink: #f2f7f5;
+      --home-mint: #8ef0c2;
+      --home-mint-hover: #b6f8d8;
+      --home-header: #101820;
+      --home-hover: #22333d;
+    }
 
-/* ==========================
-   HERO TEXT & VIDEO POSITIONING
-========================== */
+    .index-page .header {
+      color: var(--home-ink);
+      background: var(--home-header);
+      border-bottom: 1px solid #3c555f;
+      padding: 0.6rem 0;
+    }
 
-/* Base hero wrapper */
-#hero {
-  position: relative;
-  width: 100%;
-  height: 100vh;
-  overflow: hidden;
-}
+    .index-page .header .home-brand {
+      color: var(--home-ink);
+      font-size: clamp(0.95rem, 2vw, 1.15rem);
+      font-weight: 700;
+      padding: 0.5rem 0.25rem;
+      white-space: nowrap;
+    }
 
-/* Common video base (desktop/tablet/mobile) */
-.hero-video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
+    .index-page .navmenu > ul > li > a {
+      color: var(--home-ink);
+      font-weight: 600;
+      min-height: 44px;
+      padding: 0.55rem 0.85rem;
+      border: 1px solid transparent;
+      border-radius: 0.65rem;
+    }
 
-/* Blurred background (subtle) */
-.hero-video-bg {
-  object-fit: cover;
-  filter: blur(1px);          /* 🔧 Less blur for background sides */
-  transform: scale(1.0);      /* 🔧 Controls spread of blurred video */
-  opacity: 0.45;              /* 🔧 Visibility of background layer */
-  z-index: 0;
-}
+    .index-page .navmenu > ul > li > a::before {
+      content: none;
+    }
 
-/* Main sharp video (center focus) */
-.hero-video-main {
-  object-fit: contain;
-  object-position: center;
-  transform: scale(1.25);     /* 🔧 Adjust center prominence: increase = bigger center */
-  z-index: 1;
-}
+    .index-page .navmenu > ul > li > a:hover {
+      color: var(--home-ink);
+      background: var(--home-hover);
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
 
-/* Overlay for contrast */
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.35);
-  z-index: 2;
-}
+    .index-page .navmenu > ul > li > a[aria-current="page"] {
+      color: var(--home-mint);
+      background: #19332f;
+      border-color: var(--home-mint);
+      font-weight: 700;
+    }
 
-/* ==========================
-   HERO TEXT POSITIONING
-========================== */
+    .index-page .header a:focus-visible,
+    .index-page .header button:focus-visible,
+    .index-page .hero-action:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 3px;
+    }
 
-/* Desktop base positioning */
-.index-page .hero-text {
-  position: absolute;         /* 🔧 Anchor text to hero section */
-  top: 10%;                   /* 🔧 Vertical position (desktop) */
-  left: 0.001%;                   /* 🔧 Horizontal position (desktop) */
-  transform: none;            /* 🔧 Reset old translate hacks */
-  z-index: 3;                 /* Layer above video and overlay */
-}
+    .index-page .home-menu-toggle {
+      color: var(--home-ink);
+      display: inline-grid;
+      place-items: center;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0.3rem;
+      margin-right: 0;
+      border: 1px solid #8a9da7;
+      border-radius: 0.65rem;
+      background: var(--home-header);
+      line-height: 1;
+    }
 
-/* Desktop text size */
-.index-page .hero-text h2 {
-  font-size: 2.5rem;          /* 🔧 Name font size */
-}
-.index-page .hero-text p {
-  font-size: 0.9rem;          /* 🔧 Subtitle font size */
-}
+    .index-page .home-menu-toggle:hover {
+      background: var(--home-hover);
+    }
 
-.index-page .hero-role {
-  min-height: 2.8em;
-  line-height: 1.4;
-}
+    @media (min-width: 1200px) {
+      .index-page .navmenu > ul {
+        gap: 0.25rem;
+      }
+      .index-page .navmenu > ul > li {
+        padding: 0;
+      }
+    }
 
-@media (prefers-reduced-motion: reduce) {
-  .index-page .hero-video {
-    display: none;
-  }
-}
+    @media (max-width: 1199.98px) {
+      .index-page .navmenu > ul {
+        background: var(--home-header);
+        border-color: #3c555f;
+        padding: 0.75rem;
+      }
+      .index-page .navmenu > ul > li + li {
+        margin-top: 0.25rem;
+      }
+    }
 
-/* Tablet adjustments */
-@media (max-width: 992px) {
-  .index-page .hero-text {
-    top: 13%;                 /* 🔧 Move slightly down on tablet */
-    left: 6%;                 /* 🔧 Shift slightly left on tablet */
-  }
+    .index-page #hero {
+      position: relative;
+      display: block;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: clamp(6.7rem, 16vh, 10.5rem) 0 3rem;
+      isolation: isolate;
+      overflow: hidden;
+      background: var(--home-header);
+    }
 
-  .index-page .hero-text h2 {
-    font-size: 3.1rem;        /* 🔧 Slightly bigger on tablet */
-  }
+    .index-page .hero .hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
 
-  .index-page .hero-text p {
-    font-size: 1.8rem;
-  }
-}
+    .index-page .hero .hero-video-bg {
+      object-fit: cover;
+      filter: blur(1px);
+      opacity: 0.45;
+      z-index: 0;
+    }
 
-/* Mobile adjustments */
-@media (max-width: 576px) {
-  .index-page .hero-text {
-    top: 10%;                 /* 🔧 Move down on mobile */
-    left: 7%;
-    right: 0;
-    width: auto;
-  }
+    .index-page .hero .hero-video-main {
+      object-fit: contain;
+      object-position: center;
+      transform: scale(1.25);
+      z-index: 1;
+    }
 
-  .index-page .hero-text h2 {
-    font-size: 1.5rem;        /* 🔧 Smaller name for small screens */
-  }
+    .index-page .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.23);
+      z-index: 2;
+      pointer-events: none;
+    }
 
-  .index-page .hero-text p {
-    font-size: 0.7rem;
-  }
-}
+    .index-page .hero .hero-text {
+      position: relative;
+      z-index: 3;
+    }
 
-/* ==========================
-   FLEXBOX TEMPLATE OVERRIDE
-========================== */
+    .index-page .hero-panel {
+      max-width: 40rem;
+      padding: clamp(1.15rem, 4vw, 2.5rem);
+      color: var(--home-ink);
+      background: rgba(12, 20, 28, 0.96);
+      border: 1px solid #3c555f;
+      border-radius: 1.1rem;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+    }
 
-/* Stop template from vertically centering hero text */
-.index-page #hero {
-  display: block !important;
-}
+    .index-page .hero-panel h1 {
+      margin: 0;
+      color: var(--home-ink);
+      font-size: clamp(1.9rem, 4.7vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.12;
+    }
 
-/* ==========================
-   NOTES:
-- Adjust "top" to move text up/down.
-- Adjust "left" to move text left/right.
-- Adjust "transform: scale()" in .hero-video-main to tune center dominance of video.
-- Blurred background: filter and opacity tune background visibility.
-- Video is now enabled on all devices; remove previous mobile display:none hack.
-========================== */
+    .index-page .hero .hero-role {
+      min-height: 2.8em;
+      margin: 0.75rem 0 0;
+      color: var(--home-ink);
+      font-size: clamp(1.05rem, 2.4vw, 1.38rem);
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+    }
 
+    .index-page .hero .hero-role span {
+      border-bottom: 0;
+      letter-spacing: normal;
+    }
 
-</style>
+    .index-page .hero .hero-role .typed-cursor {
+      color: var(--home-mint);
+    }
+
+    .index-page .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.2rem;
+    }
+
+    .index-page .hero-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.6rem 1rem;
+      border: 1px solid #8a9da7;
+      border-radius: 0.65rem;
+      color: var(--home-ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .index-page .hero-action:hover {
+      background: var(--home-hover);
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
+
+    .index-page .hero-action-primary {
+      color: #0c2118;
+      background: var(--home-mint);
+      border-color: var(--home-mint);
+    }
+
+    .index-page .hero-action-primary:hover {
+      color: #0c2118;
+      background: var(--home-mint-hover);
+      border-color: var(--home-mint-hover);
+    }
+
+    @media (max-width: 420px) {
+      .index-page .hero .hero-role {
+        min-height: 4.2em;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .index-page .hero .hero-video {
+        display: none;
+      }
+    }
+  </style>
 </head>
 
 
@@ -180,13 +275,11 @@
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
-      <a href="index.html" class="logo d-flex align-items-center">
-        <h1 class="sitename"></h1>
-      </a>
+      <a href="index.html" class="home-brand">Alireza Hashemi</a>
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html" class="active">Home</a></li>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <ul id="home-navigation-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
           <li><a href="about.html">About Me</a></li>
           <li><a href="resume.html">Resume</a></li>
           <li><a href="services.html">Publications</a></li>
@@ -194,7 +287,8 @@
           <li><a href="Awards.html">Honors & Awards</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        <button type="button" class="mobile-nav-toggle home-menu-toggle d-xl-none bi bi-list"
+          aria-label="Toggle navigation" aria-controls="home-navigation-links" aria-expanded="false"></button>
       </nav>
 
     </div>
@@ -218,24 +312,21 @@
       <!-- Overlay -->
       <div class="hero-overlay"></div>
 
-      <!-- Text Content (UNCHANGED POSITION) -->
-      <div class="container hero-text" data-aos="zoom-out" data-aos-delay="300">
-        <h2>Alireza Hashemi</h2>
-        <p class="hero-role">
-          <span class="visually-hidden">Applied AI and Machine Learning Engineer</span>
-          <span aria-hidden="true">I'm <span class="typed"
-            data-typed-items="an Applied AI &amp; Machine Learning Engineer|an Agentic AI &amp; Knowledge Graph Engineer|a Computer Vision &amp; Medical Imaging Engineer|a Researcher in EEG &amp; Brain–Computer Interfaces"
-            data-typed-separator="|">an Applied AI &amp; Machine Learning Engineer</span></span>
-        </p>
+      <div class="container hero-text">
+        <div class="hero-panel">
+          <h1>Alireza Hashemi</h1>
+          <p class="hero-role">
+            <span class="visually-hidden">Applied AI and Machine Learning Engineer</span>
+            <span aria-hidden="true">I'm <span class="typed"
+              data-typed-items="an Applied AI &amp; Machine Learning Engineer|an Agentic AI &amp; Knowledge Graph Engineer|a Computer Vision &amp; Medical Imaging Engineer|a Researcher in EEG &amp; Brain–Computer Interfaces"
+              data-typed-separator="|">an Applied AI &amp; Machine Learning Engineer</span></span>
+          </p>
+          <div class="hero-actions">
+            <a class="hero-action hero-action-primary" href="portfolio.html">View Projects</a>
+            <a class="hero-action" href="resume.html">Résumé</a>
+          </div>
+        </div>
       </div>
-
-      <!--
-      <img src="assets/img/neuron.jpg" alt="" data-aos="fade-in">
-      <div class="container hero-text" data-aos="zoom-out" data-aos-delay="300" style="margin-top: -550px;">
-        <h2>Alireza Hashemi</h2>
-        <p>I'm <span class="typed"></span><span class="typed-cursor typed-cursor--blink"></span></p>
-      </div>
-      -->
 
     </section><!-- /Hero Section -->
 
@@ -288,7 +379,23 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js?v=portfolio-refresh-20261216"></script>
+  <script src="assets/js/main.js?v=5621b7b"></script>
+  <script>
+    (() => {
+      const toggle = document.querySelector('.home-menu-toggle');
+      const body = document.body;
+      const isOpen = () => body.classList.contains('mobile-nav-active');
+      const syncToggle = () => toggle.setAttribute('aria-expanded', String(isOpen()));
+      new MutationObserver(syncToggle).observe(body, { attributes: true, attributeFilter: ['class'] });
+      syncToggle();
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && isOpen()) {
+          toggle.click();
+          toggle.focus();
+        }
+      });
+    })();
+  </script>
 
 </body>
 
