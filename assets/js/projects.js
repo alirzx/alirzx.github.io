@@ -47,7 +47,12 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Temporal and bitemporal knowledge engineering",
     "description": "A standalone time-aware knowledge platform for security observations, entities and relationships. Work includes ontology design, durable entity resolution, alias history, temporal retrieval, provenance, semantic and hybrid search, reranking and bounded graph navigation. Agent tools expose entity context and historical evidence via MCP-oriented interfaces. The architecture uses Rust, PostgreSQL and vector retrieval.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/temporal-graph/graph-workspace.png"
+    ],
+    "imageAlt": [
+      "Soorin Temporal Knowledge Graph workspace showing connected security entities and a timeline"
+    ],
     "tags": [
       "Rust",
       "PostgreSQL",
