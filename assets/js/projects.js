@@ -71,7 +71,7 @@ window.PORTFOLIO_PROJECTS = {
     "urlLabel": "GitHub repository"
   },
   "document-intelligence": {
-    "title": "Organizational Wiki & Document Intelligence",
+    "title": "Organizational Wiki Platform",
     "category": "Knowledge Systems · NLP & Document AI · Agentic AI & LLMs",
     "cats": [
       "knowledge",
@@ -79,14 +79,18 @@ window.PORTFOLIO_PROJECTS = {
       "agent",
       "featured"
     ],
-    "task": "Enterprise document knowledge acquisition and retrieval",
-    "description": "An enterprise knowledge intelligence project combining document scanning, layout and structured extraction, intelligent templates, semantic document linking and crawling. The modular architecture supports Persian document processing and retrieval workflows, with document provenance and reusable knowledge assets as design goals.",
+    "task": "From source documents to an editable, searchable organizational wiki",
+    "description": "The Organizational Wiki Platform turns source documents into structured, editable wiki pages. Reviewers can compare the generated sections with the original document, make corrections, and publish an approved version for search.\n\n1. Document Scanner: Extracts text with OCR and identifies layout regions such as tables, figures, stamps, and signatures. It preserves page order and produces a unified layout for the next stage.\n\n2. Wiki Sectioner (Template Maker): Reconstructs the extracted text and page elements as ordered wiki sections, ready for editorial review. It can also export the structured result as Markdown or DOCX.\n\n3. Document Linker: Chunks and indexes published wiki versions, then uses BGE-M3 embeddings, Qdrant hybrid search, and reranking to find relevant sections. Draft edits stay out of the published search index.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/wiki_screen.png",
+      "assets/img/portfolio/5_preview_editing.png"
+    ],
     "tags": [
-      "OCR",
-      "Document intelligence",
-      "Semantic retrieval"
+      "Document Scanner",
+      "Wiki Sectioner",
+      "Document Linker",
+      "Hybrid Search"
     ],
     "organization": "Enterprise AI",
     "links": [
@@ -108,7 +112,11 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/organizational-wiki-intelligence-doc-scanner",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Organizational Wiki Platform dashboard",
+      "Wiki editor with a source PDF preview and structured sections side by side"
+    ]
   },
   "persian-stt": {
     "title": "Soorin Persian Speech Recognition",
