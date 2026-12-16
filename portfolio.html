@@ -223,7 +223,8 @@
       background: #e0efe6;
       font-size: 0.78rem;
     }
-  </style>
+  .project-cover{height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#e0efe6;color:#173c2b;text-align:center;padding:20px}.project-cover i{font-size:3rem}.project-cover span{font-weight:600}.portfolio-page .portfolio-info{overflow-wrap:anywhere}.portfolio-page .portfolio-info .details-link{display:inline-flex;gap:.35rem}
+</style>
 </head>
 
 <body class="portfolio-page">
@@ -277,802 +278,87 @@
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio section" style="padding-top:100px;">
       <div class="container">
-        <ul class="portfolio-filters" aria-label="Project categories">
-          <li><button type="button" data-filter="*" aria-pressed="true" aria-controls="portfolio-container">All</button></li>
-          <li><button type="button" data-filter=".filter-app" aria-pressed="false" aria-controls="portfolio-container">ML</button></li>
-          <li><button type="button" data-filter=".filter-product" aria-pressed="false" aria-controls="portfolio-container">Computer Vision</button></li>
-          <li><button type="button" data-filter=".filter-branding" aria-pressed="false" aria-controls="portfolio-container">Medical Imaging</button></li>
-          <li><button type="button" data-filter=".filter-books" aria-pressed="false" aria-controls="portfolio-container">Biomedical Signals</button></li>
-          <li><button type="button" data-filter=".filter-nlp" aria-pressed="false" aria-controls="portfolio-container">Natural Language Processing</button></li>
-          <li><button type="button" data-filter=".filter-ai-systems" aria-pressed="false" aria-controls="portfolio-container">AI Systems</button></li>
-        </ul>
-        <p id="project-count" class="text-center" role="status">42 projects</p>
+        <ul class="portfolio-filters" aria-label="Project categories"><li><button type="button" data-filter="*" aria-pressed="true" aria-controls="portfolio-container">All Projects</button></li>
+<li><button type="button" data-filter=".filter-featured" aria-pressed="false" aria-controls="portfolio-container">Featured</button></li>
+<li><button type="button" data-filter=".filter-agent" aria-pressed="false" aria-controls="portfolio-container">Agentic AI &amp; LLMs</button></li>
+<li><button type="button" data-filter=".filter-knowledge" aria-pressed="false" aria-controls="portfolio-container">Knowledge Systems</button></li>
+<li><button type="button" data-filter=".filter-cyber" aria-pressed="false" aria-controls="portfolio-container">Cybersecurity AI</button></li>
+<li><button type="button" data-filter=".filter-ml" aria-pressed="false" aria-controls="portfolio-container">Machine Learning</button></li>
+<li><button type="button" data-filter=".filter-cv" aria-pressed="false" aria-controls="portfolio-container">Computer Vision</button></li>
+<li><button type="button" data-filter=".filter-medical" aria-pressed="false" aria-controls="portfolio-container">Medical AI</button></li>
+<li><button type="button" data-filter=".filter-bio" aria-pressed="false" aria-controls="portfolio-container">Biomedical Signals</button></li>
+<li><button type="button" data-filter=".filter-nlp" aria-pressed="false" aria-controls="portfolio-container">NLP &amp; Document AI</button></li>
+<li><button type="button" data-filter=".filter-speech" aria-pressed="false" aria-controls="portfolio-container">Speech &amp; Audio</button></li>
+<li><button type="button" data-filter=".filter-gen" aria-pressed="false" aria-controls="portfolio-container">Generative AI</button></li>
+<li><button type="button" data-filter=".filter-infra" aria-pressed="false" aria-controls="portfolio-container">AI Infrastructure</button></li></ul><div class="mx-auto mb-3" style="max-width:480px"><label for="project-search" class="form-label">Search projects</label><input id="project-search" type="search" class="form-control" placeholder="Title, technology or domain"></div>
+        <p id="project-count" class="text-center" role="status">64 projects</p>
 
         <div class="row gy-4" id="portfolio-container">
-            <!-- Existing Project: Sport100 (Moved to Computer Vision) -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/rexomni_pic.png" class="img-fluid" alt="Multi task Auto annotations and labeling platform"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p>Multimodal object detection and visual grounding</p>
-                  
-                  <div class="project-tags">
-                    <span class="tag">Multi-Modal-modality</span>
-                    <span class="tag">Vision-Language-Models</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">ComputerVision</span>
-                  </div>
-                  <a href="assets/img/portfolio/rexomni_pic.png" title="Multimodal object detection and visual grounding"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=cv12" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding filter-ai-systems">
-              <div class="portfolio-content h-100">
-                <img loading="lazy" src="assets/img/portfolio/brain tumor.png" class="img-fluid" alt="Emergency neuroradiology triage project">
-                <div class="portfolio-info">
-                  <h4>Medical AI System</h4>
-                  <p>PixCell: emergency brain CT triage with interpretable intermediate clinical targets</p>
-                  <div class="project-tags">
-                    <span class="tag">Brain CT</span>
-                    <span class="tag">Triage</span>
-                    <span class="tag">Clinical AI</span>
-                  </div>
-                  <a href="assets/img/portfolio/brain tumor.png" title="PixCell brain CT triage system" data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Preview image"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=system1" title="More Details" class="details-link" aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-ai-systems filter-app">
-              <div class="portfolio-content h-100">
-                <img loading="lazy" src="assets/img/portfolio/data engineering.jpg" class="img-fluid" alt="Network asset classification engine">
-                <div class="portfolio-info">
-                  <h4>Production ML System</h4>
-                  <p>Hierarchical network asset classification from Zeek, Nmap, DHCP, and tabular telemetry</p>
-                  <div class="project-tags">
-                    <span class="tag">Cybersecurity</span>
-                    <span class="tag">FastAPI</span>
-                    <span class="tag">Hierarchical ML</span>
-                  </div>
-                  <a href="assets/img/portfolio/data engineering.jpg" title="Network asset classification engine" data-gallery="portfolio-gallery-app" class="glightbox preview-link" aria-label="Preview image"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=system2" title="More Details" class="details-link" aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-ai-systems filter-product">
-              <div class="portfolio-content h-100">
-                <img loading="lazy" src="assets/img/portfolio/object1.jpeg" class="img-fluid" alt="AI video analytics platform">
-                <div class="portfolio-info">
-                  <h4>Computer Vision System</h4>
-                  <p>AI video analytics for people tracking, line counting, face recognition, and emotion inference</p>
-                  <div class="project-tags">
-                    <span class="tag">YOLOv8</span>
-                    <span class="tag">ArcFace</span>
-                    <span class="tag">Tracking</span>
-                  </div>
-                  <a href="assets/img/portfolio/object1.jpeg" title="AI video analytics platform" data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Preview image"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=system3" title="More Details" class="details-link" aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-ai-systems filter-app">
-              <div class="portfolio-content h-100">
-                <img loading="lazy" src="assets/img/portfolio/bitcoin.png" class="img-fluid" alt="XAUUSD volatility forecasting platform">
-                <div class="portfolio-info">
-                  <h4>Forecasting System</h4>
-                  <p>XAUUSD volatility forecasting platform with training, inference, monitoring, and live operations</p>
-                  <div class="project-tags">
-                    <span class="tag">Time Series</span>
-                    <span class="tag">LSTM</span>
-                    <span class="tag">MLOps</span>
-                  </div>
-                  <a href="assets/img/portfolio/bitcoin.png" title="XAUUSD volatility forecasting platform" data-gallery="portfolio-gallery-app" class="glightbox preview-link" aria-label="Preview image"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=system4" title="More Details" class="details-link" aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-
-            <!-- Existing Project: Sport100 (Moved to Computer Vision) -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/sport.png" class="img-fluid" alt="Multi-Class Classification on Sport100"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p>Multi-Class Classification on Sport100 Dataset with 97% accuracy</p>
-                  
-                  <div class="project-tags">
-                    <span class="tag">Transfer Learning</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">CNN</span>
-                    <span class="tag">OpenCV</span>
-                  </div>
-                  <a href="assets/img/portfolio/sport.png" title="Multi-Class Classification on Sport100 Dataset"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=cv1" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- Existing Project: Human Pose Estimation (Computer Vision) -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/mediapose.png" class="img-fluid"
-                  alt="Human pose estimation and tracking for self-coaching" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <div class="project-tags">
-                  <span class="tag">Pretrained Model</span>
-                    <span class="tag">MediaPipe</span>
-                    <span class="tag">OpenCV</span>
-                    <span class="tag">Streamlit</span>
-                  </div>
-                  <p>Human pose estimation and tracking for self-coaching</p>
-                  <a href="assets/img/portfolio/mediapose.png" title="Real-time Self-Coaching System"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=cv2" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 3 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/stress.png" class="img-fluid" alt="Virtual Emotion Detection Using YOLO"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <div class="project-tags">
-                    <span class="tag">YOLO</span>
-                      
-                      <span class="tag">OpenCV</span>
-                      
-                    </div>
-                  <p>Virtual Emotion Detection Using YOLO</p>
-                  <a href="assets/img/portfolio/stress.png" title="Virtual Emotion Detection"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=cv3" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 4 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/cifar100.png" class="img-fluid"
-                  alt="Multi-Class Classification on CIFAR-100 Using Transfer Learning" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <div class="project-tags">
-                    <span class="tag">Transfer Learning</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">Resnet</span>
-                    <span class="tag">OpenCV</span>
-                  </div>
-                  <p>Multi-Class Classification on CIFAR-100 Using Transfer Learning</p>
-                  <a href="assets/img/portfolio/cifar100.png"
-                    title="Multi-Class Classification on CIFAR-100 Using Transfer Learning"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=cv4" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 5 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/instance segmentation.png" class="img-fluid"
-                  alt="Real-Time Instance Segmentation Using YOLOv8" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p>Real-Time Instance Segmentation Using YOLOv8</p>
-                  <a href="assets/img/portfolio/instance segmentation.png"
-                    title="Real-Time Instance Segmentation Using YOLOv8" data-gallery="portfolio-gallery-product"
-                    class="glightbox preview-link" aria-label="Open image"><i class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">YOLOv8</span><span class="tag">Instance Segmentation</span></div>
-                  <a href="portfolio-details.html?project=cv5" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 6 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/MNist1.png" class="img-fluid"
-                  alt="MNIST Image Generation Using GAN Model" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p>MNIST Image Generation Using GAN Model</p>
-                  <a href="assets/img/portfolio/MNist1.png"
-                    title="MNist dataset Image Generation Using Generative Adversarial Networks(GAN)"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">GAN</span><span class="tag">MNIST</span></div>
-                  <a href="portfolio-details.html?project=cv6" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 7 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/cifar10.png" class="img-fluid"
-                  alt="CIFAR-10 Multi-Class Classification Using YOLO and Custom CNN" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p>CIFAR-10 Multi-Class Classification Using YOLO and Custom CNN</p>
-                  <a href="assets/img/portfolio/cifar10.png" title="CIFAR-10 Multi Class Classification Using Deep CNNs"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">CNN</span><span class="tag">CIFAR-10</span></div>
-                  <a href="portfolio-details.html?project=cv7" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 8 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/object1.jpeg" class="img-fluid"
-                  alt="Real-time Object Detection Using YOLOv8 model" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p>Real-time Object Detection Using YOLOv8 model</p>
-                  <a href="assets/img/portfolio/object1.jpeg" title="Real-time Object Detection Using YOLOv8 model"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">YOLOv8</span><span class="tag">Object Detection</span></div>
-                  <a href="portfolio-details.html?project=cv8" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 9 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/facemesh.png" class="img-fluid" alt="Real-Time Facemesh Using Mediapipe Model"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p> Real-Time Facemesh Using Mediapipe Model</p>
-                  <a href="assets/img/portfolio/facemesh.png" title="Real-Time Facemesh Using Mediapipe Model"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">MediaPipe</span><span class="tag">Face Mesh</span></div>
-                  <a href="portfolio-details.html?project=cv9" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 10 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/virtial mouse.jpg" class="img-fluid"
-                  alt="Virtual Mouse with MediaPipe Hand Tracking Model" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p>Virtual Mouse with MediaPipe Hand Tracking Model</p>
-                  <a href="assets/img/portfolio/virtial mouse.jpg" title="Virtual Mouse with MediaPipe Hand Tracking Model"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">MediaPipe</span><span class="tag">Hand Tracking</span></div>
-                  <a href="portfolio-details.html?project=cv10" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Computer Vision Project 11 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/eye.png" class="img-fluid" alt="Eyeglasses recommendation system"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Computer Vision Project</h4>
-                  <p>Eyeglasses Recommendation System</p>
-                  <a href="assets/img/portfolio/eye.png" title="Eyeglasses recommendation system"
-                    data-gallery="portfolio-gallery-product" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">CNN</span><span class="tag">Face-Shape Classification</span></div>
-                  <a href="portfolio-details.html?project=cv11" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- Existing Project: Alzheimer's Detection (Medical Imaging) -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/alzheimer.png" class="img-fluid"
-                  alt="Alzheimer's Detection and Multi-Class Classification Using CNN and Pretrained Model" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Alzheimer's Detection and Multi-Class Classification Using CNN and Pretrained Model</p>
-                  <a href="assets/img/portfolio/alzheimer.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">CNN</span><span class="tag">Transfer Learning</span></div>
-                  <a href="portfolio-details.html?project=medical1" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 2 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/MedMNIST.png" class="img-fluid"
-                  alt="Medical MNIST Classification Resnext50(6Class Dataset)" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Medical MNIST Classification Resnext50(6Class Dataset)</p>
-                  <a href="assets/img/portfolio/MedMNIST.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">ResNeXt-50</span><span class="tag">Medical MNIST</span></div>
-                  <a href="portfolio-details.html?project=medical2" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 3 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/pnumonia.jpeg" class="img-fluid" alt="Pneumonia Classification Using Deep CNN"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Pneumonia Classification Using Deep CNN</p>
-                  <a href="assets/img/portfolio/pnumonia.jpeg" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">CNN</span><span class="tag">Chest X-ray</span></div>
-                  <a href="portfolio-details.html?project=medical3" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 4 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/skin.png" class="img-fluid" alt="Skin Cancer Detection Using Transfer Learning"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Skin Cancer Detection Using Transfer Learning and Pretrained Models</p>
-                  <a href="assets/img/portfolio/skin.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">CNN</span><span class="tag">Transfer Learning</span></div>
-                  <a href="portfolio-details.html?project=medical4" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 5 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/breast_mammogram.png" class="img-fluid"
-                  alt="Binary Breast Cancer Detection on Mammogram Images Using Deep Neural Network Models" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Binary Breast Cancer Detection on Mammogram Images Using Deep Neural Network Models</p>
-                  <a href="assets/img/portfolio/breast_mammogram.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">Deep Learning</span><span class="tag">Mammography</span></div>
-                  <a href="portfolio-details.html?project=medical5" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 6 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/covid.jpg" class="img-fluid" alt="COVID-19 Detection Using Pretrained Models"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>COVID-19 Detection Using Pretrained Models</p>
-                  <a href="assets/img/portfolio/covid.jpg" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">ResNet</span><span class="tag">DenseNet</span><span class="tag">Chest X-ray</span></div>
-                  <a href="portfolio-details.html?project=medical6" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 7 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/brain tumor.png" class="img-fluid"
-                  alt="Brain Tumour Multi-Class Classification Using Custom CNN and Pretrained Models" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Brain Tumour Multi-Class Classification Using Custom CNN and Pretrained Models</p>
-                  <a href="assets/img/portfolio/brain tumor.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">CNN</span><span class="tag">Transfer Learning</span></div>
-                  <a href="portfolio-details.html?project=medical7" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 8 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/aptos.png" class="img-fluid" alt="Diabetic Retinopathy Detection"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Diabetic Retinopathy Detection</p>
-                  <a href="assets/img/portfolio/aptos.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">ResNeXt-50</span><span class="tag">APTOS 2019</span></div>
-                  <a href="portfolio-details.html?project=medical8" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 9 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/KNEE.jpg" class="img-fluid" alt="Knee Osteoarthritis Classification"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Knee Osteoarthritis Classification</p>
-                  <a href="assets/img/portfolio/KNEE.jpg" title="Knee Osteoarthritis Classification"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">ResNeXt-50</span><span class="tag">Knee Imaging</span></div>
-                  <a href="portfolio-details.html?project=medical9" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 10 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/breast_mri.jpg" class="img-fluid"
-                  alt="Binary Breast Cancer Classification Using MRI Images" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Binary Breast Cancer Classification Using MRI Images</p>
-                  <a href="assets/img/portfolio/breast_mri.jpg" title="Binary Breast Cancer Classification Using MRI Images"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">CNN</span><span class="tag">Breast MRI</span></div>
-                  <a href="portfolio-details.html?project=medical10" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 11 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/electron.png" class="img-fluid"
-                  alt="Electron Particle Segmentation Using YOLO" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Electron Particle Segmentation Using YOLO</p>
-                  <a href="assets/img/portfolio/electron.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">YOLO</span><span class="tag">Particle Segmentation</span></div>
-                  <a href="portfolio-details.html?project=medical11" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 12 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/breast_histo.png" class="img-fluid"
-                  alt="BreaKHis dataset histopathological image binary classification for breast cancer detection"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>BreaKHis Dataset Histopathological Image Binary Classification for Breast Cancer Detection</p>
-                  <a href="assets/img/portfolio/breast_histo.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">ResNeXt-50</span><span class="tag">BreaKHis</span></div>
-                  <a href="portfolio-details.html?project=medical12" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 13 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/bracs.png" class="img-fluid"
-                  alt="BraCs dataset histopathological image multi-class classification for breast cancer detection"
-                  loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>BraCs Dataset Histopathological Image Multi-Class Classification for Breast Cancer Detection</p>
-                  <a href="assets/img/portfolio/bracs.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">EfficientNet</span><span class="tag">DenseNet</span><span class="tag">ResNeXt-50</span></div>
-                  <a href="portfolio-details.html?project=medical13" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 14 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/breast_thermo.png" class="img-fluid"
-                  alt="Breast cancer detection using thermography images" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Breast Cancer Detection Using Thermography Images</p>
-                  <a href="assets/img/portfolio/breast_thermo.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">CNN</span><span class="tag">Thermography</span></div>
-                  <a href="portfolio-details.html?project=medical14" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 15 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/SMIDS Sperm.png" class="img-fluid"
-                  alt="Sperm Morphology images Dataset Classification" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Sperm Morphology images Dataset Classification</p>
-                  <a href="assets/img/portfolio/SMIDS Sperm.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">Deep Learning</span><span class="tag">Microscopy</span></div>
-                  <a href="portfolio-details.html?project=medical15" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 16 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/BrainCell_Segment.png" class="img-fluid"
-                  alt="Brain Cells Slice Semantic Segmentation Fluorescence-Microscope-Images" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <p>Brain Cells Slice Semantic Segmentation Fluorescence-Microscope-Images</p>
-                  <a href="assets/img/portfolio/BrainCell_Segment.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <div class="project-tags"><span class="tag">U-Net</span><span class="tag">Semantic Segmentation</span></div>
-                  <a href="portfolio-details.html?project=medical16" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Medical Imaging Project 17 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/sperm_colorized.png" class="img-fluid"
-                  alt="Sperm Colorized Images 3Class Dataset Classification" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Medical Imaging Project</h4>
-                  <div class="project-tags">
-                    <span class="tag">Transfer Learning</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">CNN</span>
-                    <span class="tag">OpenCV</span>
-                  </div>
-                  <p>Sperm Colorized Images 3Class Dataset Classification</p>
-                  <a href="assets/img/portfolio/sperm_colorized.png" title="Medical Imaging Project"
-                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=medical17" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- Existing Project: Bio Medical Signal Project 1 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/eegproject.png" class="img-fluid"
-                  alt="Analysis of biomedical signals for health monitoring" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Bio Medical Signal Project</h4>
-                  <div class="project-tags">
-                    <span class="tag">Transfer Learning</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">CNN</span>
-                    <span class="tag">OpenCV</span>
-                  </div>
-                  <p>Analysis of biomedical signals for health monitoring</p>
-                  <a href="assets/img/portfolio/eegproject.png" title="Bio Medical Signal Project"
-                    data-gallery="portfolio-gallery-book" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=biomed1" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Bio Medical Signal Project 2 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/HandMovement.png" class="img-fluid"
-                  alt="Hand Movement Recognition Using EEG Brainwave" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Bio Medical Signal Project</h4>
-                  <div class="project-tags">
-                    <span class="tag">Transfer Learning</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">CNN</span>
-                    <span class="tag">OpenCV</span>
-                  </div>
-                  <p>Hand Movement Recognition Using EEG Brainwave</p>
-                  <a href="assets/img/portfolio/HandMovement.png" title="Bio Medical Signal Project"
-                    data-gallery="portfolio-gallery-book" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=biomed2" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- New Project: Bio Medical Signal Project 2 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/bciiv2a.png" class="img-fluid"
-                  alt="Hand Movement Recognition Using EEG Brainwave" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>Bio Medical Signal Project</h4>
-                  <div class="project-tags">
-                    <span class="tag">EEG Signal Processing</span>
-                    <span class="tag">Spiking Neural Networks</span>
-                    <span class="tag">Transformer Attention</span>
-                    <span class="tag">Hybrid Deep Learning</span>
-
-                  </div>
-                  <p>Efficient Motor Imagery Decoding Using EEG Brain Waves and Hybrid Deep Learning Methods</p>
-                  <a href="assets/img/portfolio/bciiv2a.png" title="Bio Medical Signal Project"
-                    data-gallery="portfolio-gallery-book" class="glightbox preview-link" aria-label="Open image"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=biomed3" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- Existing Project: ML Project 1 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/bitcoin.png" class="img-fluid"
-                  alt="Bitcoin Volatility Forecasting Using RNNs and Statistical Methods" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>ML Project</h4>
-                  <div class="project-tags">
-                    <span class="tag">Transfer Learning</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">CNN</span>
-                    <span class="tag">OpenCV</span>
-                  </div>
-                  <p>Bitcoin Volatility Forecasting Using RNNs and Statistical Methods</p>
-                  <a href="assets/img/portfolio/bitcoin.png" title="ML Project" data-gallery="portfolio-gallery-app"
-                    class="glightbox preview-link" aria-label="Open image"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=ml1" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <!-- Existing Project: ML Project 2 -->
-            <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/heart.jpg" class="img-fluid"
-                  alt="Heart failure prediction using machine learning and deep learning algorithms" loading="lazy" />
-                <div class="portfolio-info">
-                  <h4>ML Project</h4>
-                  <div class="project-tags">
-                    <span class="tag">Transfer Learning</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">CNN</span>
-                    <span class="tag">OpenCV</span>
-                  </div>
-                  <p>Heart Failure Prediction Using ML and Deep Learning Algorithms</p>
-                  <a href="assets/img/portfolio/heart.jpg"
-                    title="Heart Failure Prediction Using ML and Deep Learning Algorithms" data-gallery="portfolio-gallery-app"
-                    class="glightbox preview-link" aria-label="Open image"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html?project=ml2" title="More Details" class="details-link"
-                    aria-label="Open details"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-            
-
-          <article class="col-lg-4 col-md-6 portfolio-item filter-ai-systems">
-            <div class="portfolio-content h-100">
-              <div class="portfolio-info">
-                <h4>Agentic SOC</h4>
-                <p>Multi-agent security alert triage and investigation with privacy-preserving LLM access.</p>
-                <div class="project-tags"><span class="tag">Agent Orchestration</span><span class="tag">SIEM</span><span class="tag">Privacy</span></div>
-                <a class="details-link" href="portfolio-details.html?project=agentic-soc">Project details</a>
-              </div>
-            </div>
-          </article>
-          <article class="col-lg-4 col-md-6 portfolio-item filter-ai-systems">
-            <div class="portfolio-content h-100">
-              <div class="portfolio-info">
-                <h4>Temporal Knowledge Graph</h4>
-                <p>Time-aware security knowledge, entity resolution, and historical evidence retrieval.</p>
-                <div class="project-tags"><span class="tag">Temporal Graphs</span><span class="tag">Entity Resolution</span><span class="tag">Hybrid Retrieval</span></div>
-                <a class="details-link" href="portfolio-details.html?project=temporal-graph">Project details</a>
-              </div>
-            </div>
-          </article>
-          <article class="col-lg-4 col-md-6 portfolio-item filter-nlp filter-ai-systems">
-            <div class="portfolio-content h-100">
-              <div class="portfolio-info">
-                <h4>Document and Knowledge Intelligence</h4>
-                <p>Persian OCR, document layout, structured extraction, and hybrid search.</p>
-                <div class="project-tags"><span class="tag">OCR</span><span class="tag">Document Layout</span><span class="tag">Hybrid Retrieval</span></div>
-                <a class="details-link" href="portfolio-details.html?project=document-intelligence">Project details</a>
-              </div>
-            </div>
-          </article>
-          <article class="col-lg-4 col-md-6 portfolio-item filter-nlp filter-ai-systems">
-            <div class="portfolio-content h-100">
-              <div class="portfolio-info">
-                <h4>Persian Speech Recognition</h4>
-                <p>Model-agnostic speech-to-text for streaming and offline workflows.</p>
-                <div class="project-tags"><span class="tag">ASR</span><span class="tag">Streaming</span><span class="tag">Model Serving</span></div>
-                <a class="details-link" href="portfolio-details.html?project=persian-stt">Project details</a>
-              </div>
-            </div>
-          </article>
-        </div><!-- End Portfolio Container -->
+<article class="col-lg-4 col-md-6 portfolio-item filter-agent filter-cyber filter-knowledge filter-infra filter-featured" data-project="agentic-soc" data-search="Agentic SOC Multi-agent security investigation Soorin Security Agentic AI &amp; LLMs · Cybersecurity AI · Knowledge Systems · AI Infrastructure Multi-agent systems Splunk GraphRAG DLP"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-diagram-3"></i><span>Agentic AI &amp; LLMs</span></div><div class="portfolio-info"><h4>Agentic SOC</h4><p>Multi-agent security investigation</p><div class="project-tags"><span class="tag">Multi-agent systems</span><span class="tag">Splunk</span><span class="tag">GraphRAG</span><span class="tag">DLP</span></div><a class="details-link" href="portfolio-details.html?project=agentic-soc">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Agentic_SOC" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-knowledge filter-agent filter-cyber filter-infra filter-featured" data-project="temporal-graph" data-search="Temporal Knowledge Graph Temporal and bitemporal knowledge engineering Soorin Security Knowledge Systems · Agentic AI &amp; LLMs · Cybersecurity AI · AI Infrastructure Rust PostgreSQL pgvector MCP GraphRAG"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-diagram-3"></i><span>Knowledge Systems</span></div><div class="portfolio-info"><h4>Temporal Knowledge Graph</h4><p>Temporal and bitemporal knowledge engineering</p><div class="project-tags"><span class="tag">Rust</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">MCP</span><span class="tag">GraphRAG</span></div><a class="details-link" href="portfolio-details.html?project=temporal-graph">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Soorin_Bidirectional_Temporal_Knowledge_Graph" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-knowledge filter-nlp filter-agent filter-featured" data-project="document-intelligence" data-search="Organizational Wiki &amp; Document Intelligence Enterprise document knowledge acquisition and retrieval Enterprise AI Knowledge Systems · NLP &amp; Document AI · Agentic AI &amp; LLMs OCR Document intelligence Semantic retrieval"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-diagram-3"></i><span>Knowledge Systems</span></div><div class="portfolio-info"><h4>Organizational Wiki &amp; Document Intelligence</h4><p>Enterprise document knowledge acquisition and retrieval</p><div class="project-tags"><span class="tag">OCR</span><span class="tag">Document intelligence</span><span class="tag">Semantic retrieval</span></div><a class="details-link" href="portfolio-details.html?project=document-intelligence">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/organizational-wiki-intelligence-doc-scanner" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-speech filter-nlp filter-infra filter-featured" data-project="persian-stt" data-search="Soorin Persian Speech Recognition Model-agnostic streaming and offline ASR Soorin Security Speech &amp; Audio · NLP &amp; Document AI · AI Infrastructure ASR Persian Streaming Inference"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-soundwave"></i><span>Speech &amp; Audio</span></div><div class="portfolio-info"><h4>Soorin Persian Speech Recognition</h4><p>Model-agnostic streaming and offline ASR</p><div class="project-tags"><span class="tag">ASR</span><span class="tag">Persian</span><span class="tag">Streaming</span><span class="tag">Inference</span></div><a class="details-link" href="portfolio-details.html?project=persian-stt">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/soorin_persian_STT" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv filter-infra filter-featured" data-project="cv12" data-search="Multimodal Vision Inference with Florence-2 and Rex-Omni Object detection, visual grounding, and structured image annotations Independent / selected research Computer Vision · AI Infrastructure Rex-Omni Florence-2 Visual grounding"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/rexomni_pic.png" alt="Multimodal Vision Inference with Florence-2 and Rex-Omni"><div class="portfolio-info"><h4>Multimodal Vision Inference with Florence-2 and Rex-Omni</h4><p>Object detection, visual grounding, and structured image annotations</p><div class="project-tags"><span class="tag">Rex-Omni</span><span class="tag">Florence-2</span><span class="tag">Visual grounding</span></div><a class="details-link" href="portfolio-details.html?project=cv12">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Auto-Labeling-Service-Based-on-RexOmni-Arcitecture-" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv filter-featured" data-project="medical13" data-search="BraCs Histopathology Classification with Contrastive Learning Classification Independent / selected research Medical AI · Computer Vision Contrastive learning Histopathology"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/bracs.png" alt="BraCs Histopathology Classification with Contrastive Learning"><div class="portfolio-info"><h4>BraCs Histopathology Classification with Contrastive Learning</h4><p>Classification</p><div class="project-tags"><span class="tag">Contrastive learning</span><span class="tag">Histopathology</span></div><a class="details-link" href="portfolio-details.html?project=medical13">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/BraCs-Dataset-Multi-Class-Classification-using-Contrastive-learning-based-methodes" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-bio filter-ml filter-featured" data-project="biomed3" data-search="Motor Imagery Decoding with Hybrid Spiking–Attention Networks EEG Analysis &amp; Motor Imagery Classification Independent / selected research Biomedical Signals · Machine Learning EEG SNN Attention"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/bciiv2a.png" alt="Motor Imagery Decoding with Hybrid Spiking–Attention Networks"><div class="portfolio-info"><h4>Motor Imagery Decoding with Hybrid Spiking–Attention Networks</h4><p>EEG Analysis &amp; Motor Imagery Classification</p><div class="project-tags"><span class="tag">EEG</span><span class="tag">SNN</span><span class="tag">Attention</span></div><a class="details-link" href="portfolio-details.html?project=biomed3">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/MotorImagary-Classification-using-Hybrid-SNN-and-Advance-method" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv filter-infra filter-featured" data-project="system1" data-search="PixCell: Emergency Brain CT Triage Brain CT triage, hemorrhage quantification, fracture probability, and midline-shift estimation Independent / selected research Medical AI · Computer Vision · AI Infrastructure Brain CT Interpretable modeling Triage"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/brain tumor.png" alt="PixCell: Emergency Brain CT Triage"><div class="portfolio-info"><h4>PixCell: Emergency Brain CT Triage</h4><p>Brain CT triage, hemorrhage quantification, fracture probability, and midline-shift estimation</p><div class="project-tags"><span class="tag">Brain CT</span><span class="tag">Interpretable modeling</span><span class="tag">Triage</span></div><a class="details-link" href="portfolio-details.html?project=system1">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cyber filter-ml filter-infra filter-featured" data-project="system2" data-search="Asset Intelligence Platform Asset discovery, hierarchical classification and behavioral intelligence Soorin Security Cybersecurity AI · Machine Learning · AI Infrastructure Asset taxonomy Telemetry Hierarchical ML"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/data engineering.jpg" alt="Asset Intelligence Platform"><div class="portfolio-info"><h4>Asset Intelligence Platform</h4><p>Asset discovery, hierarchical classification and behavioral intelligence</p><div class="project-tags"><span class="tag">Asset taxonomy</span><span class="tag">Telemetry</span><span class="tag">Hierarchical ML</span></div><a class="details-link" href="portfolio-details.html?project=system2">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml filter-infra filter-featured" data-project="system4" data-search="XAUUSD Volatility Forecasting Platform Multi-timeframe volatility forecasting, model registry, API inference, and monitoring Independent / selected research Machine Learning · AI Infrastructure LSTM Forecasting MLOps"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/bitcoin.png" alt="XAUUSD Volatility Forecasting Platform"><div class="portfolio-info"><h4>XAUUSD Volatility Forecasting Platform</h4><p>Multi-timeframe volatility forecasting, model registry, API inference, and monitoring</p><div class="project-tags"><span class="tag">LSTM</span><span class="tag">Forecasting</span><span class="tag">MLOps</span></div><a class="details-link" href="portfolio-details.html?project=system4">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-agent filter-knowledge filter-cyber filter-featured" data-project="soorin-copilot" data-search="Soorin Copilot Knowledge-aware cybersecurity assistant Soorin Security Agentic AI &amp; LLMs · Knowledge Systems · Cybersecurity AI LLM RAG GraphRAG Agents"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-diagram-3"></i><span>Agentic AI &amp; LLMs</span></div><div class="portfolio-info"><h4>Soorin Copilot</h4><p>Knowledge-aware cybersecurity assistant</p><div class="project-tags"><span class="tag">LLM</span><span class="tag">RAG</span><span class="tag">GraphRAG</span><span class="tag">Agents</span></div><a class="details-link" href="portfolio-details.html?project=soorin-copilot">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Soorin_Copilot" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cyber filter-infra filter-agent filter-featured" data-project="privacy-gateway" data-search="Agent Data Privacy Gateway Privacy-preserving model access Soorin Security Cybersecurity AI · AI Infrastructure · Agentic AI &amp; LLMs DLP Tokenization Secure inference"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-shield-check"></i><span>Cybersecurity AI</span></div><div class="portfolio-info"><h4>Agent Data Privacy Gateway</h4><p>Privacy-preserving model access</p><div class="project-tags"><span class="tag">DLP</span><span class="tag">Tokenization</span><span class="tag">Secure inference</span></div><a class="details-link" href="portfolio-details.html?project=privacy-gateway">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Agent_Data_privacy_gateway" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-agent filter-knowledge filter-infra filter-featured" data-project="business-assistant" data-search="Business Agentic Assistant Enterprise assistant and workflow automation Enterprise AI Agentic AI &amp; LLMs · Knowledge Systems · AI Infrastructure LLM Enterprise agents Automation"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-diagram-3"></i><span>Agentic AI &amp; LLMs</span></div><div class="portfolio-info"><h4>Business Agentic Assistant</h4><p>Enterprise assistant and workflow automation</p><div class="project-tags"><span class="tag">LLM</span><span class="tag">Enterprise agents</span><span class="tag">Automation</span></div><a class="details-link" href="portfolio-details.html?project=business-assistant">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv filter-featured" data-project="robust-histopathology" data-search="Robust Breast Cancer Classification Across Magnifications Hybrid loss and fine-tuning research  Medical AI · Computer Vision Hybrid loss Transfer learning"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-image"></i><span>Medical AI</span></div><div class="portfolio-info"><h4>Robust Breast Cancer Classification Across Magnifications</h4><p>Hybrid loss and fine-tuning research</p><div class="project-tags"><span class="tag">Hybrid loss</span><span class="tag">Transfer learning</span></div><a class="details-link" href="portfolio-details.html?project=robust-histopathology">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv1" data-search="Multi-Class Classification on Sport100 Dataset Multi-Class Classification Independent / selected research Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/sport.png" alt="Multi-Class Classification on Sport100 Dataset"><div class="portfolio-info"><h4>Multi-Class Classification on Sport100 Dataset</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=cv1">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Sport-Genre-100-Class-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv2" data-search="Real-Time Self-Coaching System Human Pose Estimation(HPE) Independent / selected research Computer Vision Human Pose Estimation(HPE)"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/mediapose.png" alt="Real-Time Self-Coaching System"><div class="portfolio-info"><h4>Real-Time Self-Coaching System</h4><p>Human Pose Estimation(HPE)</p><div class="project-tags"><span class="tag">Human Pose Estimation(HPE)</span></div><a class="details-link" href="portfolio-details.html?project=cv2">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Selfcotching_project" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv3" data-search="Virtual Emotion Classification Multi-Class Classification Independent / selected research Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/stress.png" alt="Virtual Emotion Classification"><div class="portfolio-info"><h4>Virtual Emotion Classification</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=cv3">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Emotion-Detection-using-YOLO-Large-Scale-Dataset-with-98-accuracy-" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv4" data-search="CIFAR100 Classification Multi-Class Classification Independent / selected research Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/cifar100.png" alt="CIFAR100 Classification"><div class="portfolio-info"><h4>CIFAR100 Classification</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=cv4">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Cifar100-Multi-Class-Classification-Using-Pretrained-Models" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv5" data-search="Real-Time Instance Segmentation Using YOLOv8 Instance Segmentation Independent / selected research Computer Vision Instance Segmentation"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/instance segmentation.png" alt="Real-Time Instance Segmentation Using YOLOv8"><div class="portfolio-info"><h4>Real-Time Instance Segmentation Using YOLOv8</h4><p>Instance Segmentation</p><div class="project-tags"><span class="tag">Instance Segmentation</span></div><a class="details-link" href="portfolio-details.html?project=cv5">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Real-time-Instance-Segmentation-Using-YOLOv8" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv filter-gen" data-project="cv6" data-search="MNIST Dataset Image Generation Using GAN Image Generation Independent / selected research Computer Vision · Generative AI GAN MNIST"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/MNist1.png" alt="MNIST Dataset Image Generation Using GAN"><div class="portfolio-info"><h4>MNIST Dataset Image Generation Using GAN</h4><p>Image Generation</p><div class="project-tags"><span class="tag">GAN</span><span class="tag">MNIST</span></div><a class="details-link" href="portfolio-details.html?project=cv6">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/MNIST-Generation-Using-GAN" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv7" data-search="CIFAR-10 Image Classification Multi-Class Classification Independent / selected research Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/cifar10.png" alt="CIFAR-10 Image Classification"><div class="portfolio-info"><h4>CIFAR-10 Image Classification</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=cv7">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Cifar10-Classification-using-Custom-CNN-and-pretrained-Models" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv8" data-search="Real-time Object Detection Using YOLOv8 model Object Detection Independent / selected research Computer Vision Object Detection"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/object1.jpeg" alt="Real-time Object Detection Using YOLOv8 model"><div class="portfolio-info"><h4>Real-time Object Detection Using YOLOv8 model</h4><p>Object Detection</p><div class="project-tags"><span class="tag">Object Detection</span></div><a class="details-link" href="portfolio-details.html?project=cv8">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Real-Time-Object-Detection-Using-Pretrained-Yolov8-Model-On-Webcam" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv9" data-search="Real-Time Face Mesh Using MediaPipe Face mesh estimation and tracking Independent / selected research Computer Vision Face mesh estimation and tracking"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/facemesh.png" alt="Real-Time Face Mesh Using MediaPipe"><div class="portfolio-info"><h4>Real-Time Face Mesh Using MediaPipe</h4><p>Face mesh estimation and tracking</p><div class="project-tags"><span class="tag">Face mesh estimation and tracking</span></div><a class="details-link" href="portfolio-details.html?project=cv9">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Realtime-Facemesh-Using-mediapipe" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv10" data-search="Virtual Mouse with MediaPipe Hand Tracking Model Pose estimation &amp; Tracking Independent / selected research Computer Vision Pose estimation &amp; Tracking"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/virtial mouse.jpg" alt="Virtual Mouse with MediaPipe Hand Tracking Model"><div class="portfolio-info"><h4>Virtual Mouse with MediaPipe Hand Tracking Model</h4><p>Pose estimation &amp; Tracking</p><div class="project-tags"><span class="tag">Pose estimation &amp; Tracking</span></div><a class="details-link" href="portfolio-details.html?project=cv10">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Virtual-Mouse-with-MediaPipe-Handtracking-Model" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="cv11" data-search="Eyeglasses Recommendation and Face Shape Classification Multi-Class Classification Independent / selected research Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/eye.png" alt="Eyeglasses Recommendation and Face Shape Classification"><div class="portfolio-info"><h4>Eyeglasses Recommendation and Face Shape Classification</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=cv11">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Human-Face-Shapes-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical1" data-search="Alzheimer&#39;s Detection and Multi-Class Classification Using CNN and Pretrained Model Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/alzheimer.png" alt="Alzheimer&#39;s Detection and Multi-Class Classification Using CNN and Pretrained Model"><div class="portfolio-info"><h4>Alzheimer&#39;s Detection and Multi-Class Classification Using CNN and Pretrained Model</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical1">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Alzheimer-s-Detection-and-Multi-Class-Classification-using-Cnn-and-pretrained-model" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical2" data-search="Medical MNIST Classification Resnext50(6Class Dataset) Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/MedMNIST.png" alt="Medical MNIST Classification Resnext50(6Class Dataset)"><div class="portfolio-info"><h4>Medical MNIST Classification Resnext50(6Class Dataset)</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical2">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Medical-MNIST-Classification-with-100-test-accuracy" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical3" data-search="Pneumonia Classification Using Deep CNN Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/pnumonia.jpeg" alt="Pneumonia Classification Using Deep CNN"><div class="portfolio-info"><h4>Pneumonia Classification Using Deep CNN</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical3">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Pneumonia-Classification-Using-Deep-CNN" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical4" data-search="Skin Cancer Detection Using Transfer Learning and Pretrained Models Binary Classification Independent / selected research Medical AI · Computer Vision Binary Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/skin.png" alt="Skin Cancer Detection Using Transfer Learning and Pretrained Models"><div class="portfolio-info"><h4>Skin Cancer Detection Using Transfer Learning and Pretrained Models</h4><p>Binary Classification</p><div class="project-tags"><span class="tag">Binary Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical4">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Skin-Cancer-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical5" data-search="Binary Breast Cancer Detection on Mammogram Images Using Deep Neural Network Models Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/breast_mammogram.png" alt="Binary Breast Cancer Detection on Mammogram Images Using Deep Neural Network Models"><div class="portfolio-info"><h4>Binary Breast Cancer Detection on Mammogram Images Using Deep Neural Network Models</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical5">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Breast-Cancer-Binary-Mamogram-Image-Classification-Using-Custom-CNN-and-Pretrained-Models" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical6" data-search="COVID-19 Detection Using Pretrained Models Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/covid.jpg" alt="COVID-19 Detection Using Pretrained Models"><div class="portfolio-info"><h4>COVID-19 Detection Using Pretrained Models</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical6">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Covid-19-Binary-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical7" data-search="Multi Class Brain Tumour Classification Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/brain tumor.png" alt="Multi Class Brain Tumour Classification"><div class="portfolio-info"><h4>Multi Class Brain Tumour Classification</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical7">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Brain-Tumor-Multi-Class-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical8" data-search="Diabetic Retinopathy Detection Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/aptos.png" alt="Diabetic Retinopathy Detection"><div class="portfolio-info"><h4>Diabetic Retinopathy Detection</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical8">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/diabetic-retinopathy-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical9" data-search="Knee Osteoarthritis Classification Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/KNEE.jpg" alt="Knee Osteoarthritis Classification"><div class="portfolio-info"><h4>Knee Osteoarthritis Classification</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical9">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Knee-Osteoarthritis-Detection-Using-YOLO" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical10" data-search="Binary Breast Cancer Classification Using MRI Images Binary Classification Independent / selected research Medical AI · Computer Vision Binary Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/breast_mri.jpg" alt="Binary Breast Cancer Classification Using MRI Images"><div class="portfolio-info"><h4>Binary Breast Cancer Classification Using MRI Images</h4><p>Binary Classification</p><div class="project-tags"><span class="tag">Binary Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical10">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Breast-Cancer-Classification-using-Deep-Learning" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical11" data-search="Electron Particle Segmentation Using YOLO Models Segmentation Independent / selected research Medical AI · Computer Vision Segmentation"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/electron.png" alt="Electron Particle Segmentation Using YOLO Models"><div class="portfolio-info"><h4>Electron Particle Segmentation Using YOLO Models</h4><p>Segmentation</p><div class="project-tags"><span class="tag">Segmentation</span></div><a class="details-link" href="portfolio-details.html?project=medical11">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical12" data-search="Binary Breast Cancer Classification with Histopathological Images Classification Independent / selected research Medical AI · Computer Vision Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/breast_histo.png" alt="Binary Breast Cancer Classification with Histopathological Images"><div class="portfolio-info"><h4>Binary Breast Cancer Classification with Histopathological Images</h4><p>Classification</p><div class="project-tags"><span class="tag">Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical12">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical14" data-search="Multi-class Breast Cancer Classification with Thermography Images Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/breast_thermo.png" alt="Multi-class Breast Cancer Classification with Thermography Images"><div class="portfolio-info"><h4>Multi-class Breast Cancer Classification with Thermography Images</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical14">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/BreastCancer-Classification-Using-ThermoGraphy-Images" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical15" data-search="Multi-class Sperm Morphology Classification Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/SMIDS Sperm.png" alt="Multi-class Sperm Morphology Classification"><div class="portfolio-info"><h4>Multi-class Sperm Morphology Classification</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical15">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Sperm-Morphology-Images-Multi-Class-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical16" data-search="Mice Brain Cells Slice Semantic Segmentation Semantic Segmentation Independent / selected research Medical AI · Computer Vision Semantic Segmentation"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/BrainCell_Segment.png" alt="Mice Brain Cells Slice Semantic Segmentation"><div class="portfolio-info"><h4>Mice Brain Cells Slice Semantic Segmentation</h4><p>Semantic Segmentation</p><div class="project-tags"><span class="tag">Semantic Segmentation</span></div><a class="details-link" href="portfolio-details.html?project=medical16">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Mice-Brain-Cells-Slice-Semantic-Segmentation-From-Fluorescence-Microscope-Images" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="medical17" data-search="Sperm Colorized Images 3Class Dataset Classification Multi-Class Classification Independent / selected research Medical AI · Computer Vision Multi-Class Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/sperm_colorized.png" alt="Sperm Colorized Images 3Class Dataset Classification"><div class="portfolio-info"><h4>Sperm Colorized Images 3Class Dataset Classification</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Multi-Class Classification</span></div><a class="details-link" href="portfolio-details.html?project=medical17">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Sperm-Morphology-Colorized-Images-Dataset-3Class-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-bio filter-ml" data-project="biomed1" data-search="Emotion Recognition with 1D CNN using EEG Processing Signal Analysis &amp; Classification Independent / selected research Biomedical Signals · Machine Learning Signal Analysis &amp; Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/eegproject.png" alt="Emotion Recognition with 1D CNN using EEG Processing"><div class="portfolio-info"><h4>Emotion Recognition with 1D CNN using EEG Processing</h4><p>Signal Analysis &amp; Classification</p><div class="project-tags"><span class="tag">Signal Analysis &amp; Classification</span></div><a class="details-link" href="portfolio-details.html?project=biomed1">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/feeling-emotions-Classification-Using-Brainwave-EEG-Modeling" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-bio filter-ml" data-project="biomed2" data-search="EEG Hand Movement Classification Signal Analysis &amp; Classification Independent / selected research Biomedical Signals · Machine Learning Signal Analysis &amp; Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/HandMovement.png" alt="EEG Hand Movement Classification"><div class="portfolio-info"><h4>EEG Hand Movement Classification</h4><p>Signal Analysis &amp; Classification</p><div class="project-tags"><span class="tag">Signal Analysis &amp; Classification</span></div><a class="details-link" href="portfolio-details.html?project=biomed2">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Hand-Movement-Classification-Using-EEG-data-and-Hybrid-Models" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv filter-infra" data-project="system3" data-search="Jail Reporter: AI Video Analytics Platform People tracking, line counting, face recognition, and emotion inference Independent / selected research Computer Vision · AI Infrastructure Video analytics Object detection Tracking"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/object1.jpeg" alt="Jail Reporter: AI Video Analytics Platform"><div class="portfolio-info"><h4>Jail Reporter: AI Video Analytics Platform</h4><p>People tracking, line counting, face recognition, and emotion inference</p><div class="project-tags"><span class="tag">Video analytics</span><span class="tag">Object detection</span><span class="tag">Tracking</span></div><a class="details-link" href="portfolio-details.html?project=system3">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml" data-project="ml1" data-search="Bitcoin Volatility Forecasting Predictive Modeling for Bitcoin Volatility Independent / selected research Machine Learning RNN ARIMA GARCH TARCH"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/bitcoin.png" alt="Bitcoin Volatility Forecasting"><div class="portfolio-info"><h4>Bitcoin Volatility Forecasting</h4><p>Predictive Modeling for Bitcoin Volatility</p><div class="project-tags"><span class="tag">RNN</span><span class="tag">ARIMA</span><span class="tag">GARCH</span><span class="tag">TARCH</span></div><a class="details-link" href="portfolio-details.html?project=ml1">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Bitcoin-Volatility-Forcasting-Using-RNNs-and-Statistical-Methods" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml filter-medical" data-project="ml2" data-search="Heart Failure Prediction Multi-Class Classification Independent / selected research Machine Learning · Medical AI Clinical tabular ML Classification"><div class="portfolio-content h-100"><img loading="lazy" src="assets/img/portfolio/heart.jpg" alt="Heart Failure Prediction"><div class="portfolio-info"><h4>Heart Failure Prediction</h4><p>Multi-Class Classification</p><div class="project-tags"><span class="tag">Clinical tabular ML</span><span class="tag">Classification</span></div><a class="details-link" href="portfolio-details.html?project=ml2">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Heart-Failure-Prediction-Using-ML-Algorithms" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-speech filter-infra" data-project="voxcell" data-search="VoxCell Speech and audio intelligence Selected applied AI Speech &amp; Audio · AI Infrastructure Speech AI Audio processing"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-soundwave"></i><span>Speech &amp; Audio</span></div><div class="portfolio-info"><h4>VoxCell</h4><p>Speech and audio intelligence</p><div class="project-tags"><span class="tag">Speech AI</span><span class="tag">Audio processing</span></div><a class="details-link" href="portfolio-details.html?project=voxcell">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-nlp filter-ml" data-project="sentiment" data-search="Persian Sentiment Analysis Persian text classification  NLP &amp; Document AI · Machine Learning Persian NLP Classification"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-cpu"></i><span>NLP &amp; Document AI</span></div><div class="portfolio-info"><h4>Persian Sentiment Analysis</h4><p>Persian text classification</p><div class="project-tags"><span class="tag">Persian NLP</span><span class="tag">Classification</span></div><a class="details-link" href="portfolio-details.html?project=sentiment">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/superApp_persian_sentiment_analysis_module" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-speech filter-infra" data-project="diarization" data-search="Speaker Diarization Speaker segmentation  Speech &amp; Audio · AI Infrastructure Audio Diarization"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-soundwave"></i><span>Speech &amp; Audio</span></div><div class="portfolio-info"><h4>Speaker Diarization</h4><p>Speaker segmentation</p><div class="project-tags"><span class="tag">Audio</span><span class="tag">Diarization</span></div><a class="details-link" href="portfolio-details.html?project=diarization">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/superApp_speaker_diarization_module" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv filter-knowledge" data-project="image-search" data-search="Semantic Image Search Image retrieval  Computer Vision · Knowledge Systems Image retrieval Multimodal AI"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-diagram-3"></i><span>Computer Vision</span></div><div class="portfolio-info"><h4>Semantic Image Search</h4><p>Image retrieval</p><div class="project-tags"><span class="tag">Image retrieval</span><span class="tag">Multimodal AI</span></div><a class="details-link" href="portfolio-details.html?project=image-search">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/superApp_image_search_engine_module" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv filter-infra" data-project="background-removal" data-search="Image Background Removal Foreground segmentation  Computer Vision · AI Infrastructure Segmentation Image processing"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-image"></i><span>Computer Vision</span></div><div class="portfolio-info"><h4>Image Background Removal</h4><p>Foreground segmentation</p><div class="project-tags"><span class="tag">Segmentation</span><span class="tag">Image processing</span></div><a class="details-link" href="portfolio-details.html?project=background-removal">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/superApp_background_removal_module" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml filter-infra" data-project="forecasting" data-search="Time-Series Forecasting Module Predictive time-series modeling  Machine Learning · AI Infrastructure Time series Forecasting"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-cpu"></i><span>Machine Learning</span></div><div class="portfolio-info"><h4>Time-Series Forecasting Module</h4><p>Predictive time-series modeling</p><div class="project-tags"><span class="tag">Time series</span><span class="tag">Forecasting</span></div><a class="details-link" href="portfolio-details.html?project=forecasting">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/superApp_timeseries_forecasting_module" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv filter-nlp" data-project="signature-stamp" data-search="Signature &amp; Stamp Detection Document visual detection  Computer Vision · NLP &amp; Document AI Document AI Object detection"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-image"></i><span>Computer Vision</span></div><div class="portfolio-info"><h4>Signature &amp; Stamp Detection</h4><p>Document visual detection</p><div class="project-tags"><span class="tag">Document AI</span><span class="tag">Object detection</span></div><a class="details-link" href="portfolio-details.html?project=signature-stamp">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/superApp_signature_stamp_detection" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-speech filter-ml" data-project="audio-classification" data-search="Audio Classification Audio classification  Speech &amp; Audio · Machine Learning Audio ML Classification"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-soundwave"></i><span>Speech &amp; Audio</span></div><div class="portfolio-info"><h4>Audio Classification</h4><p>Audio classification</p><div class="project-tags"><span class="tag">Audio ML</span><span class="tag">Classification</span></div><a class="details-link" href="portfolio-details.html?project=audio-classification">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/superApp_audio_classification_module" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-gen filter-cv" data-project="cifar-gan" data-search="CIFAR-10 Image Generation Generative adversarial learning  Generative AI · Computer Vision GAN CIFAR-10"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-image"></i><span>Generative AI</span></div><div class="portfolio-info"><h4>CIFAR-10 Image Generation</h4><p>Generative adversarial learning</p><div class="project-tags"><span class="tag">GAN</span><span class="tag">CIFAR-10</span></div><a class="details-link" href="portfolio-details.html?project=cifar-gan">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Cifar10-Image-Generation-Using-GANs" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="brain-yolo" data-search="Brain Tumor Detection with YOLO11 Object detection research  Medical AI · Computer Vision YOLO11 Fine-tuning"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-image"></i><span>Medical AI</span></div><div class="portfolio-info"><h4>Brain Tumor Detection with YOLO11</h4><p>Object detection research</p><div class="project-tags"><span class="tag">YOLO11</span><span class="tag">Fine-tuning</span></div><a class="details-link" href="portfolio-details.html?project=brain-yolo">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Brain-Tumor-Detection-Using-YOLO11n-finetuning" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-cv" data-project="image-yolo" data-search="Object Detection on Images Pretrained object detection  Computer Vision YOLOv8 Detection"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-image"></i><span>Computer Vision</span></div><div class="portfolio-info"><h4>Object Detection on Images</h4><p>Pretrained object detection</p><div class="project-tags"><span class="tag">YOLOv8</span><span class="tag">Detection</span></div><a class="details-link" href="portfolio-details.html?project=image-yolo">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Object-Detection-on-image-using-pretrained-YOLOv8-Model" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml filter-medical" data-project="cancer-regression" data-search="Cancer Regression Modeling Regression research  Machine Learning · Medical AI Regression ML"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-cpu"></i><span>Machine Learning</span></div><div class="portfolio-info"><h4>Cancer Regression Modeling</h4><p>Regression research</p><div class="project-tags"><span class="tag">Regression</span><span class="tag">ML</span></div><a class="details-link" href="portfolio-details.html?project=cancer-regression">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Cancer-Regression-project" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml" data-project="medical-cost" data-search="Individual Medical Cost Prediction Tabular regression  Machine Learning Regression Tabular ML"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-cpu"></i><span>Machine Learning</span></div><div class="portfolio-info"><h4>Individual Medical Cost Prediction</h4><p>Tabular regression</p><div class="project-tags"><span class="tag">Regression</span><span class="tag">Tabular ML</span></div><a class="details-link" href="portfolio-details.html?project=medical-cost">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Individual-Medical-Costs-Prediction" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml" data-project="laptop-price" data-search="Laptop Price Prediction Random forest regression  Machine Learning Random forest Regression"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-cpu"></i><span>Machine Learning</span></div><div class="portfolio-info"><h4>Laptop Price Prediction</h4><p>Random forest regression</p><div class="project-tags"><span class="tag">Random forest</span><span class="tag">Regression</span></div><a class="details-link" href="portfolio-details.html?project=laptop-price">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/laptop-price-prediction-using-randomforest-regressor" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml" data-project="wine-quality" data-search="Wine Quality Regression Dataset Study Regression benchmark  Machine Learning Regression Tabular ML"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-cpu"></i><span>Machine Learning</span></div><div class="portfolio-info"><h4>Wine Quality Regression Dataset Study</h4><p>Regression benchmark</p><div class="project-tags"><span class="tag">Regression</span><span class="tag">Tabular ML</span></div><a class="details-link" href="portfolio-details.html?project=wine-quality">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Wine-Quality-Regression" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml" data-project="netflix" data-search="Netflix Movies &amp; TV Classification Content classification  Machine Learning Classification Tabular ML"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-cpu"></i><span>Machine Learning</span></div><div class="portfolio-info"><h4>Netflix Movies &amp; TV Classification</h4><p>Content classification</p><div class="project-tags"><span class="tag">Classification</span><span class="tag">Tabular ML</span></div><a class="details-link" href="portfolio-details.html?project=netflix">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Netflix-Movies-Tvshow-Classification" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-ml filter-medical" data-project="healthcare" data-search="Healthcare Prediction Predictive modeling research  Machine Learning · Medical AI Clinical data ML"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-cpu"></i><span>Machine Learning</span></div><div class="portfolio-info"><h4>Healthcare Prediction</h4><p>Predictive modeling research</p><div class="project-tags"><span class="tag">Clinical data</span><span class="tag">ML</span></div><a class="details-link" href="portfolio-details.html?project=healthcare">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Healthcare-Prediction-using-ML-Algorithms" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
+<article class="col-lg-4 col-md-6 portfolio-item filter-medical filter-cv" data-project="brain-ct-hybrid" data-search="Brain CT Multiclass Classification Hybrid deep learning research  Medical AI · Computer Vision Brain CT Deep learning"><div class="portfolio-content h-100"><div class="project-cover" aria-hidden="true"><i class="bi bi-image"></i><span>Medical AI</span></div><div class="portfolio-info"><h4>Brain CT Multiclass Classification</h4><p>Hybrid deep learning research</p><div class="project-tags"><span class="tag">Brain CT</span><span class="tag">Deep learning</span></div><a class="details-link" href="portfolio-details.html?project=brain-ct-hybrid">Project details <i class="bi bi-arrow-up-right"></i></a></div></div></article>
+</div><!-- End Portfolio Container -->
       </div>
     </section><!-- /Portfolio Section -->
 
@@ -1107,18 +393,21 @@
   const cards = [...grid.querySelectorAll('.portfolio-item')];
   const count = document.getElementById('project-count');
 
+  const search = document.getElementById('project-search');
+  let active = buttons.find(button => button.dataset.filter === '*');
   function showCategory(selected) {
+    active = selected;
     const filter = selected.dataset.filter;
+    const query = search.value.trim().toLowerCase();
     let visible = 0;
     for (const card of cards) {
-      card.hidden = filter !== '*' && !card.matches(filter);
+      card.hidden = (filter !== '*' && !card.matches(filter)) || !card.dataset.search.toLowerCase().includes(query);
       if (!card.hidden) visible++;
     }
-    for (const button of buttons) {
-      button.setAttribute('aria-pressed', String(button === selected));
-    }
-    count.textContent = visible === 1 ? '1 project' : `${visible} projects`;
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button === selected));
+    count.textContent = visible === 1 ? '1 project' : visible + ' projects';
   }
+  search.addEventListener('input', () => showCategory(active));
 
   for (const button of buttons) {
     button.addEventListener('click', () => showCategory(button));

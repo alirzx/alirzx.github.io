@@ -1,0 +1,1453 @@
+window.PORTFOLIO_PROJECTS = {
+  "agentic-soc": {
+    "title": "Agentic SOC",
+    "category": "Agentic AI & LLMs · Cybersecurity AI · Knowledge Systems · AI Infrastructure",
+    "cats": [
+      "agent",
+      "cyber",
+      "knowledge",
+      "infra",
+      "featured"
+    ],
+    "task": "Multi-agent security investigation",
+    "description": "An AI-powered security operations platform integrating SIEM alerts with coordinated investigation agents, historical context and structured findings. Engineering work spans agent orchestration, reasoning and tool interfaces, evidence-grounded reporting, privacy-preserving model access, durable ingestion and workspace-scoped knowledge retrieval. Temporal graph integration supports historical reconnaissance and analyst review.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Multi-agent systems",
+      "Splunk",
+      "GraphRAG",
+      "DLP"
+    ],
+    "organization": "Soorin Security",
+    "links": [
+      {
+        "label": "Agentic_SOC",
+        "url": "https://github.com/alirzx/Agentic_SOC"
+      }
+    ],
+    "url": "https://github.com/alirzx/Agentic_SOC",
+    "urlLabel": "GitHub repository"
+  },
+  "temporal-graph": {
+    "title": "Temporal Knowledge Graph",
+    "category": "Knowledge Systems · Agentic AI & LLMs · Cybersecurity AI · AI Infrastructure",
+    "cats": [
+      "knowledge",
+      "agent",
+      "cyber",
+      "infra",
+      "featured"
+    ],
+    "task": "Temporal and bitemporal knowledge engineering",
+    "description": "A standalone time-aware knowledge platform for security observations, entities and relationships. Work includes ontology design, durable entity resolution, alias history, temporal retrieval, provenance, semantic and hybrid search, reranking and bounded graph navigation. Agent tools expose entity context and historical evidence via MCP-oriented interfaces. The architecture uses Rust, PostgreSQL and vector retrieval.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Rust",
+      "PostgreSQL",
+      "pgvector",
+      "MCP",
+      "GraphRAG"
+    ],
+    "organization": "Soorin Security",
+    "links": [
+      {
+        "label": "Soorin_Bidirectional_Temporal_Knowledge_Graph",
+        "url": "https://github.com/alirzx/Soorin_Bidirectional_Temporal_Knowledge_Graph"
+      }
+    ],
+    "url": "https://github.com/alirzx/Soorin_Bidirectional_Temporal_Knowledge_Graph",
+    "urlLabel": "GitHub repository"
+  },
+  "document-intelligence": {
+    "title": "Organizational Wiki & Document Intelligence",
+    "category": "Knowledge Systems · NLP & Document AI · Agentic AI & LLMs",
+    "cats": [
+      "knowledge",
+      "nlp",
+      "agent",
+      "featured"
+    ],
+    "task": "Enterprise document knowledge acquisition and retrieval",
+    "description": "An enterprise knowledge intelligence project combining document scanning, layout and structured extraction, intelligent templates, semantic document linking and crawling. The modular architecture supports Persian document processing and retrieval workflows, with document provenance and reusable knowledge assets as design goals.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "OCR",
+      "Document intelligence",
+      "Semantic retrieval"
+    ],
+    "organization": "Enterprise AI",
+    "links": [
+      {
+        "label": "organizational-wiki-intelligence-doc-scanner",
+        "url": "https://github.com/alirzx/organizational-wiki-intelligence-doc-scanner"
+      },
+      {
+        "label": "organizational-wiki-intelligence-template-maker",
+        "url": "https://github.com/alirzx/organizational-wiki-intelligence-template-maker"
+      },
+      {
+        "label": "organizational-wiki-intelligence-doc-linker",
+        "url": "https://github.com/alirzx/organizational-wiki-intelligence-doc-linker"
+      },
+      {
+        "label": "organizational-wiki-intelligence-crawler",
+        "url": "https://github.com/alirzx/organizational-wiki-intelligence-crawler"
+      }
+    ],
+    "url": "https://github.com/alirzx/organizational-wiki-intelligence-doc-scanner",
+    "urlLabel": "GitHub repository"
+  },
+  "persian-stt": {
+    "title": "Soorin Persian Speech Recognition",
+    "category": "Speech & Audio · NLP & Document AI · AI Infrastructure",
+    "cats": [
+      "speech",
+      "nlp",
+      "infra",
+      "featured"
+    ],
+    "task": "Model-agnostic streaming and offline ASR",
+    "description": "A Persian speech-to-text service designed around a consistent inference interface for streaming and offline audio. Engineering focuses on model interchangeability, audio processing, deployment portability and CPU-oriented operation.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "ASR",
+      "Persian",
+      "Streaming",
+      "Inference"
+    ],
+    "organization": "Soorin Security",
+    "links": [
+      {
+        "label": "soorin_persian_STT",
+        "url": "https://github.com/alirzx/soorin_persian_STT"
+      }
+    ],
+    "url": "https://github.com/alirzx/soorin_persian_STT",
+    "urlLabel": "GitHub repository"
+  },
+  "cv1": {
+    "title": "Multi-Class Classification on Sport100 Dataset",
+    "category": "Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "01 March, 2022",
+    "url": "https://github.com/alirzx/Sport-Genre-100-Class-Classification",
+    "description": "Designed and implemented a deep learning model for multi-class classification on the Sport100 dataset, accurately distinguishing between 100 different sports categories. Leveraged transfer learning with pretrained models such as ResNet18, ResNet50, and YOLOv8m, achieving over 97% accuracy with YOLO. Employed fine-tuning, data augmentation, and optimization techniques to enhance model performance. This project showcases the power of AI in large-scale image classification tasks, demonstrating the effectiveness of deep learning in recognizing complex visual patterns.",
+    "images": [
+      "assets/img/portfolio/sport.png"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv2": {
+    "title": "Real-Time Self-Coaching System",
+    "category": "Computer Vision",
+    "task": "Human Pose Estimation(HPE)",
+    "date": "15 June, 2023",
+    "url": "https://github.com/alirzx/Selfcotching_project",
+    "description": "An advanced AI-powered fitness assistant that utilizes MediaPipe and YOLO-based pose estimation to analyze body movements in real time. The system detects and evaluates Squats and Lateral Double Raises, providing instant feedback on posture correctness while counting both correct and incorrect repetitions. By leveraging computer vision and deep learning, this self-coaching solution enhances workout efficiency, ensuring users maintain proper form without needing a personal trainer. 🚀💪",
+    "images": [
+      "assets/img/portfolio/mediapose.png"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Human Pose Estimation(HPE)"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv3": {
+    "title": "Virtual Emotion Classification",
+    "category": "Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "15 June, 2023",
+    "url": "https://github.com/alirzx/Emotion-Detection-using-YOLO-Large-Scale-Dataset-with-98-accuracy-",
+    "description": "Developed a high-accuracy emotion classification model to distinguish between stress and non-stress states using large-scale, high-quality data. Leveraged ResNet-18, ResNet-50, and YOLO for feature extraction and classification, achieving over 98% accuracy with YOLO. This project demonstrates the effectiveness of deep learning in mental health analysis, providing a robust solution for real-time emotion detection.",
+    "images": [
+      "assets/img/portfolio/stress.png"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv4": {
+    "title": "CIFAR100 Classification",
+    "category": "Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "15 June, 2023",
+    "url": "https://github.com/alirzx/Cifar100-Multi-Class-Classification-Using-Pretrained-Models",
+    "description": "Developed a deep learning model for multi-class image classification on the CIFAR-100 dataset, utilizing transfer learning with various pretrained models, including YOLOv8 and other state-of-the-art architectures. Implemented fine-tuning, data augmentation, and optimization strategies to enhance model generalization and accuracy. This project highlights the application of deep learning in complex image recognition tasks, demonstrating the effectiveness of pretrained models in handling diverse object categories.",
+    "images": [
+      "assets/img/portfolio/cifar100.png"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv5": {
+    "title": "Real-Time Instance Segmentation Using YOLOv8",
+    "category": "Computer Vision",
+    "task": "Instance Segmentation",
+    "date": "15 June, 2023",
+    "url": "https://github.com/alirzx/Real-time-Instance-Segmentation-Using-YOLOv8",
+    "description": "Implemented a real-time instance segmentation system using YOLOv8, enabling precise object detection and segmentation in dynamic environments through a user-friendly web app built with Streamlit. This solution empowers users to perform accurate, on-the-fly analysis for a wide range of applications.",
+    "images": [
+      "assets/img/portfolio/instance segmentation.png"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Instance Segmentation"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv6": {
+    "title": "MNIST Dataset Image Generation Using GAN",
+    "category": "Computer Vision · Generative AI",
+    "task": "Image Generation",
+    "date": "15 June, 2022",
+    "url": "https://github.com/alirzx/MNIST-Generation-Using-GAN",
+    "description": "Developed a Generative Adversarial Network (GAN) to generate high-quality, synthetic images from the MNIST dataset. This project showcases my expertise in generative AI, leveraging advanced machine learning techniques to create realistic handwritten digit images. The model demonstrates the power of GANs in learning complex data distributions and generating new samples that closely resemble real-world data.",
+    "images": [
+      "assets/img/portfolio/MNist1.png"
+    ],
+    "cats": [
+      "cv",
+      "gen"
+    ],
+    "tags": [
+      "GAN",
+      "MNIST"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv7": {
+    "title": "CIFAR-10 Image Classification",
+    "category": "Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "15 June, 2023",
+    "url": "https://github.com/alirzx/Cifar10-Classification-using-Custom-CNN-and-pretrained-Models",
+    "description": "A ten-class image classification study comparing custom convolutional networks and pretrained models. The workflow covers dataset preparation, supervised training, transfer learning and evaluation of classification performance.",
+    "images": [
+      "assets/img/portfolio/cifar10.png"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv8": {
+    "title": "Real-time Object Detection Using YOLOv8 model",
+    "category": "Computer Vision",
+    "task": "Object Detection",
+    "date": "15 June, 2022",
+    "url": "https://github.com/alirzx/Real-Time-Object-Detection-Using-Pretrained-Yolov8-Model-On-Webcam",
+    "description": "Developed a real-time object detection system using YOLOv8 models, enabling users to detect objects from images or live webcam feeds. The application was deployed using Streamlit, allowing users to select different YOLO models and save detection results. This project demonstrates the power of deep learning in real-time vision tasks, providing a user-friendly interface for object recognition.",
+    "images": [
+      "assets/img/portfolio/object1.jpeg"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Object Detection"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv9": {
+    "title": "Real-Time Face Mesh Using MediaPipe",
+    "category": "Computer Vision",
+    "task": "Face mesh estimation and tracking",
+    "date": "15 June, 2023",
+    "url": "https://github.com/alirzx/Realtime-Facemesh-Using-mediapipe",
+    "description": "Implemented a real-time facial landmark detection system using MediaPipe's Face Mesh solution. This project enables efficient and accurate tracking of facial key points with minimal computational overhead, making it suitable for applications such as augmented reality (AR), virtual avatars, and facial expression analysis.",
+    "images": [
+      "assets/img/portfolio/facemesh.png"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Face mesh estimation and tracking"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv10": {
+    "title": "Virtual Mouse with MediaPipe Hand Tracking Model",
+    "category": "Computer Vision",
+    "task": "Pose estimation & Tracking",
+    "date": "15 June, 2023",
+    "url": "https://github.com/alirzx/Virtual-Mouse-with-MediaPipe-Handtracking-Model",
+    "description": "Developed a real-time virtual mouse system using MediaPipe's hand tracking model, enabling touch-free computer interaction through intuitive hand gestures. This system allows users to move the cursor, click, and perform actions using hand movements, demonstrating the potential of AI-powered human-computer interaction.",
+    "images": [
+      "assets/img/portfolio/virtial mouse.jpg"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Pose estimation & Tracking"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv11": {
+    "title": "Eyeglasses Recommendation and Face Shape Classification",
+    "category": "Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "15 June, 2023",
+    "url": "https://github.com/alirzx/Human-Face-Shapes-Classification",
+    "description": "This project focuses on classifying human face shapes into five distinct categories using a custom Convolutional Neural Network (CNN). Accurately determining face shapes has practical applications in areas such as personalized recommendations for hairstyles, eyewear, and cosmetics.",
+    "images": [
+      "assets/img/portfolio/eye.png"
+    ],
+    "cats": [
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "cv12": {
+    "title": "Multimodal Vision Inference with Florence-2 and Rex-Omni",
+    "category": "Computer Vision · AI Infrastructure",
+    "task": "Object detection, visual grounding, and structured image annotations",
+    "date": "Selected work",
+    "url": "https://github.com/alirzx/Auto-Labeling-Service-Based-on-RexOmni-Arcitecture-",
+    "description": "A public demonstration of a multimodal vision API that produces structured annotations from images. It brings Florence-2 and Rex-Omni together for tasks such as object detection, visual grounding, OCR, and captioning, with optional visualizations and batch inference.",
+    "images": [
+      "assets/img/portfolio/rexomni_pic.png",
+      "assets/img/portfolio/auto_labeling_out.png"
+    ],
+    "cats": [
+      "cv",
+      "infra",
+      "featured"
+    ],
+    "tags": [
+      "Rex-Omni",
+      "Florence-2",
+      "Visual grounding"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical1": {
+    "title": "Alzheimer's Detection and Multi-Class Classification Using CNN and Pretrained Model",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Alzheimer-s-Detection-and-Multi-Class-Classification-using-Cnn-and-pretrained-model",
+    "description": "Developed a deep learning model for early detection and classification of Alzheimer's disease stages using Convolutional Neural Networks (CNNs) and pretrained models. This solution enhances the accuracy of medical diagnoses, facilitating early intervention and improved healthcare outcomes.",
+    "images": [
+      "assets/img/portfolio/alzheimer.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical2": {
+    "title": "Medical MNIST Classification Resnext50(6Class Dataset)",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Medical-MNIST-Classification-with-100-test-accuracy",
+    "description": "Fine-tuned the ResNeXt-50 model to classify medical conditions using the Medical MNIST dataset, achieving 100% accuracy on the test set. By leveraging the power of a pre-trained ResNeXt-50 model, the system was adapted for medical image classification with advanced techniques such as transfer learning, data augmentation, and mixed precision training. The model's performance was further enhanced through optimization of loss functions and evaluation with metrics like classification reports and confusion matrix. This project highlights the effectiveness of deep learning in medical diagnostics, demonstrating how fine-tuning pre-trained models can lead to exceptional results in healthcare applications.",
+    "images": [
+      "assets/img/portfolio/MedMNIST.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical3": {
+    "title": "Pneumonia Classification Using Deep CNN",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Pneumonia-Classification-Using-Deep-CNN",
+    "description": "Designed and implemented a deep learning-based pneumonia detection system using Convolutional Neural Networks (CNNs) on chest X-ray images. Leveraged transfer learning with pretrained models to enhance classification accuracy, contributing to automated medical diagnostics and early disease detection.",
+    "images": [
+      "assets/img/portfolio/pnumonia.jpeg",
+      "assets/img/portfolio/pnumonia.jpg"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical4": {
+    "title": "Skin Cancer Detection Using Transfer Learning and Pretrained Models",
+    "category": "Medical AI · Computer Vision",
+    "task": "Binary Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Skin-Cancer-Classification",
+    "description": "Designed and implemented a deep learning-based skin cancer classification system to distinguish between benign and malignant lesions. Leveraged both custom CNN architectures and state-of-the-art pre-trained models, including ResNet, DenseNet, VGG, and Inception v3, to enhance feature extraction and improve classification accuracy. The model was trained using extensive data preprocessing, augmentation techniques, and optimization strategies to achieve high performance. This project showcases the potential of AI in dermatology, aiding in early detection and diagnosis of skin cancer through automated image analysis.",
+    "images": [
+      "assets/img/portfolio/skin.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Binary Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical5": {
+    "title": "Binary Breast Cancer Detection on Mammogram Images Using Deep Neural Network Models",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Breast-Cancer-Binary-Mamogram-Image-Classification-Using-Custom-CNN-and-Pretrained-Models",
+    "description": "Developed a deep learning-based system for binary classification of breast cancer using mammogram images, distinguishing between malignant and benign cases. Implemented state-of-the-art models, including YOLO for advanced feature detection and EfficientNet and ResNet18 for robust classification. Leveraged transfer learning and optimized training techniques to enhance accuracy and generalization. This project highlights the application of AI in medical imaging, contributing to early breast cancer detection and improving diagnostic efficiency in healthcare.",
+    "images": [
+      "assets/img/portfolio/breast_mammogram.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical6": {
+    "title": "COVID-19 Detection Using Pretrained Models",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Covid-19-Binary-Classification",
+    "description": "Developed a deep learning model for binary classification of COVID-19 using chest X-ray images, distinguishing between COVID-positive and healthy cases. Utilized pretrained models such as ResNet18, VGG, DenseNet, and EfficientNet alongside a custom CNN to enhance feature extraction and classification accuracy. Applied transfer learning and optimization techniques to improve model generalization. This project demonstrates the role of AI in accelerating COVID-19 detection, aiding in automated diagnostics and medical decision-making.",
+    "images": [
+      "assets/img/portfolio/covid.jpg",
+      "assets/img/portfolio/covid.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical7": {
+    "title": "Multi Class Brain Tumour Classification",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Brain-Tumor-Multi-Class-Classification",
+    "description": "Developed and fine-tuned convolutional neural networks (CNNs) for multi-class classification of brain tumor images. Leveraged a combination of custom architectures and state-of-the-art pretrained models to achieve an impressive 97% accuracy, demonstrating proficiency in advanced image classification tasks.",
+    "images": [
+      "assets/img/portfolio/brain tumor.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical8": {
+    "title": "Diabetic Retinopathy Detection",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/diabetic-retinopathy-Classification",
+    "description": "Developed a deep learning model for multi-class image classification on the APTOS 2019 (JPG) dataset, utilizing transfer learning with various pretrained models, including ResNeXt-50 and other state-of-the-art architectures like Xception model. Implemented fine-tuning, data augmentation, and optimization strategies to enhance model generalization and accuracy. This project highlights the application of deep learning in complex image recognition tasks, demonstrating the effectiveness of pretrained models in handling diverse object categories.",
+    "images": [
+      "assets/img/portfolio/aptos.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical9": {
+    "title": "Knee Osteoarthritis Classification",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Knee-Osteoarthritis-Detection-Using-YOLO",
+    "description": "This project focuses on classifying knee osteoarthritis severity using medical images. The dataset includes labeled classes such as Normal,Osteopenia, and Osteoporosis. I implemented ResNeXt50, a powerful convolutional neural network, to accurately classify the images into their respective categories.",
+    "images": [
+      "assets/img/portfolio/KNEE.jpg"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical10": {
+    "title": "Binary Breast Cancer Classification Using MRI Images",
+    "category": "Medical AI · Computer Vision",
+    "task": "Binary Classification",
+    "date": "20 August, 2022",
+    "url": "https://github.com/alirzx/Breast-Cancer-Classification-using-Deep-Learning",
+    "description": "Developed a deep learning model for breast cancer detection and classification using convolutional neural networks and pretrained models. This solution focuses on improving diagnostic support through automated medical image analysis.",
+    "images": [
+      "assets/img/portfolio/breast_mri.jpg"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Binary Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical11": {
+    "title": "Electron Particle Segmentation Using YOLO Models",
+    "category": "Medical AI · Computer Vision",
+    "task": "Segmentation",
+    "date": "20 August, 2022",
+    "url": "",
+    "description": "Developed a deep learning model for electron particle detection and segmentation using YOLO-family architectures and convolutional neural networks.",
+    "images": [
+      "assets/img/portfolio/electron.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Segmentation"
+    ],
+    "organization": "Independent / selected research",
+    "links": [],
+    "urlLabel": "Repository not verified"
+  },
+  "medical12": {
+    "title": "Binary Breast Cancer Classification with Histopathological Images",
+    "category": "Medical AI · Computer Vision",
+    "task": "Classification",
+    "date": "3 April, 2024",
+    "url": "",
+    "urlLabel": "Private research repository - available on request",
+    "description": "This study introduces a deep learning model using ResNeXt50 for binary classification of breast tumors from BreaKHis dataset images. Fine-tuned with data augmentation, a hybrid loss function, and adaptive learning, it achieves 99.37% accuracy and 0.9976 AUC-ROC, offering a scalable solution for breast cancer diagnostics in digital pathology.",
+    "images": [
+      "assets/img/portfolio/breast_histo.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical13": {
+    "title": "BraCs Histopathology Classification with Contrastive Learning",
+    "category": "Medical AI · Computer Vision",
+    "task": "Classification",
+    "date": "3 April, 2024",
+    "url": "https://github.com/alirzx/BraCs-Dataset-Multi-Class-Classification-using-Contrastive-learning-based-methodes",
+    "description": "This study introduces several deep learning and deep CNNs arcitecture models like Efficientnet ,densenet and ResNeXt50 for Multiclass classification of breast tumors from BraCs dataset images. Fine-tuned with data augmentation, a hybrid loss function, and adaptive learning, it achieves 99.37% accuracy and 0.9976 AUC-ROC, offering a scalable solution for breast cancer diagnostics in digital pathology.",
+    "images": [
+      "assets/img/portfolio/bracs.png"
+    ],
+    "cats": [
+      "medical",
+      "cv",
+      "featured"
+    ],
+    "tags": [
+      "Contrastive learning",
+      "Histopathology"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical14": {
+    "title": "Multi-class Breast Cancer Classification with Thermography Images",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "3 April, 2024",
+    "url": "https://github.com/alirzx/BreastCancer-Classification-Using-ThermoGraphy-Images",
+    "description": "This project develops a deep learning-based approach for the multi-class classification of breast cancer using thermography images from the Breast Cancer Dataset (BCD). The system employs state-of-the-art convolutional neural network (CNN) architectures, including ResNet18, ResNet50, ResNeXt50, ResNeXt101, DenseNet201, and EfficientNet-B0, to classify thermal images into three distinct categories: normal, Sick, and Unknown_class. By harnessing the power of deep learning, this framework aims to provide a non-invasive, efficient, and accurate tool for early breast cancer detection.",
+    "images": [
+      "assets/img/portfolio/breast_thermo.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical15": {
+    "title": "Multi-class Sperm Morphology Classification",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "3 April, 2024",
+    "url": "https://github.com/alirzx/Sperm-Morphology-Images-Multi-Class-Classification",
+    "description": "This project develops a deep learning-based approach for the multi-class classification of sperm morphology using high-resolution microscopic images from a Sperm Morphology Dataset. The system leverages advanced convolutional neural network (CNN) architectures, such as ResNet18, ResNet50, ResNeXt50, DenseNet201, and EfficientNet-B0, to classify sperm images into distinct categories based on morphological characteristics: normal, abnormal, and unknown. By utilizing deep learning, this framework aims to provide an accurate, automated, and efficient tool for assessing sperm quality, supporting fertility diagnostics and reproductive health.",
+    "images": [
+      "assets/img/portfolio/SMIDS Sperm.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical16": {
+    "title": "Mice Brain Cells Slice Semantic Segmentation",
+    "category": "Medical AI · Computer Vision",
+    "task": "Semantic Segmentation",
+    "date": "3 April, 2024",
+    "url": "https://github.com/alirzx/Mice-Brain-Cells-Slice-Semantic-Segmentation-From-Fluorescence-Microscope-Images",
+    "description": "This project employs a U-Net, a convolutional neural network, for semantic segmentation of fluorescent neuronal cells in a dataset of 283 microscopy images (512x512 pixels, 144 train, 69 validation, 70 test). Developed with PyTorch, the model uses a combined BCE+Dice loss, AdamW optimization with weight decay, dropout regularization, and a ReduceLROnPlateau scheduler to enhance performance. The dataset includes 31 manually and 252 semi-automatically segmented images, addressing class imbalance through loss weighting. Early stopping and gradient clipping ensure stability, while visualization tools plot metrics (loss, IoU, Dice) and sample predictions, achieving improved segmentation accuracy for neuronal cell analysis.",
+    "images": [
+      "assets/img/portfolio/BrainCell_Segment.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Semantic Segmentation"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "medical17": {
+    "title": "Sperm Colorized Images 3Class Dataset Classification",
+    "category": "Medical AI · Computer Vision",
+    "task": "Multi-Class Classification",
+    "date": "30 April, 2024",
+    "url": "https://github.com/alirzx/Sperm-Morphology-Colorized-Images-Dataset-3Class-Classification",
+    "description": "This project classifies sperm cells into Normal Sperm, Non-Sperm, and Abnormal Sperm using a dataset of colorized microscopy images. Built with PyTorch, the model employs a convolutional neural network (CNN) for accurate sperm morphology analysis. The dataset, split into training, validation, and test sets, is preprocessed to a uniform 224x224 resolution using Albumentations for augmentation (flips, rotations, color jitter) and normalization. A custom SpermMorphologyDataset class ensures robust data loading, addressing issues like inconsistent image sizes and class label mismatches through validated preprocessing pipelines. The model optimizes performance with a tailored loss function and training strategy, achieving reliable classification for fertility assessment, with visualizations of sample predictions and performance metrics.",
+    "images": [
+      "assets/img/portfolio/sperm_colorized.png"
+    ],
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "tags": [
+      "Multi-Class Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "biomed1": {
+    "title": "Emotion Recognition with 1D CNN using EEG Processing",
+    "category": "Biomedical Signals · Machine Learning",
+    "task": "Signal Analysis & Classification",
+    "date": "10 January, 2023",
+    "url": "https://github.com/alirzx/feeling-emotions-Classification-Using-Brainwave-EEG-Modeling",
+    "description": "This project utilizes a 1D Convolutional Neural Network (CNN) to classify emotions from an unspecified EEG dataset, achieving an outstanding 99% test accuracy. The model, developed with PyTorch, leverages advanced techniques including AdamW optimization, dropout for regularization, and early stopping to ensure reliable and robust performance. Preprocessing involves feature normalization and stratified splitting to preserve data integrity. This highly accurate solution showcases the effectiveness of 1D CNNs for real-time emotion detection in brain-computer interface applications.",
+    "images": [
+      "assets/img/portfolio/eegproject.png"
+    ],
+    "cats": [
+      "bio",
+      "ml"
+    ],
+    "tags": [
+      "Signal Analysis & Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "biomed2": {
+    "title": "EEG Hand Movement Classification",
+    "category": "Biomedical Signals · Machine Learning",
+    "task": "Signal Analysis & Classification",
+    "date": "10 January, 2023",
+    "url": "https://github.com/alirzx/Hand-Movement-Classification-Using-EEG-data-and-Hybrid-Models",
+    "description": "The objective of this project is to develop and evaluate machine learning models for classifying EEG signals captured during hand movements. The dataset comprises preprocessed EEG recordings from 14 channels, transformed into frequency domain features. Various deep learning architectures are implemented and compared to determine the most effective approach for EEG signal classification.",
+    "images": [
+      "assets/img/portfolio/HandMovement.png"
+    ],
+    "cats": [
+      "bio",
+      "ml"
+    ],
+    "tags": [
+      "Signal Analysis & Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "biomed3": {
+    "title": "Motor Imagery Decoding with Hybrid Spiking–Attention Networks",
+    "category": "Biomedical Signals · Machine Learning",
+    "task": "EEG Analysis & Motor Imagery Classification",
+    "date": "January 2024",
+    "url": "https://github.com/alirzx/MotorImagary-Classification-using-Hybrid-SNN-and-Advance-method",
+    "description": "\n    This project presents a hybrid neural framework for decoding motor imagery tasks from electroencephalography (EEG) signals, with a focus on efficiency, temporal modeling, and biological plausibility.\n\n    The proposed model, SpiTranNet-LIF, integrates spiking neural dynamics with transformer-based self-attention mechanisms to capture both local temporal features and long-range contextual dependencies in EEG data. Adaptive Leaky Integrate-and-Fire (LIF) neurons enable sparse, event-driven computation, making the architecture suitable for real-time and resource-constrained brain–computer interface (BCI) systems.\n\n    The framework is evaluated on the BCI Competition IV-2a dataset for left-hand versus right-hand motor imagery classification. Experimental results demonstrate strong classification performance, robustness across subjects, and low computational overhead, highlighting the potential of hybrid spiking–transformer models for next-generation EEG-based BCI applications.\n    ",
+    "images": [
+      "assets/img/portfolio/bciiv2a.png",
+      "assets/img/portfolio/MI_LR.jpg"
+    ],
+    "cats": [
+      "bio",
+      "ml",
+      "featured"
+    ],
+    "tags": [
+      "EEG",
+      "SNN",
+      "Attention"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "system1": {
+    "title": "PixCell: Emergency Brain CT Triage",
+    "category": "Medical AI · Computer Vision · AI Infrastructure",
+    "task": "Brain CT triage, hemorrhage quantification, fracture probability, and midline-shift estimation",
+    "date": "2026",
+    "url": "",
+    "urlLabel": "Private repository - available on request",
+    "description": "PixCell is a private emergency neuroradiology project built around the IAAA 2026 Brain CT Triage Challenge. Instead of directly predicting a triage class, the system estimates clinically meaningful intermediate outputs including five intracranial hemorrhage subtype volumes, skull fracture probability, and midline shift. These interpretable outputs are converted into non-urgent, urgent, or critical triage labels through a fixed clinical rule, making the pipeline easier to audit and align with clinical decision-making. The research separates intermediate target estimation from decision rules; this is a challenge-oriented research system, not a clinically validated diagnostic product.",
+    "images": [
+      "assets/img/portfolio/brain tumor.png"
+    ],
+    "cats": [
+      "medical",
+      "cv",
+      "infra",
+      "featured"
+    ],
+    "tags": [
+      "Brain CT",
+      "Interpretable modeling",
+      "Triage"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "system2": {
+    "title": "Asset Intelligence Platform",
+    "category": "Cybersecurity AI · Machine Learning · AI Infrastructure",
+    "task": "Asset discovery, hierarchical classification and behavioral intelligence",
+    "date": "2026",
+    "url": "",
+    "urlLabel": "Private product case study",
+    "description": "A production-grade machine learning system for classifying network-connected devices into a hierarchical asset taxonomy. The design supports raw network logs such as Zeek, Nmap, and DHCP as well as engineered tabular features, then routes predictions through hierarchical classifiers for domain, category, asset type, and sector tags. The platform is designed for SOC enrichment, inventory intelligence, and operational security workflows where asset context matters for incident response. The broader product work includes asset identification and fingerprinting, representation learning, clustering, and research into usage forecasting, anomaly detection and UEBA. The classification and discovery engines form complementary components of the asset intelligence architecture.",
+    "images": [
+      "assets/img/portfolio/data engineering.jpg"
+    ],
+    "cats": [
+      "cyber",
+      "ml",
+      "infra",
+      "featured"
+    ],
+    "tags": [
+      "Asset taxonomy",
+      "Telemetry",
+      "Hierarchical ML"
+    ],
+    "organization": "Soorin Security",
+    "links": []
+  },
+  "system3": {
+    "title": "Jail Reporter: AI Video Analytics Platform",
+    "category": "Computer Vision · AI Infrastructure",
+    "task": "People tracking, line counting, face recognition, and emotion inference",
+    "date": "2026",
+    "url": "",
+    "urlLabel": "Private repository - available on request",
+    "description": "Jail Reporter is a modular AI video analytics platform for surveillance and forensic-style workflows. It combines YOLO-based person detection, multi-object tracking, line-based people counting, ArcFace identity recognition, and facial emotion inference behind operational Streamlit dashboards and CLI pipelines. The system is structured for offline and secure environments, with configurable thresholds, identity enrollment, and reusable processing modules.",
+    "images": [
+      "assets/img/portfolio/object1.jpeg"
+    ],
+    "cats": [
+      "cv",
+      "infra"
+    ],
+    "tags": [
+      "Video analytics",
+      "Object detection",
+      "Tracking"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "system4": {
+    "title": "XAUUSD Volatility Forecasting Platform",
+    "category": "Machine Learning · AI Infrastructure",
+    "task": "Multi-timeframe volatility forecasting, model registry, API inference, and monitoring",
+    "date": "2026",
+    "url": "",
+    "urlLabel": "Private repository - available on request",
+    "description": "A production-oriented forecasting platform for future realized volatility of XAUUSD. The system covers the full lifecycle from OHLCV cleaning, feature engineering, causal sequence creation, chronological model training, model bundle export, production registry promotion, FastAPI inference, Streamlit operations, SQLite prediction storage, delayed labeling, and monitoring. The champion model uses a multi-branch LSTM approach to predict log-relative future realized volatility over a four-hour horizon. Evaluation is based on chronological data splits and monitoring of delayed outcomes, with model lifecycle management separated from live inference.",
+    "images": [
+      "assets/img/portfolio/bitcoin.png"
+    ],
+    "cats": [
+      "ml",
+      "infra",
+      "featured"
+    ],
+    "tags": [
+      "LSTM",
+      "Forecasting",
+      "MLOps"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "ml1": {
+    "title": "Bitcoin Volatility Forecasting",
+    "category": "Machine Learning",
+    "task": "Predictive Modeling for Bitcoin Volatility",
+    "date": "05 April, 2023",
+    "url": "https://github.com/alirzx/Bitcoin-Volatility-Forcasting-Using-RNNs-and-Statistical-Methods",
+    "description": "Developed an advanced forecasting model combining Recurrent Neural Networks (RNNs) with statistical techniques such as ARIMA, GARCH, and TARCH to predict Bitcoin price volatility. This hybrid model leverages both deep learning and time-series analysis to deliver accurate volatility predictions, providing valuable insights for investors and financial analysts aiming to make informed decisions in cryptocurrency markets.",
+    "images": [
+      "assets/img/portfolio/bitcoin.png"
+    ],
+    "cats": [
+      "ml"
+    ],
+    "tags": [
+      "RNN",
+      "ARIMA",
+      "GARCH",
+      "TARCH"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "ml2": {
+    "title": "Heart Failure Prediction",
+    "category": "Machine Learning · Medical AI",
+    "task": "Multi-Class Classification",
+    "date": "04 April, 2022",
+    "url": "https://github.com/alirzx/Heart-Failure-Prediction-Using-ML-Algorithms",
+    "description": "Developed machine learning and deep learning classification models for heart failure prediction using structured clinical features.",
+    "images": [
+      "assets/img/portfolio/heart.jpg"
+    ],
+    "cats": [
+      "ml",
+      "medical"
+    ],
+    "tags": [
+      "Clinical tabular ML",
+      "Classification"
+    ],
+    "organization": "Independent / selected research",
+    "links": []
+  },
+  "soorin-copilot": {
+    "title": "Soorin Copilot",
+    "category": "Agentic AI & LLMs · Knowledge Systems · Cybersecurity AI",
+    "cats": [
+      "agent",
+      "knowledge",
+      "cyber",
+      "featured"
+    ],
+    "task": "Knowledge-aware cybersecurity assistant",
+    "description": "An LLM-powered assistant for asset intelligence and security operations. The work combines retrieval-augmented generation, graph-aware context, semantic search, contextual memory and agentic tools to support evidence-grounded analysis.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "LLM",
+      "RAG",
+      "GraphRAG",
+      "Agents"
+    ],
+    "organization": "Soorin Security",
+    "links": [
+      {
+        "label": "Soorin_Copilot",
+        "url": "https://github.com/alirzx/Soorin_Copilot"
+      }
+    ],
+    "url": "https://github.com/alirzx/Soorin_Copilot",
+    "urlLabel": "GitHub repository"
+  },
+  "privacy-gateway": {
+    "title": "Agent Data Privacy Gateway",
+    "category": "Cybersecurity AI · AI Infrastructure · Agentic AI & LLMs",
+    "cats": [
+      "cyber",
+      "infra",
+      "agent",
+      "featured"
+    ],
+    "task": "Privacy-preserving model access",
+    "description": "A privacy-oriented service for LLM and agent workflows, focused on sensitive-data handling, reversible tokenization and controlled inference integration. The architecture separates protection of input data from downstream model processing.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "DLP",
+      "Tokenization",
+      "Secure inference"
+    ],
+    "organization": "Soorin Security",
+    "links": [
+      {
+        "label": "Agent_Data_privacy_gateway",
+        "url": "https://github.com/alirzx/Agent_Data_privacy_gateway"
+      }
+    ],
+    "url": "https://github.com/alirzx/Agent_Data_privacy_gateway",
+    "urlLabel": "GitHub repository"
+  },
+  "business-assistant": {
+    "title": "Business Agentic Assistant",
+    "category": "Agentic AI & LLMs · Knowledge Systems · AI Infrastructure",
+    "cats": [
+      "agent",
+      "knowledge",
+      "infra",
+      "featured"
+    ],
+    "task": "Enterprise assistant and workflow automation",
+    "description": "An enterprise agentic assistant project exploring language-model interfaces, business context retrieval and tool-assisted workflows. The case study presents its purpose without disclosing private implementation details.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "LLM",
+      "Enterprise agents",
+      "Automation"
+    ],
+    "organization": "Enterprise AI",
+    "links": [],
+    "url": "",
+    "urlLabel": "Case study · source not publicly available"
+  },
+  "voxcell": {
+    "title": "VoxCell",
+    "category": "Speech & Audio · AI Infrastructure",
+    "cats": [
+      "speech",
+      "infra"
+    ],
+    "task": "Speech and audio intelligence",
+    "description": "An applied audio intelligence project focused on speech-processing capabilities and reusable audio workflows. Source implementation is private; detailed model and performance claims are not published.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Speech AI",
+      "Audio processing"
+    ],
+    "organization": "Selected applied AI",
+    "links": [],
+    "url": "",
+    "urlLabel": "Case study · source not publicly available"
+  },
+  "sentiment": {
+    "title": "Persian Sentiment Analysis",
+    "category": "NLP & Document AI · Machine Learning",
+    "cats": [
+      "nlp",
+      "ml"
+    ],
+    "task": "Persian text classification",
+    "description": "A modular NLP service for sentiment classification of Persian text, focused on reusable text-processing and inference interfaces.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Persian NLP",
+      "Classification"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "superApp_persian_sentiment_analysis_module",
+        "url": "https://github.com/alirzx/superApp_persian_sentiment_analysis_module"
+      }
+    ],
+    "url": "https://github.com/alirzx/superApp_persian_sentiment_analysis_module",
+    "urlLabel": "GitHub repository"
+  },
+  "diarization": {
+    "title": "Speaker Diarization",
+    "category": "Speech & Audio · AI Infrastructure",
+    "cats": [
+      "speech",
+      "infra"
+    ],
+    "task": "Speaker segmentation",
+    "description": "A speech processing module for identifying speaker segments in audio and organizing speaker turns for downstream transcription and analysis.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Audio",
+      "Diarization"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "superApp_speaker_diarization_module",
+        "url": "https://github.com/alirzx/superApp_speaker_diarization_module"
+      }
+    ],
+    "url": "https://github.com/alirzx/superApp_speaker_diarization_module",
+    "urlLabel": "GitHub repository"
+  },
+  "image-search": {
+    "title": "Semantic Image Search",
+    "category": "Computer Vision · Knowledge Systems",
+    "cats": [
+      "cv",
+      "knowledge"
+    ],
+    "task": "Image retrieval",
+    "description": "An image search module for retrieving visually or semantically related images through an AI-oriented retrieval workflow.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Image retrieval",
+      "Multimodal AI"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "superApp_image_search_engine_module",
+        "url": "https://github.com/alirzx/superApp_image_search_engine_module"
+      }
+    ],
+    "url": "https://github.com/alirzx/superApp_image_search_engine_module",
+    "urlLabel": "GitHub repository"
+  },
+  "background-removal": {
+    "title": "Image Background Removal",
+    "category": "Computer Vision · AI Infrastructure",
+    "cats": [
+      "cv",
+      "infra"
+    ],
+    "task": "Foreground segmentation",
+    "description": "A reusable computer vision module for separating foreground subjects from image backgrounds and integrating the operation into applications.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Segmentation",
+      "Image processing"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "superApp_background_removal_module",
+        "url": "https://github.com/alirzx/superApp_background_removal_module"
+      }
+    ],
+    "url": "https://github.com/alirzx/superApp_background_removal_module",
+    "urlLabel": "GitHub repository"
+  },
+  "forecasting": {
+    "title": "Time-Series Forecasting Module",
+    "category": "Machine Learning · AI Infrastructure",
+    "cats": [
+      "ml",
+      "infra"
+    ],
+    "task": "Predictive time-series modeling",
+    "description": "A modular forecasting project for modeling temporal observations and producing future estimates through a reusable service interface.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Time series",
+      "Forecasting"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "superApp_timeseries_forecasting_module",
+        "url": "https://github.com/alirzx/superApp_timeseries_forecasting_module"
+      }
+    ],
+    "url": "https://github.com/alirzx/superApp_timeseries_forecasting_module",
+    "urlLabel": "GitHub repository"
+  },
+  "signature-stamp": {
+    "title": "Signature & Stamp Detection",
+    "category": "Computer Vision · NLP & Document AI",
+    "cats": [
+      "cv",
+      "nlp"
+    ],
+    "task": "Document visual detection",
+    "description": "A document computer vision module for detecting signatures and stamps as part of structured document processing.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Document AI",
+      "Object detection"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "superApp_signature_stamp_detection",
+        "url": "https://github.com/alirzx/superApp_signature_stamp_detection"
+      }
+    ],
+    "url": "https://github.com/alirzx/superApp_signature_stamp_detection",
+    "urlLabel": "GitHub repository"
+  },
+  "audio-classification": {
+    "title": "Audio Classification",
+    "category": "Speech & Audio · Machine Learning",
+    "cats": [
+      "speech",
+      "ml"
+    ],
+    "task": "Audio classification",
+    "description": "A modular audio intelligence project focused on classifying audio inputs for downstream application workflows.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Audio ML",
+      "Classification"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "superApp_audio_classification_module",
+        "url": "https://github.com/alirzx/superApp_audio_classification_module"
+      }
+    ],
+    "url": "https://github.com/alirzx/superApp_audio_classification_module",
+    "urlLabel": "GitHub repository"
+  },
+  "cifar-gan": {
+    "title": "CIFAR-10 Image Generation",
+    "category": "Generative AI · Computer Vision",
+    "cats": [
+      "gen",
+      "cv"
+    ],
+    "task": "Generative adversarial learning",
+    "description": "An image generation experiment using GANs on CIFAR-10, investigating adversarial training and learned image distributions.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "GAN",
+      "CIFAR-10"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "Cifar10-Image-Generation-Using-GANs",
+        "url": "https://github.com/alirzx/Cifar10-Image-Generation-Using-GANs"
+      }
+    ],
+    "url": "https://github.com/alirzx/Cifar10-Image-Generation-Using-GANs",
+    "urlLabel": "GitHub repository"
+  },
+  "brain-yolo": {
+    "title": "Brain Tumor Detection with YOLO11",
+    "category": "Medical AI · Computer Vision",
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "task": "Object detection research",
+    "description": "A medical imaging research project fine-tuning YOLO11n for brain tumor localization. The work is a model-development experiment rather than a clinical diagnostic system.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "YOLO11",
+      "Fine-tuning"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "Brain-Tumor-Detection-Using-YOLO11n-finetuning",
+        "url": "https://github.com/alirzx/Brain-Tumor-Detection-Using-YOLO11n-finetuning"
+      }
+    ],
+    "url": "https://github.com/alirzx/Brain-Tumor-Detection-Using-YOLO11n-finetuning",
+    "urlLabel": "GitHub repository"
+  },
+  "image-yolo": {
+    "title": "Object Detection on Images",
+    "category": "Computer Vision",
+    "cats": [
+      "cv"
+    ],
+    "task": "Pretrained object detection",
+    "description": "A computer vision experiment applying pretrained YOLOv8 models to still images, focusing on object localization and inference.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "YOLOv8",
+      "Detection"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "Object-Detection-on-image-using-pretrained-YOLOv8-Model",
+        "url": "https://github.com/alirzx/Object-Detection-on-image-using-pretrained-YOLOv8-Model"
+      }
+    ],
+    "url": "https://github.com/alirzx/Object-Detection-on-image-using-pretrained-YOLOv8-Model",
+    "urlLabel": "GitHub repository"
+  },
+  "cancer-regression": {
+    "title": "Cancer Regression Modeling",
+    "category": "Machine Learning · Medical AI",
+    "cats": [
+      "ml",
+      "medical"
+    ],
+    "task": "Regression research",
+    "description": "A statistical learning project exploring regression on cancer-related data, emphasizing predictive modeling and evaluation.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Regression",
+      "ML"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "Cancer-Regression-project",
+        "url": "https://github.com/alirzx/Cancer-Regression-project"
+      }
+    ],
+    "url": "https://github.com/alirzx/Cancer-Regression-project",
+    "urlLabel": "GitHub repository"
+  },
+  "medical-cost": {
+    "title": "Individual Medical Cost Prediction",
+    "category": "Machine Learning",
+    "cats": [
+      "ml"
+    ],
+    "task": "Tabular regression",
+    "description": "A predictive modeling study estimating individual medical costs from structured features and evaluating regression approaches.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Regression",
+      "Tabular ML"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "Individual-Medical-Costs-Prediction",
+        "url": "https://github.com/alirzx/Individual-Medical-Costs-Prediction"
+      }
+    ],
+    "url": "https://github.com/alirzx/Individual-Medical-Costs-Prediction",
+    "urlLabel": "GitHub repository"
+  },
+  "laptop-price": {
+    "title": "Laptop Price Prediction",
+    "category": "Machine Learning",
+    "cats": [
+      "ml"
+    ],
+    "task": "Random forest regression",
+    "description": "A machine learning experiment using random forest regression to model laptop prices from structured product features.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Random forest",
+      "Regression"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "laptop-price-prediction-using-randomforest-regressor",
+        "url": "https://github.com/alirzx/laptop-price-prediction-using-randomforest-regressor"
+      }
+    ],
+    "url": "https://github.com/alirzx/laptop-price-prediction-using-randomforest-regressor",
+    "urlLabel": "GitHub repository"
+  },
+  "wine-quality": {
+    "title": "Wine Quality Regression Dataset Study",
+    "category": "Machine Learning",
+    "cats": [
+      "ml"
+    ],
+    "task": "Regression benchmark",
+    "description": "A statistical machine learning study using a public wine-quality dataset as a regression benchmark, focusing solely on feature modeling and evaluation.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Regression",
+      "Tabular ML"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "Wine-Quality-Regression",
+        "url": "https://github.com/alirzx/Wine-Quality-Regression"
+      }
+    ],
+    "url": "https://github.com/alirzx/Wine-Quality-Regression",
+    "urlLabel": "GitHub repository"
+  },
+  "netflix": {
+    "title": "Netflix Movies & TV Classification",
+    "category": "Machine Learning",
+    "cats": [
+      "ml"
+    ],
+    "task": "Content classification",
+    "description": "A structured-data classification project exploring patterns in film and television catalog records.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Classification",
+      "Tabular ML"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "Netflix-Movies-Tvshow-Classification",
+        "url": "https://github.com/alirzx/Netflix-Movies-Tvshow-Classification"
+      }
+    ],
+    "url": "https://github.com/alirzx/Netflix-Movies-Tvshow-Classification",
+    "urlLabel": "GitHub repository"
+  },
+  "healthcare": {
+    "title": "Healthcare Prediction",
+    "category": "Machine Learning · Medical AI",
+    "cats": [
+      "ml",
+      "medical"
+    ],
+    "task": "Predictive modeling research",
+    "description": "A machine learning study on structured healthcare data, comparing predictive models and evaluating classification performance.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Clinical data",
+      "ML"
+    ],
+    "organization": "",
+    "links": [
+      {
+        "label": "Healthcare-Prediction-using-ML-Algorithms",
+        "url": "https://github.com/alirzx/Healthcare-Prediction-using-ML-Algorithms"
+      }
+    ],
+    "url": "https://github.com/alirzx/Healthcare-Prediction-using-ML-Algorithms",
+    "urlLabel": "GitHub repository"
+  },
+  "robust-histopathology": {
+    "title": "Robust Breast Cancer Classification Across Magnifications",
+    "category": "Medical AI · Computer Vision",
+    "cats": [
+      "medical",
+      "cv",
+      "featured"
+    ],
+    "task": "Hybrid loss and fine-tuning research",
+    "description": "A histopathology research project investigating robust image classification across magnification levels using fine-tuning and hybrid loss modeling. No clinical validation or benchmark claim is made here.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Hybrid loss",
+      "Transfer learning"
+    ],
+    "organization": "",
+    "links": [],
+    "url": "",
+    "urlLabel": "Case study · source not publicly available"
+  },
+  "brain-ct-hybrid": {
+    "title": "Brain CT Multiclass Classification",
+    "category": "Medical AI · Computer Vision",
+    "cats": [
+      "medical",
+      "cv"
+    ],
+    "task": "Hybrid deep learning research",
+    "description": "A brain CT image classification research project exploring hybrid deep learning methods for multiclass prediction. The source is not publicly available.",
+    "date": "Selected work",
+    "images": [],
+    "tags": [
+      "Brain CT",
+      "Deep learning"
+    ],
+    "organization": "",
+    "links": [],
+    "url": "",
+    "urlLabel": "Case study · source not publicly available"
+  }
+};
