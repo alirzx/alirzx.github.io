@@ -186,7 +186,7 @@
                 This work studies binary breast cancer classification from histopathological images using a deployment-aware medical AI workflow. The goal is to support reliable benign-versus-malignant screening while keeping the experimental protocol rigorous enough for clinical research settings.
               </p>
               <p>
-                Using the BreaKHis dataset (7,909 images at 40x, 100x, 200x, and 400x magnifications), the model is fine-tuned with a patient-wise split to reduce leakage risk. A diverse augmentation pipeline and a hybrid loss function (weighted BCE plus hard triplet loss) improve generalization and embedding separability. The model achieves 99.37% test accuracy and an AUC-ROC of 0.9976, demonstrating stable performance across magnification levels.
+                Using the BreaKHis dataset (7,909 images at 40x, 100x, 200x, and 400x magnifications), the model is fine-tuned with a patient-wise split to reduce leakage risk. A diverse augmentation pipeline and a hybrid loss function (weighted BCE plus hard triplet loss) improve generalization and embedding separability. The submitted manuscript reports 99.37% test accuracy and an AUC-ROC of 0.9976, demonstrating stable performance across magnification levels.
               </p>
             </section>
 
@@ -224,16 +224,16 @@
             <section id="results" class="paper-section">
               <h3>Evaluation & Results</h3>
               <p>
-                <strong>Overall Accuracy:</strong> 99.37% with strong magnification-level performance: 40x: 100%, 100x: 99.54%, 200x: 99.49%, 400x: 98.33%.
+                <strong>Reported Overall Accuracy:</strong> 99.37% with strong magnification-level performance: 40x: 100%, 100x: 99.54%, 200x: 99.49%, 400x: 98.33%.
               </p>
               <p>
                 <strong>Other Models:</strong> ResNeXt+CBAM: 99.24% overall, improved AUC-ROC at some levels. ViT-B/16: 98.86% accuracy, excels at high magnifications. DenseNet201: 98.23%, lower at higher resolutions.
               </p>
               <p>
-                Training curves show fast convergence (~54 epochs) with minimal overfitting. Confusion matrices and AUC-ROC confirm robustness. Proposed framework achieves state-of-the-art performance in binary breast cancer classification.
+                Training curves show fast convergence (~54 epochs) with minimal overfitting. Confusion matrices and AUC-ROC confirm robustness. The submitted study reports strong performance on its specific experimental split.
               </p>
               <p>
-                Hybrid loss + advanced augmentation ensures high accuracy, generalization, and robust embedding separation. Multi-resolution evaluation proves applicability across clinical histopathology images. Future work includes transformer-CNN hybrids, attention modules, and multi-class classification.
+                Hybrid loss + advanced augmentation ensures high accuracy, generalization, and robust embedding separation. The multi-resolution evaluation describes benchmark performance, not clinical validation. Future work includes transformer-CNN hybrids, attention modules, and multi-class classification.
               </p>
             </section>
 

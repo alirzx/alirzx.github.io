@@ -186,6 +186,7 @@
         document.getElementById('description-title').textContent = project.title;
         document.getElementById('description-text').textContent = project.description;
         const extra = document.getElementById('project-extra');
+        if (project.publication) { const a = document.createElement('a'); a.href = project.publication; a.textContent = 'Related research publication'; const line = document.createElement('p'); line.append(a); extra.append(line); }
         function section(title, values) { if (!values.length) return; const heading=document.createElement('h3');heading.textContent=title;extra.append(heading);const ul=document.createElement('ul');for(const value of values){const li=document.createElement('li');li.textContent=value;ul.append(li);}extra.append(ul); }
         section('Technical focus',project.tags || []);
         if(project.organization) section('Context',[project.organization]);

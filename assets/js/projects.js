@@ -10,7 +10,7 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "Multi-agent security investigation",
-    "description": "An AI-powered security operations platform integrating SIEM alerts with coordinated investigation agents, historical context and structured findings. Engineering work spans agent orchestration, reasoning and tool interfaces, evidence-grounded reporting, privacy-preserving model access, durable ingestion and workspace-scoped knowledge retrieval. Temporal graph integration supports historical reconnaissance and analyst review.",
+    "description": "An AI-powered security operations platform integrating SIEM alerts with specialized agents for reconnaissance, forensic analysis, response planning and reporting. My engineering contributions span agent orchestration, structured investigation state, tool integration, historical evidence retrieval, and privacy-aware model requests.\n\nThe platform connects investigation workflows to a temporal knowledge graph through workspace-scoped retrieval. Durable ingestion and reconciliation support the exchange of security observations, while regression tests and operational checks support reliable deployment. The design supports analyst review rather than assuming autonomous findings are always correct.",
     "date": "Selected work",
     "images": [
       "assets/img/portfolio/agentic-soc/product-landing.png"
@@ -45,7 +45,7 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "Temporal and bitemporal knowledge engineering",
-    "description": "A standalone time-aware knowledge platform for security observations, entities and relationships. Work includes ontology design, durable entity resolution, alias history, temporal retrieval, provenance, semantic and hybrid search, reranking and bounded graph navigation. Agent tools expose entity context and historical evidence via MCP-oriented interfaces. The architecture uses Rust, PostgreSQL and vector retrieval.",
+    "description": "A standalone temporal and bitemporal knowledge graph for evolving security knowledge. My work encompasses ontology and relation modeling, durable entity identities and aliases, time-aware entity resolution, provenance, temporal history and bounded graph navigation.\n\nThe retrieval architecture combines lexical and vector search, embeddings and reranking. Agent-facing MCP interfaces expose entity resolution, historical evidence and contextual retrieval. The system uses Rust, PostgreSQL and pgvector with distributed inference services; same-address observations can be retrieved without conflating distinct network identities.",
     "date": "Selected work",
     "images": [
       "assets/img/portfolio/temporal-graph/graph-workspace.png"
@@ -80,7 +80,7 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "From source documents to an editable, searchable organizational wiki",
-    "description": "The Organizational Wiki Platform turns source documents into structured, editable wiki pages. Reviewers can compare the generated sections with the original document, make corrections, and publish an approved version for search.\n\n1. Document Scanner: Extracts text with OCR and identifies layout regions such as tables, figures, stamps, and signatures. It preserves page order and produces a unified layout for the next stage.\n\n2. Wiki Sectioner (Template Maker): Reconstructs the extracted text and page elements as ordered wiki sections, ready for editorial review. It can also export the structured result as Markdown or DOCX.\n\n3. Document Linker: Chunks and indexes published wiki versions, then uses BGE-M3 embeddings, Qdrant hybrid search, and reranking to find relevant sections. Draft edits stay out of the published search index.",
+    "description": "The Organizational Wiki Platform turns source documents into structured, editable wiki pages. Reviewers can compare the generated sections with the original document, make corrections, and publish an approved version for search.\n\n1. Document Scanner: Extracts text with OCR and identifies layout regions such as tables, figures, stamps, and signatures. It preserves page order and produces a unified layout for the next stage.\n\n2. Wiki Sectioner (Template Maker): Reconstructs the extracted text and page elements as ordered wiki sections, ready for editorial review. It can also export the structured result as Markdown or DOCX.\n\n3. Document Linker: Chunks and indexes published wiki versions, then uses BGE-M3 embeddings, Qdrant hybrid search, and reranking to find relevant sections. Draft edits stay out of the published search index.\n\nThe engineering focus is an end-to-end knowledge lifecycle, from document acquisition and extraction to human review, versioned publication and searchable knowledge.",
     "date": "Selected work",
     "images": [
       "assets/img/portfolio/document-intelligence/dashboard.png",
@@ -128,9 +128,11 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "Model-agnostic streaming and offline ASR",
-    "description": "A Persian speech-to-text service designed around a consistent inference interface for streaming and offline audio. Engineering focuses on model interchangeability, audio processing, deployment portability and CPU-oriented operation.",
+    "description": "A model-agnostic Persian speech recognition service with a consistent inference interface for streaming and offline transcription. Engineering work focuses on audio processing, interchangeable model backends, CPU-oriented inference and deployable APIs. The transcription studio illustrates the application-facing workflow.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/persian-stt/transcription-studio.png"
+    ],
     "tags": [
       "ASR",
       "Persian",
@@ -145,7 +147,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/soorin_persian_STT",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Persian speech recognition transcription studio"
+    ]
   },
   "cv1": {
     "title": "Multi-Class Classification on Sport100 Dataset",
@@ -364,7 +369,7 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Object detection, visual grounding, and structured image annotations",
     "date": "Selected work",
     "url": "https://github.com/alirzx/Auto-Labeling-Service-Based-on-RexOmni-Arcitecture-",
-    "description": "A public demonstration of a multimodal vision API that produces structured annotations from images. It brings Florence-2 and Rex-Omni together for tasks such as object detection, visual grounding, OCR, and captioning, with optional visualizations and batch inference.",
+    "description": "A modular FastAPI auto-annotation service integrating Florence-2 and Rex-Omni through a model registry. The system supports multimodal inference including object detection, visual grounding, OCR, keypoints, region proposals, segmentation and captioning. Structured JSON and annotated outputs support dataset engineering, batch labeling and research workflows.",
     "images": [
       "assets/img/portfolio/rexomni_pic.png",
       "assets/img/portfolio/auto_labeling_out.png"
@@ -632,7 +637,7 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Classification",
     "date": "3 April, 2024",
     "url": "https://github.com/alirzx/BraCs-Dataset-Multi-Class-Classification-using-Contrastive-learning-based-methodes",
-    "description": "This study introduces several deep learning and deep CNNs arcitecture models like Efficientnet ,densenet and ResNeXt50 for Multiclass classification of breast tumors from BraCs dataset images. Fine-tuned with data augmentation, a hybrid loss function, and adaptive learning, it achieves 99.37% accuracy and 0.9976 AUC-ROC, offering a scalable solution for breast cancer diagnostics in digital pathology.",
+    "description": "A research project on multi-class breast histopathology classification using the BraCs dataset. The work explores contrastive representation learning, pretrained CNN architectures, fine-tuning, augmentation and classification evaluation. Results from the separate binary BreaKHis study are not attributed to this dataset.",
     "images": [
       "assets/img/portfolio/bracs.png"
     ],
@@ -774,7 +779,7 @@ window.PORTFOLIO_PROJECTS = {
     "task": "EEG Analysis & Motor Imagery Classification",
     "date": "January 2024",
     "url": "https://github.com/alirzx/MotorImagary-Classification-using-Hybrid-SNN-and-Advance-method",
-    "description": "\n    This project presents a hybrid neural framework for decoding motor imagery tasks from electroencephalography (EEG) signals, with a focus on efficiency, temporal modeling, and biological plausibility.\n\n    The proposed model, SpiTranNet-LIF, integrates spiking neural dynamics with transformer-based self-attention mechanisms to capture both local temporal features and long-range contextual dependencies in EEG data. Adaptive Leaky Integrate-and-Fire (LIF) neurons enable sparse, event-driven computation, making the architecture suitable for real-time and resource-constrained brain–computer interface (BCI) systems.\n\n    The framework is evaluated on the BCI Competition IV-2a dataset for left-hand versus right-hand motor imagery classification. Experimental results demonstrate strong classification performance, robustness across subjects, and low computational overhead, highlighting the potential of hybrid spiking–transformer models for next-generation EEG-based BCI applications.\n    ",
+    "description": "SpiTranNet-LIF combines a convolutional encoder, transformer-style attention and adaptive leaky integrate-and-fire neurons for EEG motor imagery decoding. The published ICAART 2026 study evaluates left- versus right-hand imagery on BCI Competition IV-2a using a session-held-out protocol for individual participants. It reports 86.3% overall accuracy and mean ROC AUC of 0.912; these results do not establish unseen-participant generalization or live BCI performance.",
     "images": [
       "assets/img/portfolio/bciiv2a.png",
       "assets/img/portfolio/MI_LR.jpg"
@@ -790,7 +795,8 @@ window.PORTFOLIO_PROJECTS = {
       "Attention"
     ],
     "organization": "Independent / selected research",
-    "links": []
+    "links": [],
+    "publication": "pub2_details_page.html"
   },
   "system1": {
     "title": "PixCell: Emergency Brain CT Triage",
@@ -824,7 +830,7 @@ window.PORTFOLIO_PROJECTS = {
     "date": "2026",
     "url": "",
     "urlLabel": "Private product case study",
-    "description": "A production-grade machine learning system for classifying network-connected devices into a hierarchical asset taxonomy. The design supports raw network logs such as Zeek, Nmap, and DHCP as well as engineered tabular features, then routes predictions through hierarchical classifiers for domain, category, asset type, and sector tags. The platform is designed for SOC enrichment, inventory intelligence, and operational security workflows where asset context matters for incident response. The broader product work includes asset identification and fingerprinting, representation learning, clustering, and research into usage forecasting, anomaly detection and UEBA. The classification and discovery engines form complementary components of the asset intelligence architecture.",
+    "description": "A production-grade machine learning system for classifying network-connected devices into a hierarchical asset taxonomy. The design supports raw network logs such as Zeek, Nmap, and DHCP as well as engineered tabular features, then routes predictions through hierarchical classifiers for domain, category, asset type, and sector tags. The platform is designed for SOC enrichment, inventory intelligence, and operational security workflows where asset context matters for incident response. The broader product work includes asset identification and fingerprinting, representation learning, clustering, and research into usage forecasting, anomaly detection and UEBA. The classification and discovery engines form complementary components of the asset intelligence architecture.\n\nResearch directions include unsupervised representation learning and behavioral modeling; these are distinguished from implemented classification and discovery workflows.",
     "images": [
       "assets/img/portfolio/data engineering.jpg"
     ],
@@ -942,7 +948,7 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "Knowledge-aware cybersecurity assistant",
-    "description": "An LLM-powered assistant for asset intelligence and security operations. The work combines retrieval-augmented generation, graph-aware context, semantic search, contextual memory and agentic tools to support evidence-grounded analysis.",
+    "description": "A domain-specific LLM assistant for cybersecurity and asset intelligence. The engineering work integrates RAG, GraphRAG, hybrid retrieval, contextual memory and tool-assisted workflows, combining structured operational data with relevant historical evidence. The objective is traceable, context-aware assistance for analysts.",
     "date": "Selected work",
     "images": [],
     "tags": [
@@ -971,7 +977,7 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "Privacy-preserving model access",
-    "description": "A privacy-oriented service for LLM and agent workflows, focused on sensitive-data handling, reversible tokenization and controlled inference integration. The architecture separates protection of input data from downstream model processing.",
+    "description": "A privacy-preserving AI infrastructure component supporting LLM and agent workflows. Engineering focuses on sensitive-data handling, reversible tokenization, data protection and controlled model integration. The separation of privacy handling from inference provides a reusable boundary for domain-specific AI applications.",
     "date": "Selected work",
     "images": [],
     "tags": [
@@ -1020,7 +1026,7 @@ window.PORTFOLIO_PROJECTS = {
       "cv"
     ],
     "task": "Multimodal medical imaging platform",
-    "description": "VoxCell is a multimodal medical imaging platform focused on computer vision for brain MRI analysis. It brings image review and computer-vision workflows together for research and prototyping. The source is not publicly available.",
+    "description": "VoxCell is a multimodal medical imaging platform focused on brain MRI analysis and computer vision workflows. The project explores integrated image review and model-assisted research workflows. It is a private research and prototyping project, not a clinically validated diagnostic product.",
     "date": "Selected work",
     "images": [],
     "tags": [
@@ -1473,7 +1479,7 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "Hybrid loss and fine-tuning research",
-    "description": "A histopathology research project investigating robust image classification across magnification levels using fine-tuning and hybrid loss modeling. No clinical validation or benchmark claim is made here.",
+    "description": "A submitted research manuscript on binary BreaKHis histopathology classification across four magnifications. The approach combines fine-tuned ResNeXt50 with augmentation and a hybrid weighted BCE and hard triplet loss. The manuscript reports 99.37% test accuracy and AUC-ROC 0.9976 on its experimental protocol; these are research results, not clinical validation.",
     "date": "Selected work",
     "images": [],
     "tags": [
@@ -1483,7 +1489,8 @@ window.PORTFOLIO_PROJECTS = {
     "organization": "",
     "links": [],
     "url": "",
-    "urlLabel": "Case study · source not publicly available"
+    "urlLabel": "Case study · source not publicly available",
+    "publication": "pub1_details_page.html"
   },
   "brain-ct-hybrid": {
     "title": "Brain CT Multiclass Classification",
