@@ -4,8 +4,18 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>SpiTranNet-LIF Paper | Alireza Hashemi</title>
-  <meta name="description" content="Accepted ICCAR 2026 paper on SpiTranNet-LIF, a hybrid spiking-transformer framework for efficient EEG motor imagery decoding.">
+  <title>SpiTranNet-LIF: A Spiking Neural Network–Transformer Framework for Efficient Motor Imagery Decoding | Alireza Hashemi</title>
+  <meta name="description" content="Published in ICAART 2026: SpiTranNet-LIF combines spiking neural networks and transformer attention to decode left- versus right-hand motor imagery from EEG.">
+  <meta name="citation_title" content="SpiTranNet-LIF: A Spiking Neural Network–Transformer Framework for Efficient Motor Imagery Decoding">
+  <meta name="citation_author" content="Titkanlou, Maryam Khoshkhooy">
+  <meta name="citation_author" content="Hashemi, Alireza">
+  <meta name="citation_author" content="Mouček, Roman">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="18th International Conference on Agents and Artificial Intelligence (ICAART 2026)">
+  <meta name="citation_volume" content="4">
+  <meta name="citation_firstpage" content="3710">
+  <meta name="citation_lastpage" content="3718">
+  <meta name="citation_doi" content="10.5220/0014468700004052">
   <meta name="keywords" content="Motor Imagery, EEG, Brain-Computer Interface, Spiking Neural Networks, Transformers, LIF Neurons, Neuromorphic Computing">
 
   <!-- Favicons -->
@@ -107,10 +117,11 @@
     <div class="container">
       <div class="row justify-content-center text-center">
         <div class="col-lg-8">
-          <h1>SpiTranNet-LIF: A Hybrid Spiking–Transformer Framework for Efficient Motor Imagery Decoding</h1>
+          <h1>SpiTranNet-LIF: A Spiking Neural Network–Transformer Framework for Efficient Motor Imagery Decoding</h1>
           <p class="mb-0">
-            Authors: M.K. Titkanlou, A. Hashemi, R. Moucek<br>
-            Status: Accepted for ICCAR 2026.
+            Maryam Khoshkhooy Titkanlou, Alireza Hashemi, and Roman Mouček<br>
+            Published in the proceedings of ICAART 2026 (SCITEPRESS), vol. 4, pp. 3710–3718.<br>
+            <a href="https://doi.org/10.5220/0014468700004052">Read the published paper (DOI: 10.5220/0014468700004052)</a>
           </p>
         </div>
       </div>
@@ -213,31 +224,34 @@
 
         <!-- Abstract -->
         <section id="abstract" class="paper-section">
-          <h3>Abstract & Overview</h3>
+          <h3>Abstract &amp; Overview</h3>
           <p>
-            Motor imagery decoding from electroencephalography (EEG) signals is a central challenge in brain-computer interface (BCI) research. This work introduces <strong>SpiTranNet-LIF</strong>, a hybrid neural framework that integrates spiking neural dynamics with transformer-based attention mechanisms for efficient motor imagery classification.
+            Motor imagery is the act of imagining a movement without performing it. This study asks whether a compact model can distinguish imagined left-hand and right-hand movements from EEG while retaining information across a trial.
           </p>
           <p>
-            By embedding adaptive Leaky Integrate-and-Fire (LIF) neurons into a spiking multi-head self-attention module, the architecture captures local temporal patterns and long-range dependencies while enabling temporally sparse computation. The framework is designed with compact inference and resource-constrained BCI deployment in mind.
+            <strong>SpiTranNet-LIF</strong> combines a convolutional feature extractor with transformer-style attention and spiking neurons. Convolutions capture local patterns, while spiking attention connects information across time. The paper evaluates the model on a public EEG benchmark rather than in a live brain–computer interface.
           </p>
         </section>
 
         <!-- Keywords -->
         <section id="keywords" class="paper-section">
-          <h3>Keywords & Core Concepts</h3>
+          <h3>Keywords &amp; Core Concepts</h3>
           <p>
-            Motor Imagery, EEG, Brain-Computer Interfaces, Spiking Neural Networks, Transformers, LIF Neurons, Neuromorphic Computing, Temporal Attention
+            Motor imagery, electroencephalography (EEG), brain–computer interfaces (BCIs), spiking neural networks (SNNs), transformers, spiking multi-head attention (SMHA), and leaky integrate-and-fire (LIF) neurons.
           </p>
         </section>
 
         <!-- Dataset -->
         <section id="data" class="paper-section">
-          <h3>Dataset & Signal Processing</h3>
+          <h3>Dataset &amp; Signal Processing</h3>
           <p>
-            <strong>Dataset:</strong> The model is evaluated on the BCI Competition IV-2a dataset, focusing on binary motor imagery classification (left-hand vs. right-hand). EEG recordings consist of multi-channel signals acquired under standardized experimental conditions.
+            <strong>Dataset and task:</strong> BCI Competition IV Dataset 2a includes EEG recordings sampled at 250 Hz from nine participants across two sessions. The dataset contains four imagery classes; the published evaluation uses only left-hand and right-hand trials.
           </p>
           <p>
-            <strong>Preprocessing:</strong> Signals undergo band-pass filtering in the 8–30 Hz range, exponential moving standardization, and common average referencing. Trials are segmented into fixed-length temporal windows and encoded into spike trains suitable for spiking neural computation.
+            <strong>Preprocessing:</strong> The Braindecode pipeline converts EEG to microvolts, applies an 8–30 Hz band-pass filter, and uses exponential moving standardization and common average referencing.
+          </p>
+          <p>
+            <strong>Evaluation split:</strong> For each participant, the first recording session supplies training and validation data and the second is held out for testing. The results describe performance on a later session for the same participant, not generalization to unseen participants.
           </p>
         </section>
 
@@ -245,21 +259,24 @@
         <section id="method" class="paper-section">
           <h3>Proposed Architecture</h3>
           <p>
-            SpiTranNet-LIF integrates convolutional feature extraction with a spiking transformer backbone. Temporal features are processed through spiking multi-head self-attention layers, where adaptive LIF neurons regulate membrane dynamics and firing thresholds.
+            A three-layer convolutional encoder with max pooling reduces the EEG sequence to a compact set of features. Learned positional embeddings preserve temporal order. A spiking multi-head self-attention block then combines information across the sequence, with adaptive LIF neurons converting activations into sparse spike events.
           </p>
           <p>
-            The network is trained end-to-end using surrogate gradient learning to address the non-differentiability of spike events. This hybrid design enables efficient temporal modeling while significantly reducing computational redundancy compared to conventional transformer architectures.
+            The paper reports training the model in PyTorch with AdamW and cross-entropy, using surrogate gradients to optimize through discrete spikes.
           </p>
         </section>
 
         <!-- Results -->
         <section id="results" class="paper-section">
-          <h3>Evaluation & Results</h3>
+          <h3>Evaluation &amp; Results</h3>
           <p>
-            Experimental results demonstrate an average classification accuracy of <strong>86.3%</strong>, with a Cohen's kappa score of <strong>0.73</strong> and a mean ROC-AUC of <strong>0.91</strong>. Subject-wise evaluations show stable performance despite inter-subject variability.
+            The paper reports <strong>86.3% overall accuracy</strong>, <strong>Cohen’s κ above 0.70</strong>, and a <strong>mean ROC AUC of 0.912</strong> for the binary benchmark. It also reports precision, recall, F1, and specificity by participant.
           </p>
           <p>
-            The model maintains a compact footprint (~600K parameters), low GPU memory consumption, and sub-second inference latency, confirming its suitability for real-time BCI deployment. These findings highlight the effectiveness of hybrid spiking–transformer architectures for efficient EEG decoding.
+            The model has approximately <strong>594,000 parameters</strong>. On the reported NVIDIA RTX 4050 setup, the study measured roughly 30 seconds of training per participant and about 740 MB of GPU memory during training. It reports an inference time of approximately 0.4 seconds per trial.
+          </p>
+          <p>
+            These measurements are specific to the study’s benchmark and hardware. They do not establish four-class accuracy, performance on new participants, or latency in a live or embedded BCI.
           </p>
         </section>
 
