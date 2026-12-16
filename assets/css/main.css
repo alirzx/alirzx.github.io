@@ -174,7 +174,7 @@ h6 {
   isolation: isolate;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 0.6rem;
   max-width: 70rem;
   min-height: 3.25rem;
@@ -208,7 +208,6 @@ h6 {
   }
 }
 
-.header .site-brand,
 .header .navmenu a,
 .header .mobile-nav-toggle {
   display: flex;
@@ -218,12 +217,6 @@ h6 {
   text-decoration: none;
   white-space: nowrap;
   border-radius: 0.55rem;
-}
-
-.header .site-brand {
-  padding: 0 0.45rem;
-  font-size: clamp(0.95rem, 2vw, 1.05rem);
-  font-weight: 700;
 }
 
 .header .navmenu {
@@ -253,7 +246,6 @@ h6 {
 }
 
 .header .navmenu a:hover,
-.header .site-brand:hover,
 .header .mobile-nav-toggle:hover,
 .header .mobile-nav-toggle[aria-expanded="true"] {
   color: var(--nav-mint);
@@ -277,6 +269,10 @@ h6 {
 }
 
 @media (min-width: 62rem) {
+  .site-header-inner {
+    justify-content: center;
+  }
+
   .header .mobile-nav-toggle {
     display: none;
   }
