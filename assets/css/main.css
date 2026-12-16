@@ -463,14 +463,15 @@ h6 {
 }
 
 .page-title .page-intro {
-  padding-block: clamp(4.5rem, 7vw, 5.25rem) 0.9rem;
-  text-align: right;
+  padding-block: clamp(5.5rem, 8vw, 6.25rem) 1rem;
+  text-align: left;
 }
 
 .page-title .page-intro h1 {
-  max-inline-size: 46rem;
-  margin: 0 0 0.3rem auto;
-  font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+  max-inline-size: 52rem;
+  margin: 0 0 0.45rem 0;
+  color: var(--heading-color);
+  font-size: clamp(1.55rem, 2.6vw, 2.05rem);
   font-weight: 700;
   line-height: 1.18;
   overflow-wrap: anywhere;
@@ -478,7 +479,7 @@ h6 {
 
 .page-title .page-intro p {
   max-inline-size: 66ch;
-  margin: 0 0 0 auto;
+  margin: 0;
   font-size: clamp(0.9rem, 1.4vw, 1.02rem);
   line-height: 1.5;
   overflow-wrap: anywhere;
@@ -486,10 +487,10 @@ h6 {
 
 .page-title .page-intro-actions {
   display: flex;
-  justify-content: flex-end;
+  justify-content: flex-start;
   flex-wrap: wrap;
   gap: 0.3rem 0.6rem;
-  margin-top: 0.45rem;
+  margin-top: 0.7rem;
 }
 
 .page-title .page-intro-actions a {
@@ -515,13 +516,13 @@ h6 {
 
 .page-title .breadcrumbs {
   background-color: color-mix(in srgb, var(--default-color), transparent 94%);
-  padding-block: 0.4rem;
+  padding-block: 0.5rem;
 }
 
 .page-title .breadcrumbs ol {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-end;
+  justify-content: flex-start;
   list-style: none;
   margin: 0;
   padding: 0;
