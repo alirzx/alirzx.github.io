@@ -121,8 +121,8 @@
         strings,
         contentType: 'null',
         loop: true,
-        typeSpeed: 82,
-        backSpeed: 50,
+        typeSpeed: 70,
+        backSpeed: 42,
         backDelay: 1950,
         smartBackspace: false
       });
