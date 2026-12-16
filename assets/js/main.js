@@ -108,19 +108,22 @@
    * Init typed.js
    */
   const selectTyped = document.querySelector('.typed');
-  if (selectTyped) {
-    const typedItems = selectTyped.getAttribute('data-typed-items');
-    const separator = selectTyped.getAttribute('data-typed-separator') || ',';
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (selectTyped && !reducedMotion && typeof Typed === 'function') {
+    const separator = selectTyped.dataset.typedSeparator || ',';
+    const strings = (selectTyped.dataset.typedItems || '')
+      .split(separator).map((item) => item.trim()).filter(Boolean);
 
-    if (typedItems) {
-      const typedStrings = typedItems.split(separator).map(item => item.trim()).filter(Boolean);
-
-      new Typed('.typed', {
-        strings: typedStrings,
+    if (strings.length) {
+      // Attributes decode &amp; to "&". Render titles as text, not HTML entities.
+      selectTyped.textContent = '';
+      new Typed(selectTyped, {
+        strings,
+        contentType: 'null',
         loop: true,
-        typeSpeed: 55,
-        backSpeed: 32,
-        backDelay: 1200,
+        typeSpeed: 82,
+        backSpeed: 50,
+        backDelay: 1950,
         smartBackspace: false
       });
     }
