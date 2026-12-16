@@ -25,7 +25,7 @@
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css?v=compact-nav" rel="stylesheet">
+  <link href="assets/css/main.css?v=compact-titles" rel="stylesheet">
 </head>
 
 <body class="portfolio-details-page">
@@ -51,16 +51,10 @@
   <main class="main">
 
     <!-- Page Title -->
-    <div class="page-title" data-aos="fade">
-      <div class="heading">
-        <div class="container">
-          <div class="row d-flex justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1 id="page-title">Portfolio Details</h1>
-              <p class="mb-0">What the project does, the engineering work behind it, and links where available.</p>
-            </div>
-          </div>
-        </div>
+    <div class="page-title">
+      <div class="container page-intro">
+        <h1 id="page-title">Project overview</h1>
+        <p>Project overview, technical details, and source links where available.</p>
       </div>
       <nav class="breadcrumbs">
         <div class="container">
@@ -175,7 +169,7 @@
       if (projectId && Object.hasOwn(projects, projectId)) {
         const project = projects[projectId];
         // Update page title
-        document.getElementById('page-title').textContent = `${project.title} Details`;
+        document.getElementById('page-title').textContent = project.title;
         // Update project info
         document.getElementById('category').textContent = project.category;
         document.getElementById('task').textContent = project.task;

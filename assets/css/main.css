@@ -460,42 +460,84 @@ h6 {
 .page-title {
   color: var(--default-color);
   background-color: var(--background-color);
-  position: relative;
 }
 
-.page-title .heading {
-  padding: 160px 0 80px 0;
-  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+.page-title .page-intro {
+  padding-block: clamp(4.5rem, 7vw, 5.25rem) 0.9rem;
+  text-align: right;
 }
 
-.page-title .heading h1 {
-  font-size: 38px;
+.page-title .page-intro h1 {
+  max-inline-size: 46rem;
+  margin: 0 0 0.3rem auto;
+  font-size: clamp(1.55rem, 2.8vw, 2.1rem);
   font-weight: 700;
+  line-height: 1.18;
+  overflow-wrap: anywhere;
 }
 
-.page-title nav {
-  background-color: color-mix(in srgb, var(--default-color), transparent 90%);
-  padding: 20px 0;
+.page-title .page-intro p {
+  max-inline-size: 66ch;
+  margin: 0 0 0 auto;
+  font-size: clamp(0.9rem, 1.4vw, 1.02rem);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
-.page-title nav ol {
+.page-title .page-intro-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.6rem;
+  margin-top: 0.45rem;
+}
+
+.page-title .page-intro-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid currentColor;
+  border-radius: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.page-title a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.page-title a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.page-title .breadcrumbs {
+  background-color: color-mix(in srgb, var(--default-color), transparent 94%);
+  padding-block: 0.4rem;
+}
+
+.page-title .breadcrumbs ol {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-end;
   list-style: none;
   margin: 0;
-  font-size: 16px;
+  padding: 0;
+  font-size: 0.85rem;
   font-weight: 600;
 }
 
-.page-title nav ol li+li {
-  padding-left: 10px;
+.page-title .breadcrumbs ol li + li {
+  padding-left: 0.5rem;
 }
 
-.page-title nav ol li+li::before {
+.page-title .breadcrumbs ol li + li::before {
   content: "/";
   display: inline-block;
-  padding-right: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 70%);
+  padding-right: 0.5rem;
+  color: color-mix(in srgb, var(--default-color), transparent 42%);
 }
 
 /*--------------------------------------------------------------
