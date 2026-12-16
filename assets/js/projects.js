@@ -12,7 +12,9 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Multi-agent security investigation",
     "description": "An AI-powered security operations platform integrating SIEM alerts with coordinated investigation agents, historical context and structured findings. Engineering work spans agent orchestration, reasoning and tool interfaces, evidence-grounded reporting, privacy-preserving model access, durable ingestion and workspace-scoped knowledge retrieval. Temporal graph integration supports historical reconnaissance and analyst review.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/agentic-soc/product-landing.png"
+    ],
     "tags": [
       "Multi-agent systems",
       "Splunk",
@@ -27,7 +29,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/Agentic_SOC",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Agentic SOC public product landing page"
+    ]
   },
   "temporal-graph": {
     "title": "Temporal Knowledge Graph",
@@ -996,18 +1001,20 @@ window.PORTFOLIO_PROJECTS = {
   },
   "voxcell": {
     "title": "VoxCell",
-    "category": "Speech & Audio · AI Infrastructure",
+    "category": "Medical AI · Computer Vision · Multimodal AI",
     "cats": [
-      "speech",
-      "infra"
+      "medical",
+      "cv"
     ],
-    "task": "Speech and audio intelligence",
-    "description": "An applied audio intelligence project focused on speech-processing capabilities and reusable audio workflows. Source implementation is private; detailed model and performance claims are not published.",
+    "task": "Multimodal medical imaging platform",
+    "description": "VoxCell is a multimodal medical imaging platform focused on computer vision for brain MRI analysis. It brings image review and computer-vision workflows together for research and prototyping. The source is not publicly available.",
     "date": "Selected work",
     "images": [],
     "tags": [
-      "Speech AI",
-      "Audio processing"
+      "Medical Imaging",
+      "Computer Vision",
+      "Multimodal AI",
+      "Brain MRI"
     ],
     "organization": "Selected applied AI",
     "links": [],
@@ -1199,7 +1206,9 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Generative adversarial learning",
     "description": "An image generation experiment using GANs on CIFAR-10, investigating adversarial training and learned image distributions.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/cifar-gan/generated-samples-epoch-99.png"
+    ],
     "tags": [
       "GAN",
       "CIFAR-10"
@@ -1212,7 +1221,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/Cifar10-Image-Generation-Using-GANs",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "CIFAR-10 GAN generated samples after epoch 99"
+    ]
   },
   "brain-yolo": {
     "title": "Brain Tumor Detection with YOLO11",
@@ -1273,7 +1285,9 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Regression research",
     "description": "A statistical learning project exploring regression on cancer-related data, emphasizing predictive modeling and evaluation.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/cancer-regression/catboost-fit.png"
+    ],
     "tags": [
       "Regression",
       "ML"
@@ -1286,7 +1300,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/Cancer-Regression-project",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "CatBoost fitted versus observed values on the data used to fit the model"
+    ]
   },
   "medical-cost": {
     "title": "Individual Medical Cost Prediction",
@@ -1297,7 +1314,9 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Tabular regression",
     "description": "A predictive modeling study estimating individual medical costs from structured features and evaluating regression approaches.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/medical-cost/regressor-comparison.png"
+    ],
     "tags": [
       "Regression",
       "Tabular ML"
@@ -1310,7 +1329,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/Individual-Medical-Costs-Prediction",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Table comparing medical cost regression models by MAE, MSE, RMSE and R-squared"
+    ]
   },
   "laptop-price": {
     "title": "Laptop Price Prediction",
@@ -1321,7 +1343,9 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Random forest regression",
     "description": "A machine learning experiment using random forest regression to model laptop prices from structured product features.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/laptop-price/test-predictions.png"
+    ],
     "tags": [
       "Random forest",
       "Regression"
@@ -1334,7 +1358,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/laptop-price-prediction-using-randomforest-regressor",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Actual versus predicted laptop prices on the test set"
+    ]
   },
   "wine-quality": {
     "title": "Wine Quality Regression Dataset Study",
@@ -1345,7 +1372,9 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Regression benchmark",
     "description": "A statistical machine learning study using a public wine-quality dataset as a regression benchmark, focusing solely on feature modeling and evaluation.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/wine-quality/quality-distribution.png"
+    ],
     "tags": [
       "Regression",
       "Tabular ML"
@@ -1358,7 +1387,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/Wine-Quality-Regression",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Distribution of wine quality ratings in the dataset"
+    ]
   },
   "netflix": {
     "title": "Netflix Movies & TV Classification",
@@ -1369,7 +1401,9 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Content classification",
     "description": "A structured-data classification project exploring patterns in film and television catalog records.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/netflix/movies-vs-tv-shows.png"
+    ],
     "tags": [
       "Classification",
       "Tabular ML"
@@ -1382,7 +1416,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/Netflix-Movies-Tvshow-Classification",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Counts of movies and TV shows in the Netflix dataset"
+    ]
   },
   "healthcare": {
     "title": "Healthcare Prediction",
@@ -1394,7 +1431,9 @@ window.PORTFOLIO_PROJECTS = {
     "task": "Predictive modeling research",
     "description": "A machine learning study on structured healthcare data, comparing predictive models and evaluating classification performance.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/healthcare/gradient-boosting-confusion-matrix.png"
+    ],
     "tags": [
       "Clinical data",
       "ML"
@@ -1407,7 +1446,10 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/Healthcare-Prediction-using-ML-Algorithms",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Confusion matrix for the Gradient Boosting model in the healthcare prediction experiment"
+    ]
   },
   "robust-histopathology": {
     "title": "Robust Breast Cancer Classification Across Magnifications",

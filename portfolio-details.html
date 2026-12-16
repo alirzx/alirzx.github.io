@@ -210,10 +210,10 @@
         }
         const swiperWrapper = document.getElementById('swiper-wrapper');
         swiperWrapper.innerHTML = '';
-        project.images.forEach(img => {
+        project.images.forEach((img, index) => {
           const slide = document.createElement('div');
           slide.className = 'swiper-slide';
-          const photo=document.createElement('img');photo.src=img;photo.alt=project.title;slide.append(photo);
+          const photo=document.createElement('img');photo.src=img;photo.alt=project.imageAlt?.[index] || project.title;slide.append(photo);
           swiperWrapper.appendChild(slide);
         });
         // Reinitialize Swiper
