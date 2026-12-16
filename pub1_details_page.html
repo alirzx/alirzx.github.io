@@ -25,7 +25,7 @@
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/main.css?v=compact-nav" rel="stylesheet">
 
   <style>
     .services-list a {
@@ -80,23 +80,21 @@
 
 <body class="service-details-page">
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-      <a href="index.html" class="logo d-flex align-items-center">
-        <h1 class="sitename"></h1>
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html" class="active">Home</a></li>
+  <header id="header" class="header fixed-top">
+    <div class="site-header-inner">
+      <a href="index.html" class="site-brand">Alireza Hashemi</a>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <button type="button" class="mobile-nav-toggle bi bi-list"
+          aria-label="Open navigation" aria-controls="site-navigation-links" aria-expanded="false"></button>
+        <ul id="site-navigation-links">
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Me</a></li>
           <li><a href="resume.html">Resume</a></li>
-          <li><a href="services.html">Publications</a></li>
+          <li><a href="services.html" aria-current="location">Publications</a></li>
           <li><a href="portfolio.html">Projects</a></li>
-          <li><a href="Awards.html">Honors & Awards</a></li>
+          <li><a href="Awards.html">Honors &amp; Awards</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
     </div>
   </header>
@@ -278,7 +276,7 @@
   </script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=compact-nav"></script>
 
   <!-- Swiper JS -->
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>

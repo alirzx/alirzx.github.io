@@ -38,101 +38,19 @@
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/main.css?v=compact-nav" rel="stylesheet">
   <style>
     .index-page {
       --home-ink: #f2f7f5;
-      --home-mint: #8ef0c2;
-      --home-mint-hover: #b6f8d8;
-      --home-header: #101820;
-      --home-hover: #22333d;
+      --home-mint: #a7f3d0;
+      --home-mint-hover: #c7fce3;
+      --home-header: #101c25;
+      --home-hover: rgba(167, 243, 208, 0.13);
     }
 
-    .index-page .header {
-      color: var(--home-ink);
-      background: var(--home-header);
-      border-bottom: 1px solid #3c555f;
-      padding: 0.6rem 0;
-    }
-
-    .index-page .header .home-brand {
-      color: var(--home-ink);
-      font-size: clamp(0.95rem, 2vw, 1.15rem);
-      font-weight: 700;
-      padding: 0.5rem 0.25rem;
-      white-space: nowrap;
-    }
-
-    .index-page .navmenu > ul > li > a {
-      color: var(--home-ink);
-      font-weight: 600;
-      min-height: 44px;
-      padding: 0.55rem 0.85rem;
-      border: 1px solid transparent;
-      border-radius: 0.65rem;
-    }
-
-    .index-page .navmenu > ul > li > a::before {
-      content: none;
-    }
-
-    .index-page .navmenu > ul > li > a:hover {
-      color: var(--home-ink);
-      background: var(--home-hover);
-      text-decoration: underline;
-      text-underline-offset: 0.2em;
-    }
-
-    .index-page .navmenu > ul > li > a[aria-current="page"] {
-      color: var(--home-mint);
-      background: #19332f;
-      border-color: var(--home-mint);
-      font-weight: 700;
-    }
-
-    .index-page .header a:focus-visible,
-    .index-page .header button:focus-visible,
     .index-page .hero-action:focus-visible {
       outline: 2px solid #fff;
       outline-offset: 3px;
-    }
-
-    .index-page .home-menu-toggle {
-      color: var(--home-ink);
-      display: inline-grid;
-      place-items: center;
-      min-width: 44px;
-      min-height: 44px;
-      padding: 0.3rem;
-      margin-right: 0;
-      border: 1px solid #8a9da7;
-      border-radius: 0.65rem;
-      background: var(--home-header);
-      line-height: 1;
-    }
-
-    .index-page .home-menu-toggle:hover {
-      background: var(--home-hover);
-    }
-
-    @media (min-width: 1200px) {
-      .index-page .navmenu > ul {
-        gap: 0.25rem;
-      }
-      .index-page .navmenu > ul > li {
-        padding: 0;
-      }
-    }
-
-    @media (max-width: 1199.98px) {
-      .index-page .navmenu > ul {
-        background: var(--home-header);
-        border-color: #3c555f;
-        padding: 0.75rem;
-      }
-      .index-page .navmenu > ul > li + li {
-        margin-top: 0.25rem;
-      }
     }
 
     .index-page #hero {
@@ -140,7 +58,7 @@
       display: block;
       min-height: 100vh;
       min-height: 100svh;
-      padding: clamp(6.7rem, 16vh, 10.5rem) 0 3rem;
+      padding: clamp(5.4rem, 13vh, 8rem) 0 2.5rem;
       isolation: isolate;
       overflow: hidden;
       background: var(--home-header);
@@ -182,46 +100,55 @@
     }
 
     .index-page .hero-panel {
-      max-width: 40rem;
-      padding: clamp(1.15rem, 4vw, 2.5rem);
+      max-width: 31rem;
+      padding: clamp(0.9rem, 3vw, 1.4rem);
       color: var(--home-ink);
-      background: rgba(12, 20, 28, 0.96);
-      border: 1px solid #3c555f;
-      border-radius: 1.1rem;
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+      background: rgba(16, 29, 38, 0.86);
+      border: 1px solid rgba(201, 229, 229, 0.22);
+      border-radius: 0.85rem;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.22);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
     }
 
     .index-page .hero-panel h1 {
       margin: 0;
       color: var(--home-ink);
-      font-size: clamp(1.9rem, 4.7vw, 3.2rem);
+      font-size: clamp(1.65rem, 4vw, 2.45rem);
       font-weight: 700;
       line-height: 1.12;
     }
 
     .index-page .hero .hero-role {
       min-height: 2.8em;
-      margin: 0.75rem 0 0;
+      margin: 0.45rem 0 0;
       color: var(--home-ink);
-      font-size: clamp(1.05rem, 2.4vw, 1.38rem);
+      font-size: clamp(1rem, 2vw, 1.14rem);
       line-height: 1.4;
       overflow-wrap: anywhere;
     }
 
     .index-page .hero .hero-role span {
+      font-size: inherit;
+      line-height: inherit;
       border-bottom: 0;
       letter-spacing: normal;
     }
 
+    .index-page .hero .hero-role .typed,
     .index-page .hero .hero-role .typed-cursor {
       color: var(--home-mint);
+    }
+
+    .index-page .hero .hero-role .typed {
+      font-weight: 600;
     }
 
     .index-page .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 1.2rem;
+      gap: 0.45rem;
+      margin-top: 0.6rem;
     }
 
     .index-page .hero-action {
@@ -229,9 +156,10 @@
       align-items: center;
       justify-content: center;
       min-height: 44px;
-      padding: 0.6rem 1rem;
+      padding: 0.4rem 0.8rem;
+      font-size: 0.9rem;
       border: 1px solid #8a9da7;
-      border-radius: 0.65rem;
+      border-radius: 0.55rem;
       color: var(--home-ink);
       font-weight: 700;
       text-decoration: none;
@@ -255,7 +183,7 @@
       border-color: var(--home-mint-hover);
     }
 
-    @media (max-width: 420px) {
+    @media (max-width: 340px) {
       .index-page .hero .hero-role {
         min-height: 4.2em;
       }
@@ -272,25 +200,22 @@
 
 <body class="index-page">
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="home-brand">Alireza Hashemi</a>
-
+  <header id="header" class="header fixed-top">
+    <div class="site-header-inner">
+      <a href="index.html" class="site-brand">Alireza Hashemi</a>
       <nav id="navmenu" class="navmenu" aria-label="Main navigation">
-        <ul id="home-navigation-links">
-          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <button type="button" class="mobile-nav-toggle bi bi-list"
+          aria-label="Open navigation" aria-controls="site-navigation-links" aria-expanded="false"></button>
+        <ul id="site-navigation-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="about.html">About Me</a></li>
           <li><a href="resume.html">Resume</a></li>
           <li><a href="services.html">Publications</a></li>
           <li><a href="portfolio.html">Projects</a></li>
-          <li><a href="Awards.html">Honors & Awards</a></li>
+          <li><a href="Awards.html">Honors &amp; Awards</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <button type="button" class="mobile-nav-toggle home-menu-toggle d-xl-none bi bi-list"
-          aria-label="Toggle navigation" aria-controls="home-navigation-links" aria-expanded="false"></button>
       </nav>
-
     </div>
   </header>
 
@@ -379,23 +304,7 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js?v=5621b7b"></script>
-  <script>
-    (() => {
-      const toggle = document.querySelector('.home-menu-toggle');
-      const body = document.body;
-      const isOpen = () => body.classList.contains('mobile-nav-active');
-      const syncToggle = () => toggle.setAttribute('aria-expanded', String(isOpen()));
-      new MutationObserver(syncToggle).observe(body, { attributes: true, attributeFilter: ['class'] });
-      syncToggle();
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && isOpen()) {
-          toggle.click();
-          toggle.focus();
-        }
-      });
-    })();
-  </script>
+  <script src="assets/js/main.js?v=compact-nav"></script>
 
 </body>
 

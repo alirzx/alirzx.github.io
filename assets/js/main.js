@@ -9,56 +9,42 @@
 (function() {
   "use strict";
 
-  /**
-   * Apply .scrolled class to the body as the page is scrolled down
-   */
-  function toggleScrolled() {
-    const selectBody = document.querySelector('body');
-    const selectHeader = document.querySelector('#header');
-    if (!selectHeader.classList.contains('scroll-up-sticky') && !selectHeader.classList.contains('sticky-top') && !selectHeader.classList.contains('fixed-top')) return;
-    window.scrollY > 100 ? selectBody.classList.add('scrolled') : selectBody.classList.remove('scrolled');
+  /** Shared navigation and mobile disclosure */
+  const header = document.querySelector('#header');
+  const menuToggle = header?.querySelector('.mobile-nav-toggle');
+  const nav = header?.querySelector('.navmenu');
+  const toggleScrolled = () => document.body.classList.toggle('scrolled', window.scrollY > 100);
+  if (header) {
+    document.addEventListener('scroll', toggleScrolled, { passive: true });
+    toggleScrolled();
   }
 
-  document.addEventListener('scroll', toggleScrolled);
-  window.addEventListener('load', toggleScrolled);
-
-  /**
-   * Mobile nav toggle
-   */
-  const mobileNavToggleBtn = document.querySelector('.mobile-nav-toggle');
-
-  function mobileNavToogle() {
-    document.querySelector('body').classList.toggle('mobile-nav-active');
-    mobileNavToggleBtn.classList.toggle('bi-list');
-    mobileNavToggleBtn.classList.toggle('bi-x');
-  }
-  if (mobileNavToggleBtn) {
-    mobileNavToggleBtn.addEventListener('click', mobileNavToogle);
-  }
-
-  /**
-   * Hide mobile nav on same-page/hash links
-   */
-  document.querySelectorAll('#navmenu a').forEach(navmenu => {
-    navmenu.addEventListener('click', () => {
-      if (document.querySelector('.mobile-nav-active')) {
-        mobileNavToogle();
+  if (menuToggle && nav) {
+    const isOpen = () => menuToggle.getAttribute('aria-expanded') === 'true';
+    const setOpen = (open) => {
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      menuToggle.classList.toggle('bi-list', !open);
+      menuToggle.classList.toggle('bi-x', open);
+    };
+    menuToggle.addEventListener('click', () => setOpen(!isOpen()));
+    nav.addEventListener('click', (event) => {
+      if (event.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('pointerdown', (event) => {
+      if (isOpen() && !nav.contains(event.target)) setOpen(false);
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && isOpen()) {
+        setOpen(false);
+        menuToggle.focus();
       }
     });
-
-  });
-
-  /**
-   * Toggle mobile nav dropdowns
-   */
-  document.querySelectorAll('.navmenu .toggle-dropdown').forEach(navmenu => {
-    navmenu.addEventListener('click', function(e) {
-      e.preventDefault();
-      this.parentNode.classList.toggle('active');
-      this.parentNode.nextElementSibling.classList.toggle('dropdown-active');
-      e.stopImmediatePropagation();
+    nav.addEventListener('focusout', (event) => {
+      if (isOpen() && event.relatedTarget && !nav.contains(event.relatedTarget)) setOpen(false);
     });
-  });
+    window.matchMedia('(min-width: 62rem)').addEventListener('change', () => setOpen(false));
+  }
 
   /**
    * Preloader
