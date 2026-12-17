@@ -89,6 +89,7 @@
               </div>
               <div class="swiper-pagination"></div>
             </div>
+            <p id="project-cover-caption" class="small mt-2 mb-0" hidden></p>
           </div>
           <div class="col-lg-4">
             <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
@@ -134,7 +135,7 @@
   <script src="assets/js/main.js?v=compact-nav"></script>
 
   <!-- Dynamic Content Loading Script -->
-  <script src="assets/js/projects.js?v=case-studies-1"></script>
+  <script src="assets/js/projects.js?v=case-studies-2"></script>
   <script>
     const projects = window.PORTFOLIO_PROJECTS;
 
@@ -204,6 +205,11 @@
             }
           }
           article.hidden = false;
+          if (project.images.length && project.caseStudy.coverCaption) {
+            const caption = document.getElementById('project-cover-caption');
+            caption.textContent = project.caseStudy.coverCaption;
+            caption.hidden = false;
+          }
         }
         document.title=project.title+' | Projects';
         // Update slider images

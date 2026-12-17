@@ -13,7 +13,7 @@ window.PORTFOLIO_PROJECTS = {
     "description": "Agentic SOC is a Soorin Security team product for defensive alert triage and investigation. It helps analysts turn security alerts and historical evidence into a traceable investigation report, without treating the model’s judgment as a final verdict.",
     "date": "Selected work",
     "images": [
-      "assets/img/portfolio/agentic-soc/product-landing.png"
+      "assets/img/portfolio/agentic-soc/investigation-cover.svg"
     ],
     "tags": [
       "Multi-agent systems",
@@ -31,7 +31,7 @@ window.PORTFOLIO_PROJECTS = {
     "url": "https://github.com/alirzx/Agentic_SOC",
     "urlLabel": "GitHub repository",
     "imageAlt": [
-      "Agentic SOC public product landing page"
+      "Illustration: an alert becomes an evidence-backed report for analyst review"
     ],
     "caseStudy": {
       "heading": "Agentic SOC case study",
@@ -42,7 +42,7 @@ window.PORTFOLIO_PROJECTS = {
         },
         {
           "title": "Data and approach",
-          "text": "The documented workflow starts with events from SIEM systems such as Splunk. Connectors normalize source events; the ingestion pipeline correlates them into alerts. An investigation can start from an alert or case. Recon gathers workspace-scoped historical context from the Temporal Knowledge Graph; Forensic evaluates evidence, Responder drafts recommended next steps, and Report Writer assembles the report. The Investigation Ledger records the rationale and supporting evidence for review."
+          "text": "The documented workflow starts with events from SIEM systems such as Splunk. Connectors normalize source events; the ingestion and correlation pipeline prepares alert context. An investigation can start from an alert or case. Recon gathers workspace-scoped historical context from the Temporal Knowledge Graph; Forensic evaluates evidence, Responder drafts recommended next steps, and Report Writer assembles the report. The Investigation Ledger records the rationale and supporting evidence for review."
         },
         {
           "title": "My contributions",
@@ -95,8 +95,13 @@ window.PORTFOLIO_PROJECTS = {
         {
           "label": "Related module: Data Privacy Gateway",
           "url": "portfolio-details.html?project=privacy-gateway"
+        },
+        {
+          "label": "Related team product: Asset Intelligence",
+          "url": "portfolio-details.html?project=system2"
         }
-      ]
+      ],
+      "coverCaption": "Illustrated investigation workflow, not a screenshot or claim of autonomous response."
     }
   },
   "temporal-graph": {
@@ -113,10 +118,10 @@ window.PORTFOLIO_PROJECTS = {
     "description": "Soorin TKG is a standalone knowledge service that supports Agentic SOC. Built on the upstream Utopia graph foundation, it helps analysts and investigation agents recover relevant history without confusing similar records with the same real-world entity.",
     "date": "Selected work",
     "images": [
-      "assets/img/portfolio/temporal-graph/graph-workspace.png"
+      "assets/img/portfolio/temporal-graph/two-timelines-cover.svg"
     ],
     "imageAlt": [
-      "Soorin Temporal Knowledge Graph workspace showing connected security entities and a timeline"
+      "Illustration of the observed and recorded timestamps used to retrieve evidence"
     ],
     "tags": [
       "Rust",
@@ -144,6 +149,10 @@ window.PORTFOLIO_PROJECTS = {
         {
           "title": "Data and approach",
           "text": "The service normalizes source records such as SIEM alerts into typed facts and relationships. It retains source references and records two time axes: when the fact applied and when the system learned it. PostgreSQL stores graph history. Exact identity lookup is separate from hybrid retrieval: Tantivy supplies lexical matches, pgvector supplies semantic candidates, and optional reranking refines relevance."
+        },
+        {
+          "title": "Illustrative example",
+          "text": "Suppose a device was observed at 09:00 and the record reached the graph at 09:10. Its observation time is 09:00; its knowledge time is 09:10. An investigation can ask what happened at 09:00 separately from what was known at 09:05."
         },
         {
           "title": "My contributions",
@@ -193,7 +202,8 @@ window.PORTFOLIO_PROJECTS = {
           "label": "Related product: Agentic SOC",
           "url": "portfolio-details.html?project=agentic-soc"
         }
-      ]
+      ],
+      "coverCaption": "Conceptual timeline, not a production screenshot. Observation and recording times are separate."
     }
   },
   "document-intelligence": {
@@ -974,7 +984,7 @@ window.PORTFOLIO_PROJECTS = {
     "organization": "Soorin Security",
     "links": [],
     "imageAlt": [
-      "Soorin Asset Intelligence platform"
+      "Soorin Asset Intelligence product landing screen"
     ],
     "caseStudy": {
       "heading": "Asset Intelligence case study",
@@ -989,7 +999,7 @@ window.PORTFOLIO_PROJECTS = {
         },
         {
           "title": "My contributions",
-          "text": "I worked on Soorin Copilot in the Asset Intelligence context and on related ML and deep learning experiments for asset classification, behavioral clustering, and UEBA. Asset Intelligence is a team product, not a single repository that I own. Soorin Copilot is documented separately as its own project."
+          "text": "I contributed Soorin Copilot in the Asset Intelligence context, alongside related machine learning and deep learning work on asset typing, behavioral clustering, and user and entity behavior analytics (UEBA). The discovery and classification repositories cover individual components, not the full team product. Copilot remains a separate project with its own repository."
         },
         {
           "title": "Evaluation and limits",
@@ -1027,7 +1037,8 @@ window.PORTFOLIO_PROJECTS = {
           "label": "Related team product: Agentic SOC",
           "url": "portfolio-details.html?project=agentic-soc"
         }
-      ]
+      ],
+      "coverCaption": "Soorin Asset Intelligence product landing screen. It shows the product positioning, not measured performance."
     }
   },
   "system3": {

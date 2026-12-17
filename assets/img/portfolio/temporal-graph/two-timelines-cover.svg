@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title summary">
+  <title id="title">Temporal Knowledge Graph: Two timelines, one observation</title>
+  <desc id="summary">Technical illustration, not a product screenshot. Observed, Recorded, Retrieved, Reviewed.</desc>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#081824"/><stop offset="1" stop-color="#163843"/></linearGradient></defs>
+  <rect width="900" height="600" fill="url(#background)"/>
+  <rect x="30" y="30" width="840" height="540" rx="26" fill="none" stroke="#537680" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="450" y="141" fill="#83e9c2" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="3">ILLUSTRATED EXAMPLE</text>
+    <text x="450" y="233" fill="#f3fbff" font-size="54" font-weight="700" text-anchor="middle">Temporal Knowledge Graph</text>
+    <text x="450" y="283" fill="#b9d1da" font-size="26" text-anchor="middle">Two timelines, one observation</text>
+    <path d="M132 392H768" fill="none" stroke="#50777b" stroke-width="4"/>
+    <g transform="translate(132 392)"><circle r="26" fill="#133b37" stroke="#73dfb8" stroke-width="3"/><text y="8" fill="#a4ebd0" font-size="21" font-weight="700" text-anchor="middle">1</text><text y="69" fill="#eafbff" font-size="26" font-weight="700" text-anchor="middle">Observed</text><text y="100" fill="#b9d1da" font-size="19" text-anchor="middle">World time</text></g><g transform="translate(344 392)"><circle r="26" fill="#133b37" stroke="#73dfb8" stroke-width="3"/><text y="8" fill="#a4ebd0" font-size="21" font-weight="700" text-anchor="middle">2</text><text y="69" fill="#eafbff" font-size="26" font-weight="700" text-anchor="middle">Recorded</text><text y="100" fill="#b9d1da" font-size="19" text-anchor="middle">Knowledge time</text></g><g transform="translate(556 392)"><circle r="26" fill="#133b37" stroke="#73dfb8" stroke-width="3"/><text y="8" fill="#a4ebd0" font-size="21" font-weight="700" text-anchor="middle">3</text><text y="69" fill="#eafbff" font-size="26" font-weight="700" text-anchor="middle">Retrieved</text><text y="100" fill="#b9d1da" font-size="19" text-anchor="middle">Source context</text></g><g transform="translate(768 392)"><circle r="26" fill="#133b37" stroke="#73dfb8" stroke-width="3"/><text y="8" fill="#a4ebd0" font-size="21" font-weight="700" text-anchor="middle">4</text><text y="69" fill="#eafbff" font-size="26" font-weight="700" text-anchor="middle">Reviewed</text><text y="100" fill="#b9d1da" font-size="19" text-anchor="middle">Evidence check</text></g>
+  </g>
+</svg>
