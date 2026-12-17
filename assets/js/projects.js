@@ -10,7 +10,7 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "Multi-agent security investigation",
-    "description": "An AI-powered security operations platform integrating SIEM alerts with specialized agents for reconnaissance, forensic analysis, response planning and reporting. My engineering contributions span agent orchestration, structured investigation state, tool integration, historical evidence retrieval, and privacy-aware model requests.\n\nThe platform connects investigation workflows to a temporal knowledge graph through workspace-scoped retrieval. Durable ingestion and reconciliation support the exchange of security observations, while regression tests and operational checks support reliable deployment. The design supports analyst review rather than assuming autonomous findings are always correct.",
+    "description": "Agentic SOC is a Soorin Security team product for defensive alert triage and investigation. It helps analysts turn security alerts and historical evidence into a traceable investigation report, without treating the model’s judgment as a final verdict.",
     "date": "Selected work",
     "images": [
       "assets/img/portfolio/agentic-soc/product-landing.png"
@@ -32,7 +32,72 @@ window.PORTFOLIO_PROJECTS = {
     "urlLabel": "GitHub repository",
     "imageAlt": [
       "Agentic SOC public product landing page"
-    ]
+    ],
+    "caseStudy": {
+      "heading": "Agentic SOC case study",
+      "sections": [
+        {
+          "title": "Problem and goal",
+          "text": "Analysts need to establish what happened, what supports that interpretation, and what to check next. Relevant evidence may be spread across alerts, earlier cases, and related entities. The goal is to bring that context into one investigation that an analyst can inspect and review."
+        },
+        {
+          "title": "Data and approach",
+          "text": "The documented workflow starts with events from SIEM systems such as Splunk. Connectors normalize source events; the ingestion pipeline correlates them into alerts. An investigation can start from an alert or case. Recon gathers workspace-scoped historical context from the Temporal Knowledge Graph; Forensic evaluates evidence, Responder drafts recommended next steps, and Report Writer assembles the report. The Investigation Ledger records the rationale and supporting evidence for review."
+        },
+        {
+          "title": "My contributions",
+          "text": "I worked on the investigation runtime and structured investigation state, integrated historical evidence retrieval from the Temporal Knowledge Graph, and contributed to workspace-scoped data delivery and privacy-aware model requests. These were my contributions within the team product; I do not claim sole ownership of the platform."
+        },
+        {
+          "title": "Evaluation and limits",
+          "text": "The repository includes regression tests for structured investigations, workspace isolation, and historical context retrieval, plus a synthetic investigation demo. These are engineering checks, not evidence of analyst time savings or detection accuracy on real incidents. Report quality depends on the evidence available, and analysts still need to verify conclusions and decide what action to take."
+        }
+      ],
+      "flow": {
+        "title": "From alert to analyst review",
+        "caption": "Simplified from the repository’s architecture overview. This shows the defensive investigation path, not deployment topology.",
+        "steps": [
+          {
+            "label": "Ingest and correlate",
+            "text": "Normalize SIEM events and correlate them into alerts."
+          },
+          {
+            "label": "Retrieve context",
+            "text": "Gather scoped historical evidence from the Temporal Knowledge Graph."
+          },
+          {
+            "label": "Assess and report",
+            "text": "Evaluate evidence, draft recommendations, and record the rationale."
+          },
+          {
+            "label": "Review",
+            "text": "An analyst checks the report and decides what to do next."
+          }
+        ]
+      },
+      "references": [
+        {
+          "label": "Source: architecture and investigation flow",
+          "url": "https://github.com/alirzx/Agentic_SOC/blob/4d0c47274e07c3fde88193ea698eb90ff3c6606e/README.md"
+        },
+        {
+          "label": "Source: structured investigation tests",
+          "url": "https://github.com/alirzx/Agentic_SOC/blob/4d0c47274e07c3fde88193ea698eb90ff3c6606e/services/agents/tests/test_structured_investigation.py"
+        },
+        {
+          "label": "Source: workspace-scoped retrieval tests",
+          "url": "https://github.com/alirzx/Agentic_SOC/blob/4d0c47274e07c3fde88193ea698eb90ff3c6606e/services/agents/tests/test_tkg_workspace_recon.py"
+        },
+        {
+          "label": "Related project: Temporal Knowledge Graph",
+          "url": "portfolio-details.html?project=temporal-graph"
+        },
+        {
+          "label": "Related module: Data Privacy Gateway",
+          "url": "portfolio-details.html?project=privacy-gateway"
+        }
+      ]
+    }
   },
   "temporal-graph": {
     "title": "Temporal Knowledge Graph",

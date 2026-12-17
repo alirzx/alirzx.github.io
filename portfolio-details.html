@@ -106,6 +106,7 @@
             </div>
           </div>
         </div>
+        <section id="project-case-study" class="mt-4" aria-labelledby="case-study-heading" hidden></section>
       </div>
     </section><!-- /Portfolio Details Section -->
 
@@ -133,7 +134,7 @@
   <script src="assets/js/main.js?v=compact-nav"></script>
 
   <!-- Dynamic Content Loading Script -->
-  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/projects.js?v=case-studies-1"></script>
   <script>
     const projects = window.PORTFOLIO_PROJECTS;
 
@@ -165,6 +166,45 @@
         section('Technical focus',project.tags || []);
         if(project.organization) section('Context',[project.organization]);
         if(project.links && project.links.length > 1){const heading=document.createElement('h3');heading.textContent='Related repositories';extra.append(heading);for(const link of project.links){const line=document.createElement('p');const a=document.createElement('a');a.href=link.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=link.label;line.append(a);extra.append(line);}}
+        if (project.caseStudy) {
+          const article = document.getElementById('project-case-study');
+          const add = (parent, tag, value) => {
+            const element = document.createElement(tag);
+            element.textContent = value;
+            parent.append(element);
+            return element;
+          };
+          add(article, 'h2', project.caseStudy.heading).id = 'case-study-heading';
+          for (const content of project.caseStudy.sections) {
+            add(article, 'h3', content.title).className = 'h5 mt-4';
+            add(article, 'p', content.text);
+            if (content.title === 'Data and approach' && project.caseStudy.flow) {
+              const flow = project.caseStudy.flow;
+              const figure = add(article, 'figure', '');
+              figure.className = 'my-4';
+              add(figure, 'h4', flow.title).className = 'h6';
+              const list = add(figure, 'ol', '');
+              list.className = 'row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3 ps-4';
+              for (const step of flow.steps) {
+                const item = add(list, 'li', '');
+                const box = add(item, 'div', '');
+                box.className = 'border rounded p-3 h-100';
+                add(box, 'strong', step.label);
+                add(box, 'p', step.text).className = 'mb-0 mt-2';
+              }
+              add(figure, 'figcaption', flow.caption).className = 'small mt-3';
+            }
+          }
+          if (project.caseStudy.references?.length) {
+            add(article, 'h3', 'Sources and related work').className = 'h5 mt-4';
+            const references = add(article, 'ul', '');
+            for (const source of project.caseStudy.references) {
+              const link = add(add(references, 'li', ''), 'a', source.label);
+              link.href = source.url;
+            }
+          }
+          article.hidden = false;
+        }
         document.title=project.title+' | Projects';
         // Update slider images
         const slider = document.querySelector('.portfolio-details-slider');
