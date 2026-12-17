@@ -48,6 +48,30 @@
   }
 }
 
+/* Keep profile details aligned by row, with the label above its value. */
+.about-page .about-profile-facts {
+  display: grid;
+  gap: 1rem 1.5rem;
+  margin: 1.5rem 0 0;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.about-page .about-profile-facts dt {
+  font-weight: 700;
+}
+
+.about-page .about-profile-facts dd {
+  margin: 0.2rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+  .about-page .about-profile-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 /* Medium devices (tablets) */
 @media (max-width: 991.98px) {
   .profile-img {
@@ -178,65 +202,32 @@
 <h3>Intelligence, mind and language</h3>
 <p>I am interested in how biological and artificial systems represent information, how memory and context shape reasoning, and how language relates to thought. Computational neuroscience, philosophy of mind, philosophy of language and the study of intelligence provide a broader intellectual context for my work on learning, representation and intelligent systems.</p>
 <p><a href="resume.html">Professional experience</a> · <a href="portfolio.html">Projects</a> · <a href="services.html">Publications</a> · <a href="Awards.html">Honors and awards</a></p>
-<div class="row">
-
-          <!-- Left Column: Academic Identity -->
-          <div class="col-lg-6">
-            <ul>
-              
-              <li>
-                <i class="bi bi-chevron-right"></i>
-                <strong>Current focus:</strong>
-                <span>Agentic AI, knowledge representation and multimodal learning</span>
-              </li>
-              
-              <li>
-                <i class="bi bi-chevron-right"></i>
-                <strong>Location:</strong>
-                <span>Iran - Tehran</span>
-              </li>
-              
-              </ul>
+        <dl class="about-profile-facts">
+          <div>
+            <dt>Current focus:</dt>
+            <dd>Agentic AI, knowledge representation and multimodal learning</dd>
           </div>
-          
-          <!-- Right Column: Academic & Research Profile -->
-          <div class="col-lg-6">
-            <ul>
-              
-              <li>
-                <i class="bi bi-chevron-right"></i>
-                <strong>Education:</strong>
-                <span>
-                  B.Sc. in Software Engineering & Technology
-                </span>
-              </li>
-              
-              <li>
-                <i class="bi bi-chevron-right"></i>
-                <strong>Research Interests:</strong>
-                <span>
-                  Learning, reasoning, memory, computational neuroscience, mind and language.
-                </span>
-              </li>
-              
-              <li>
-                <i class="bi bi-chevron-right"></i>
-                <strong>Engineering approach:</strong>
-                <span>Reproducible evaluation, evidence-grounded outputs, and maintainable deployment.</span>
-              </li>
-              
-              <li>
-                <i class="bi bi-chevron-right"></i>
-                <strong>Collaboration Status:</strong>
-                <span>
-                  Open to research and engineering collaborations across AI and biomedical intelligence.
-                </span>
-              </li>
-              
-            </ul>
+          <div>
+            <dt>Location:</dt>
+            <dd>Iran - Tehran</dd>
           </div>
-          
-        </div>
+          <div>
+            <dt>Education:</dt>
+            <dd>B.Sc. in Software Engineering &amp; Technology</dd>
+          </div>
+          <div>
+            <dt>Research Interests:</dt>
+            <dd>Learning, reasoning, memory, computational neuroscience, mind and language.</dd>
+          </div>
+          <div>
+            <dt>Engineering approach:</dt>
+            <dd>Reproducible evaluation, evidence-grounded outputs, and maintainable deployment.</dd>
+          </div>
+          <div>
+            <dt>Collaboration Status:</dt>
+            <dd>Open to research and engineering collaborations across AI and biomedical intelligence.</dd>
+          </div>
+        </dl>
 
 </div></div></div>
 </section><!-- /About Section -->
