@@ -110,7 +110,7 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "task": "Temporal and bitemporal knowledge engineering",
-    "description": "A standalone temporal and bitemporal knowledge graph for evolving security knowledge. My work encompasses ontology and relation modeling, durable entity identities and aliases, time-aware entity resolution, provenance, temporal history and bounded graph navigation.\n\nThe retrieval architecture combines lexical and vector search, embeddings and reranking. Agent-facing MCP interfaces expose entity resolution, historical evidence and contextual retrieval. The system uses Rust, PostgreSQL and pgvector with distributed inference services; same-address observations can be retrieved without conflating distinct network identities.",
+    "description": "Soorin TKG is a standalone knowledge service that supports Agentic SOC. Built on the upstream Utopia graph foundation, it helps analysts and investigation agents recover relevant history without confusing similar records with the same real-world entity.",
     "date": "Selected work",
     "images": [
       "assets/img/portfolio/temporal-graph/graph-workspace.png"
@@ -133,7 +133,68 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/Soorin_Bidirectional_Temporal_Knowledge_Graph",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "caseStudy": {
+      "heading": "Temporal Knowledge Graph case study",
+      "sections": [
+        {
+          "title": "Problem and goal",
+          "text": "Security evidence arrives over time and from multiple sources. Names change, IP addresses can recur in different networks, and later records can correct earlier observations. A useful graph must answer what was observed, when it was known, and which source supports the answer."
+        },
+        {
+          "title": "Data and approach",
+          "text": "The service normalizes source records such as SIEM alerts into typed facts and relationships. It retains source references and records two time axes: when the fact applied and when the system learned it. PostgreSQL stores graph history. Exact identity lookup is separate from hybrid retrieval: Tantivy supplies lexical matches, pgvector supplies semantic candidates, and optional reranking refines relevance."
+        },
+        {
+          "title": "My contributions",
+          "text": "I worked on the security ontology and relation modeling, durable entity identities and alias history, provenance-aware retrieval, and the integration that gives Agentic SOC access to workspace-scoped context. I also worked on retrieving related IP observations without merging identities across unknown network scopes."
+        },
+        {
+          "title": "Evaluation and limits",
+          "text": "The repository includes regression tests for retrieval and graph behavior. One concrete verification target is whether an alert with an unscoped address can surface other observations with that address without asserting that they belong to the same entity. Search relevance does not establish identity, and incomplete or contested evidence yields partial context. No production retrieval or accuracy figures are claimed here."
+        }
+      ],
+      "flow": {
+        "title": "From observations to evidence-backed context",
+        "caption": "Adapted from the public TKG architecture diagram. Relation and identity checks remain separate from retrieval ranking.",
+        "steps": [
+          {
+            "label": "Normalize",
+            "text": "Convert source observations into typed facts with provenance."
+          },
+          {
+            "label": "Resolve identities",
+            "text": "Use scoped identifiers and alias history; keep uncertain identities separate."
+          },
+          {
+            "label": "Store both timelines",
+            "text": "Record when a fact applied and when it became known."
+          },
+          {
+            "label": "Retrieve context",
+            "text": "Combine exact lookup, lexical and semantic search, and optional reranking."
+          }
+        ]
+      },
+      "references": [
+        {
+          "label": "Source: TKG architecture and upstream attribution",
+          "url": "https://github.com/alirzx/Soorin_Bidirectional_Temporal_Knowledge_Graph/blob/e66f84677385525c49cb73161ff2ae2615961a97/README.md"
+        },
+        {
+          "label": "Source: retrieval and reranking design",
+          "url": "https://github.com/alirzx/Soorin_Bidirectional_Temporal_Knowledge_Graph/blob/e66f84677385525c49cb73161ff2ae2615961a97/docs/soorin/RETRIEVAL_AND_RERANKING.md"
+        },
+        {
+          "label": "Source: retrieval regression tests",
+          "url": "https://github.com/alirzx/Soorin_Bidirectional_Temporal_Knowledge_Graph/blob/e66f84677385525c49cb73161ff2ae2615961a97/crates/utopia-server/src/retrieval_tests.rs"
+        },
+        {
+          "label": "Related product: Agentic SOC",
+          "url": "portfolio-details.html?project=agentic-soc"
+        }
+      ]
+    }
   },
   "document-intelligence": {
     "title": "Organizational Wiki Platform",
