@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Breast Cancer Classification Paper | Alireza Hashemi</title>
-  <meta name="description" content="Submitted medical AI paper on breast cancer histopathology classification using ResNeXt50_32x4d, hybrid loss, augmentation, and patient-wise validation.">
+  <meta name="description" content="Under-review SSRN preprint on breast cancer histopathology classification using ResNeXt50_32x4d, hybrid loss, augmentation, and patient-wise validation.">
   <meta name="keywords" content="Breast Cancer Classification, Histopathological Images, ResNeXt50_32x4d, Hybrid Loss Function, Data Augmentation, Multi-Resolution Analysis, Deep Learning, Transfer Learning">
 
   <!-- Favicons -->
@@ -102,7 +102,7 @@
       <div class="container page-intro">
         <h1>Robust Breast Cancer Classification Across Magnifications Using Fine-Tuned ResNeXt50 with Hybrid Loss</h1>
         <p>Authors: A. Hashemi, K. Azizi, M.K. Titkanlou, R. Moucek<br>
-                Status: Manuscript submitted to <em>Biomedical Signal Processing and Control</em>.</p>
+                Status: Under review · Public SSRN preprint.<br><a href="https://doi.org/10.2139/ssrn.5529538">Read the preprint (DOI: 10.2139/ssrn.5529538)</a>.</p>
       </div>
       <nav class="breadcrumbs">
         <div class="container">
@@ -212,7 +212,7 @@
                 <strong>CNN & Transfer Learning:</strong> Modified ResNeXt50_32x4d architecture with custom classifier head for binary output. Fine-tuning applied for histopathology images.
               </p>
               <p>
-                <strong>Model Architecture:</strong> ResNeXt50_32x4d backbone with ResNeXt+CBAM (Convolutional Block Attention Modules after layer3 & layer4). Hybrid loss: weighted BCE + hard triplet loss. Optimizer: AdamW with ReduceLROnPlateau, early stopping, and mixed precision training.
+                <strong>Model Architecture:</strong> The primary backbone is ResNeXt50_32x4d. A separate comparison variant adds convolutional block attention modules after layers 3 and 4. Hybrid loss: weighted BCE + hard triplet loss. Optimizer: AdamW with ReduceLROnPlateau, early stopping, and mixed precision training.
               </p>
             </section>
 
@@ -226,12 +226,12 @@
                 <strong>Other Models:</strong> ResNeXt+CBAM: 99.24% overall, improved AUC-ROC at some levels. ViT-B/16: 98.86% accuracy, excels at high magnifications. DenseNet201: 98.23%, lower at higher resolutions.
               </p>
               <p>
-                Training curves show fast convergence (~54 epochs) with minimal overfitting. Confusion matrices and AUC-ROC confirm robustness. The submitted study reports strong performance on its specific experimental split.
+                Training curves show fast convergence (~54 epochs) with minimal overfitting. Confusion matrices and ROC analysis characterize performance on the reported split. The submitted study reports strong performance on its specific experimental split.
               </p>
               <p>
-                Hybrid loss + advanced augmentation ensures high accuracy, generalization, and robust embedding separation. The multi-resolution evaluation describes benchmark performance, not clinical validation. Future work includes transformer-CNN hybrids, attention modules, and multi-class classification.
+                The hybrid objective combines weighted binary cross-entropy for class prediction with hard triplet loss for separation of learned representations. Its effectiveness is assessed within the reported experimental protocol. The multi-resolution evaluation describes benchmark performance, not clinical validation. External cohorts and independent replication are needed to assess broader generalization. Future work includes transformer-CNN hybrids, attention modules, and multi-class classification.
               </p>
-            </section>
+            <p><a href="portfolio-details.html?project=robust-histopathology">Related research project</a> · <a href="services.html">All publications</a>. The implementation repository is private; the public preprint is the research reference.</p></section>
 
           </div>
         </div>
