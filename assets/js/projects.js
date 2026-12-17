@@ -1346,15 +1346,19 @@ window.PORTFOLIO_PROJECTS = {
       "nlp",
       "ml"
     ],
-    "task": "Persian text classification",
-    "description": "A modular NLP service for sentiment classification of Persian text, focused on reusable text-processing and inference interfaces.",
+    "task": "Persian sentiment and topic classification with ALBERT",
+    "description": "Two independent Persian ALBERT classifiers for sentiment and eight news topics, exposed through a CPU-only FastAPI service and Persian RTL React interface. Supports individual, combined and bounded batch analysis with cached ONNX models.",
     "date": "Selected work",
-    "images": [],
-    "tags": [
-      "Persian NLP",
-      "Classification"
+    "images": [
+      "assets/img/portfolio/superapp/sentiment/cover.png"
     ],
-    "organization": "",
+    "tags": [
+      "Persian ALBERT",
+      "ONNX Runtime",
+      "FastAPI",
+      "React"
+    ],
+    "organization": "AI SuperApp",
     "links": [
       {
         "label": "superApp_persian_sentiment_analysis_module",
@@ -1362,7 +1366,30 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/superApp_persian_sentiment_analysis_module",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Persian text analysis interface"
+    ],
+    "caseStudy": {
+      "heading": "Persian Sentiment Analysis workflow",
+      "sections": [
+        {
+          "title": "Model and workflow",
+          "text": "The service separates sentiment (negative, neutral, positive) from news-topic classification; combined analysis returns both outputs. Raw softmax scores are not calibrated probabilities."
+        },
+        {
+          "title": "Architecture and deployment",
+          "text": "Model preparation exports and verifies ONNX artifacts before runtime; API and UI run as separate containers."
+        }
+      ],
+      "coverCaption": "Actual module frontend captured locally. Interface preview only; not evidence of completed inference or benchmark performance.",
+      "references": [
+        {
+          "label": "Module repository and technical documentation",
+          "url": "https://github.com/alirzx/superApp_persian_sentiment_analysis_module"
+        }
+      ]
+    }
   },
   "diarization": {
     "title": "Speaker Diarization",
@@ -1371,15 +1398,19 @@ window.PORTFOLIO_PROJECTS = {
       "speech",
       "infra"
     ],
-    "task": "Speaker segmentation",
-    "description": "A speech processing module for identifying speaker segments in audio and organizing speaker turns for downstream transcription and analysis.",
+    "task": "CPU speaker-turn segmentation and timeline analysis",
+    "description": "A standalone Persian and English audio diarization module using NVIDIA Nemotron 3 Diarization in quantized GGUF format with native NeMo-Speech.cpp inference. The Persian RTL frontend provides audio playback, speaker timelines and downloadable results.",
     "date": "Selected work",
-    "images": [],
-    "tags": [
-      "Audio",
-      "Diarization"
+    "images": [
+      "assets/img/portfolio/superapp/diarization/cover.png"
     ],
-    "organization": "",
+    "tags": [
+      "Nemotron 3",
+      "GGUF",
+      "FFmpeg",
+      "React"
+    ],
+    "organization": "AI SuperApp",
     "links": [
       {
         "label": "superApp_speaker_diarization_module",
@@ -1387,7 +1418,30 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/superApp_speaker_diarization_module",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Speaker diarization interface"
+    ],
+    "caseStudy": {
+      "heading": "Speaker Diarization workflow",
+      "sections": [
+        {
+          "title": "Model and workflow",
+          "text": "Audio is converted to 16 kHz mono PCM and segmented into anonymous speaker turns, with overlap-preserving JSON and RTTM output. It does not identify individuals."
+        },
+        {
+          "title": "Architecture and deployment",
+          "text": "A one-shot model setup verifies cached weights before the FastAPI service starts. Real-audio CPU performance is not yet benchmarked."
+        }
+      ],
+      "coverCaption": "Actual module frontend captured locally. Interface preview only; not evidence of completed inference or benchmark performance.",
+      "references": [
+        {
+          "label": "Module repository and technical documentation",
+          "url": "https://github.com/alirzx/superApp_speaker_diarization_module"
+        }
+      ]
+    }
   },
   "image-search": {
     "title": "Semantic Image Search",
@@ -1396,15 +1450,19 @@ window.PORTFOLIO_PROJECTS = {
       "cv",
       "knowledge"
     ],
-    "task": "Image retrieval",
-    "description": "An image search module for retrieving visually or semantically related images through an AI-oriented retrieval workflow.",
+    "task": "Multilingual text-to-image and image-to-image retrieval",
+    "description": "A CPU-first semantic image retrieval module using SigLIP 2 embeddings, FAISS similarity search and SQLite-backed collections and indexing jobs. The Persian RTL frontend supports image queries and English or Persian text queries against the same indexed collection.",
     "date": "Selected work",
-    "images": [],
-    "tags": [
-      "Image retrieval",
-      "Multimodal AI"
+    "images": [
+      "assets/img/portfolio/superapp/image-search/cover.png"
     ],
-    "organization": "",
+    "tags": [
+      "SigLIP 2",
+      "FAISS",
+      "SQLite",
+      "React"
+    ],
+    "organization": "AI SuperApp",
     "links": [
       {
         "label": "superApp_image_search_engine_module",
@@ -1412,7 +1470,30 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/superApp_image_search_engine_module",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Semantic image retrieval interface"
+    ],
+    "caseStudy": {
+      "heading": "Semantic Image Search workflow",
+      "sections": [
+        {
+          "title": "Model and workflow",
+          "text": "The dual encoder maps text and images into a shared normalized embedding space. FAISS exact inner-product search ranks stored vectors; scores are similarities, not probabilities."
+        },
+        {
+          "title": "Architecture and deployment",
+          "text": "SQLite is the source of truth for embeddings and indexing metadata. FAISS is rebuilt from stored vectors at startup. Persian retrieval quality has not yet been benchmarked."
+        }
+      ],
+      "coverCaption": "Actual module frontend captured locally. Interface preview only; not evidence of completed inference or benchmark performance.",
+      "references": [
+        {
+          "label": "Module repository and technical documentation",
+          "url": "https://github.com/alirzx/superApp_image_search_engine_module"
+        }
+      ]
+    }
   },
   "background-removal": {
     "title": "Image Background Removal",
@@ -1472,15 +1553,19 @@ window.PORTFOLIO_PROJECTS = {
       "ml",
       "infra"
     ],
-    "task": "Predictive time-series modeling",
-    "description": "A modular forecasting project for modeling temporal observations and producing future estimates through a reusable service interface.",
+    "task": "Zero-shot CPU forecasting with Granite TinyTimeMixer",
+    "description": "A standalone CPU forecasting module based on IBM Granite TinyTimeMixer R3, with a Persian RTL dashboard for CSV/JSON input, time-series charts and results export. Supports zero-shot forecasts, bounded batch processing and historical backtesting.",
     "date": "Selected work",
-    "images": [],
-    "tags": [
-      "Time series",
-      "Forecasting"
+    "images": [
+      "assets/img/portfolio/superapp/forecasting/cover.png"
     ],
-    "organization": "",
+    "tags": [
+      "Granite TTM-R3",
+      "Time series",
+      "FastAPI",
+      "React"
+    ],
+    "organization": "AI SuperApp",
     "links": [
       {
         "label": "superApp_timeseries_forecasting_module",
@@ -1488,7 +1573,30 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/superApp_timeseries_forecasting_module",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Time-series forecasting interface"
+    ],
+    "caseStudy": {
+      "heading": "Time-Series Forecasting Module workflow",
+      "sections": [
+        {
+          "title": "Model and workflow",
+          "text": "The baseline uses 512 observed points to forecast up to 30 future points, with timestamp validation, bounded interpolation and native quantiles when available. A seasonal-naive reference is explicitly available."
+        },
+        {
+          "title": "Architecture and deployment",
+          "text": "The CPU FastAPI backend uses verified cached model artifacts; a separate React/Vite dashboard visualizes forecasts and supports JSON export."
+        }
+      ],
+      "coverCaption": "Actual module frontend captured locally. Interface preview only; not evidence of completed inference or benchmark performance.",
+      "references": [
+        {
+          "label": "Module repository and technical documentation",
+          "url": "https://github.com/alirzx/superApp_timeseries_forecasting_module"
+        }
+      ]
+    }
   },
   "signature-stamp": {
     "title": "Signature & Stamp Detection",
@@ -1497,15 +1605,19 @@ window.PORTFOLIO_PROJECTS = {
       "cv",
       "nlp"
     ],
-    "task": "Document visual detection",
-    "description": "A document computer vision module for detecting signatures and stamps as part of structured document processing.",
+    "task": "RF-DETR document stamp and signature detection",
+    "description": "A CPU-only document object detection module using a pinned RF-DETR checkpoint to locate stamps and handwritten signatures in document images. The Persian RTL React interface supports document input and detection review through a FastAPI backend.",
     "date": "Selected work",
-    "images": [],
-    "tags": [
-      "Document AI",
-      "Object detection"
+    "images": [
+      "assets/img/portfolio/superapp/signature-stamp/cover.png"
     ],
-    "organization": "",
+    "tags": [
+      "RF-DETR",
+      "PyTorch",
+      "Document AI",
+      "React"
+    ],
+    "organization": "AI SuperApp",
     "links": [
       {
         "label": "superApp_signature_stamp_detection",
@@ -1513,7 +1625,30 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/superApp_signature_stamp_detection",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Signature and stamp detection interface"
+    ],
+    "caseStudy": {
+      "heading": "Signature & Stamp Detection workflow",
+      "sections": [
+        {
+          "title": "Model and workflow",
+          "text": "The service returns stamp and signature detections from JPG, PNG and WebP inputs. Checkbox classes from the original checkpoint are excluded; OCR and signature authentication are outside scope."
+        },
+        {
+          "title": "Architecture and deployment",
+          "text": "The model setup verifies the pinned checkpoint checksum before CPU inference. Memory and latency targets remain provisional."
+        }
+      ],
+      "coverCaption": "Actual module frontend captured locally. Interface preview only; not evidence of completed inference or benchmark performance.",
+      "references": [
+        {
+          "label": "Module repository and technical documentation",
+          "url": "https://github.com/alirzx/superApp_signature_stamp_detection"
+        }
+      ]
+    }
   },
   "audio-classification": {
     "title": "Audio Classification",
@@ -1522,15 +1657,19 @@ window.PORTFOLIO_PROJECTS = {
       "speech",
       "ml"
     ],
-    "task": "Audio classification",
-    "description": "A modular audio intelligence project focused on classifying audio inputs for downstream application workflows.",
+    "task": "Multi-label acoustic event classification with EfficientAT",
+    "description": "A CPU-first audio intelligence module using EfficientAT MN10 with a configurable MN04 alternative. It classifies 527 AudioSet acoustic event classes and exposes thresholded and top-K results through a Persian RTL React interface and FastAPI service.",
     "date": "Selected work",
-    "images": [],
-    "tags": [
-      "Audio ML",
-      "Classification"
+    "images": [
+      "assets/img/portfolio/superapp/audio-classification/cover.png"
     ],
-    "organization": "",
+    "tags": [
+      "EfficientAT",
+      "AudioSet",
+      "FFmpeg",
+      "React"
+    ],
+    "organization": "AI SuperApp",
     "links": [
       {
         "label": "superApp_audio_classification_module",
@@ -1538,7 +1677,30 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/superApp_audio_classification_module",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Acoustic event classification interface"
+    ],
+    "caseStudy": {
+      "heading": "Audio Classification workflow",
+      "sections": [
+        {
+          "title": "Model and workflow",
+          "text": "FFmpeg converts supported audio formats to 32 kHz mono; the model applies log-mel preprocessing to 10-second windows and produces multi-label sigmoid scores and segment-level results."
+        },
+        {
+          "title": "Architecture and deployment",
+          "text": "One model is loaded per service with integrity verification at startup. Transcription and speaker identification are outside scope."
+        }
+      ],
+      "coverCaption": "Actual module frontend captured locally. Interface preview only; not evidence of completed inference or benchmark performance.",
+      "references": [
+        {
+          "label": "Module repository and technical documentation",
+          "url": "https://github.com/alirzx/superApp_audio_classification_module"
+        }
+      ]
+    }
   },
   "cifar-gan": {
     "title": "CIFAR-10 Image Generation",
