@@ -7,34 +7,6 @@
   --home-soft: #e9f8ef;
   background: #fff;
 }
-.index-page .header {
-  --nav-ink: var(--home-ink);
-  --nav-mint: var(--home-accent);
-  --nav-hover-surface: var(--home-soft);
-  --nav-glass: rgba(255,255,255,.96);
-}
-.index-page .site-header-inner {
-  width: fit-content;
-  max-width: calc(100% - 1rem);
-  margin: .55rem auto 0;
-  min-height: 48px;
-  padding: .12rem .45rem;
-}
-.index-page .site-header-inner::before {
-  background: rgba(255,255,255,.96);
-  border: 1px solid #dce5e2;
-  border-radius: .65rem;
-  box-shadow: none;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-}
-.index-page.scrolled .site-header-inner::before { background: #fff; }
-.index-page .header .navmenu a[aria-current] {
-  background: var(--home-soft);
-  text-underline-offset: .25em;
-}
-.index-page .header .navmenu a { font-size: .88rem; padding-inline: .6rem; }
-.index-page .header .mobile-nav-toggle { color: var(--home-accent); border: 1px solid var(--home-line); background: #fff; }
 .index-page #hero {
   position: relative;
   display: flex;
@@ -121,11 +93,6 @@
   .index-page .hero-panel { background: linear-gradient(90deg,rgba(255,255,255,.94),rgba(255,255,255,.82)); border-radius: .6rem; }
 }
 @media (width < 62rem) {
-  .index-page .site-header-inner { margin: .55rem .65rem 0 auto; padding: 0; min-height: 44px; }
-  .index-page .site-header-inner::before { display: none; }
-  .index-page .header .mobile-nav-toggle { border-radius: .55rem; box-shadow: 0 2px 6px rgba(23,39,43,.07); }
-  .index-page .header .navmenu ul { background: #fff; border: 1px solid #dce5e2; box-shadow: 0 5px 16px rgba(23,39,43,.09); }
-  .index-page .header .navmenu a { font-size: .96rem; }
   .index-page #hero { align-items: flex-end; padding: 4rem 0 clamp(.65rem,2vh,1.3rem); }
   .index-page .hero-neuron { inset: 0 0 auto; width: 100%; height: 86%; object-fit: cover; object-position: center 42%; }
   .index-page .hero-overlay { background: linear-gradient(180deg,transparent 0%,transparent 58%,rgba(255,255,255,.18) 68%,rgba(255,255,255,.9) 84%,#fff 98%); }

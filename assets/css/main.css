@@ -174,10 +174,10 @@ h6 {
 # Shared site header
 --------------------------------------------------------------*/
 .header {
-  --nav-ink: #f2f7f5;
-  --nav-mint: #a7f3d0;
-  --nav-hover-surface: rgba(167, 243, 208, 0.13);
-  --nav-glass: rgba(16, 29, 38, 0.85);
+  --nav-ink: #17272b;
+  --nav-mint: #08784a;
+  --nav-hover-surface: #e9f8ef;
+  --nav-glass: #fff;
   z-index: 997;
   pointer-events: none;
 }
@@ -189,11 +189,11 @@ h6 {
   align-items: center;
   justify-content: flex-end;
   gap: 0.6rem;
-  max-width: 70rem;
-  min-height: 3.25rem;
-  margin: 0.4rem auto 0;
-  width: calc(100% - 1rem);
-  padding: 0.18rem clamp(0.45rem, 1.6vw, 0.9rem);
+  max-width: calc(100% - 1rem);
+  min-height: 48px;
+  margin: .55rem auto 0;
+  width: fit-content;
+  padding: .12rem .45rem;
   pointer-events: auto;
 }
 
@@ -202,23 +202,11 @@ h6 {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: #19272f;
-  border: 1px solid rgba(201, 229, 229, 0.24);
+  background: var(--nav-glass);
+  border: 1px solid #dce5e2;
   border-radius: 0.8rem;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+  box-shadow: none;
   pointer-events: none;
-}
-
-@supports ((-webkit-backdrop-filter: blur(16px)) or (backdrop-filter: blur(16px))) {
-  .site-header-inner::before {
-    background: var(--nav-glass);
-    -webkit-backdrop-filter: blur(16px) saturate(115%);
-    backdrop-filter: blur(16px) saturate(115%);
-  }
-
-  .scrolled .header {
-    --nav-glass: rgba(16, 29, 38, 0.92);
-  }
 }
 
 .header .navmenu a,
@@ -244,7 +232,7 @@ h6 {
 
 .header .navmenu a {
   position: relative;
-  padding: 0 0.52rem;
+  padding: 0 .6rem;
   font-family: var(--nav-font);
   font-size: 0.88rem;
   font-weight: 550;
@@ -252,10 +240,11 @@ h6 {
 
 .header .navmenu a[aria-current] {
   color: var(--nav-mint);
+  background: var(--nav-hover-surface);
   font-weight: 700;
   text-decoration: underline;
   text-decoration-thickness: 2px;
-  text-underline-offset: 0.34em;
+  text-underline-offset: .25em;
 }
 
 .header .navmenu a:hover,
@@ -274,8 +263,9 @@ h6 {
   justify-content: center;
   min-width: 44px;
   padding: 0;
-  border: 1px solid rgba(201, 229, 229, 0.28);
-  background: transparent;
+  border: 1px solid #b7c9c1;
+  color: var(--nav-mint);
+  background: #fff;
   cursor: pointer;
   font-size: 1.4rem;
   line-height: 1;
@@ -297,6 +287,9 @@ h6 {
 }
 
 @media (width < 62rem) {
+  .site-header-inner { margin: .55rem .65rem 0 auto; padding: 0; min-height: 44px; }
+  .site-header-inner::before { display: none; }
+  .header .mobile-nav-toggle { box-shadow: 0 2px 6px rgba(23,39,43,.07); }
   .header .navmenu ul {
     display: none;
     position: absolute;
@@ -307,10 +300,10 @@ h6 {
     max-height: calc(100dvh - 5rem);
     overflow: auto;
     padding: 0.35rem;
-    background: #19272f;
-    border: 1px solid rgba(201, 229, 229, 0.24);
+    background: var(--nav-glass);
+    border: 1px solid #dce5e2;
     border-radius: 0.8rem;
-    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 5px 16px rgba(23,39,43,.09);
   }
 
   .header .mobile-nav-toggle[aria-expanded="true"] + ul {
