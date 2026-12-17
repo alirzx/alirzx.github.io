@@ -93,13 +93,17 @@
   .index-page .hero-panel { background: linear-gradient(90deg,rgba(255,255,255,.94),rgba(255,255,255,.82)); border-radius: .6rem; }
 }
 @media (min-width: 62rem) and (hover: hover) and (pointer: fine) {
-  .index-page .hero-overlay {
-    background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 9%, rgba(255,255,255,.70) 19%, rgba(255,255,255,.12) 30%, transparent 40%);
+  .index-page .hero-neuron {
+    inset: 0 0 0 auto;
+    width: 76%;
+    width: max(76%, min(100%, 126svh));
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    mask-image: linear-gradient(90deg, transparent, #000 4%);
   }
-}
-@media (min-width: 62rem) and (max-width: 1440px) and (hover: hover) and (pointer: fine) {
   .index-page .hero-overlay {
-    background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 7%, rgba(255,255,255,.70) 15%, rgba(255,255,255,.12) 24%, transparent 31%);
+    background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 6%, rgba(255,255,255,.70) 13%, rgba(255,255,255,.12) 22%, transparent 28%);
   }
   .index-page .hero .hero-text { inset-inline-start: -1rem; }
   .index-page .hero-panel { max-width: 26rem; padding: clamp(.65rem,1.3vw,1.05rem); }
