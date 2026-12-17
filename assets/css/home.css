@@ -107,7 +107,7 @@
   }
   .index-page .hero .hero-text {
     inset-inline-start: -1rem;
-    inset-block-start: clamp(-6.75rem, -9.45svh, -2.7rem);
+    inset-block-start: calc(clamp(-6.75rem, -9.45svh, -2.7rem) - clamp(0px, 50svh - 190px, 55px));
   }
   .index-page .hero-panel { max-width: 26rem; padding: clamp(.65rem,1.3vw,1.05rem); }
   .index-page .hero-panel h1 { font-size: clamp(1.7rem,3.3vw,2.55rem); }
