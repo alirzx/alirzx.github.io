@@ -23,6 +23,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=academic-type" rel="stylesheet">
+  <link href="assets/css/media-gallery.css?v=1" rel="stylesheet">
 </head>
 
 <body class="portfolio-details-page">
@@ -68,22 +69,7 @@
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row gy-4">
           <div class="col-lg-8">
-            <div class="portfolio-details-slider swiper">
-              <script type="application/json" class="swiper-config">
-                {
-                  "loop": true,
-                  "speed": 600,
-                  "autoplay": {
-                    "delay": 5000
-                  },
-                  "slidesPerView": "auto",
-                  "pagination": {
-                    "el": ".swiper-pagination",
-                    "type": "bullets",
-                    "clickable": true
-                  }
-                }
-              </script>
+            <div class="portfolio-details-slider swiper" id="portfolio-image-gallery">
               <div class="swiper-wrapper align-items-center" id="swiper-wrapper">
                 <!-- Images will be populated by JavaScript -->
               </div>
@@ -133,6 +119,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js?v=compact-nav"></script>
+  <script src="assets/js/media-gallery.js?v=1"></script>
 
   <!-- Dynamic Content Loading Script -->
   <script src="assets/js/projects.js?v=superapp-six-covers"></script>
@@ -221,42 +208,40 @@
         }
         const swiperWrapper = document.getElementById('swiper-wrapper');
         swiperWrapper.innerHTML = '';
+        const multiple = project.images.length > 1;
         project.images.forEach((img, index) => {
           const slide = document.createElement('div');
           slide.className = 'swiper-slide';
           const photo = document.createElement('img');
           photo.src = img;
-          photo.alt = project.imageAlt?.[index] || project.title;
-          const caption = project.imageCaptions?.[index];
-          if (caption) {
-            const fullSize = document.createElement('a');
-            fullSize.href = img;
-            fullSize.target = '_blank';
-            fullSize.rel = 'noopener noreferrer';
-            fullSize.setAttribute('aria-label', 'Open full-size plot: ' + photo.alt);
-            fullSize.append(photo);
-            const note = document.createElement('p');
-            note.className = 'small mt-2 mb-0';
-            note.textContent = caption;
-            slide.append(fullSize, note);
+          photo.alt = project.imageAlt?.[index] || (multiple ? project.title + ', image ' + (index + 1) : project.title);
+          if (multiple) {
+            const figure = document.createElement('figure');
+            const view = document.createElement('a');
+            view.href = img;
+            view.target = '_blank';
+            view.rel = 'noopener noreferrer';
+            view.className = 'media-gallery-open';
+            view.dataset.gallery = 'project-images';
+            view.setAttribute('aria-label', 'Enlarge: ' + photo.alt);
+            view.append(photo);
+            const caption = document.createElement('figcaption');
+            caption.className = 'media-gallery-caption';
+            caption.textContent = project.imageCaptions?.[index] || project.imageAlt?.[index] || 'Project image ' + (index + 1);
+            figure.append(view, caption);
+            slide.append(figure);
           } else {
             slide.append(photo);
           }
           swiperWrapper.appendChild(slide);
         });
-        // Reinitialize Swiper
-        new Swiper('.portfolio-details-slider', {
-          loop: project.images.length > 1,
-          speed: 600,
-          autoplay: project.imageCaptions?.length ? false : { delay: 5000 },
-          autoHeight: Boolean(project.imageCaptions?.length),
-          slidesPerView: 'auto',
-          pagination: {
-            el: '.swiper-pagination',
-            type: 'bullets',
-            clickable: true
-          }
-        });
+        if (multiple && window.PortfolioMediaGallery) {
+          slider.setAttribute('aria-label', project.title + ' images');
+          slider.querySelector('.swiper-pagination').remove();
+          window.PortfolioMediaGallery.mount(slider, { dynamic: true });
+        } else {
+          new Swiper(slider, { slidesPerView: 'auto', pagination: { el: slider.querySelector('.swiper-pagination'), clickable: true } });
+        }
       } else {
         document.querySelector('.portfolio-description').innerHTML = '<p>Project not found.</p>';
       }

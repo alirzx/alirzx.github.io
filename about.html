@@ -23,6 +23,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=academic-type" rel="stylesheet">
+  <link href="assets/css/media-gallery.css?v=1" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: Personal
@@ -620,44 +621,14 @@
 
   <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-    <div class="swiper init-swiper" data-speed="600" data-delay="5000">
-      <script type="application/json" class="swiper-config">
-        {
-          "loop": true,
-          "speed": 600,
-          "autoplay": {
-            "delay": 1300
-          },
-          "slidesPerView": "auto",
-          "spaceBetween": 30,
-          "pagination": {
-            "el": ".swiper-pagination",
-            "type": "bullets",
-            "clickable": true
-          },
-          "breakpoints": {
-            "320": {
-              "slidesPerView": 1,
-              "spaceBetween": 20
-            },
-            "768": {
-              "slidesPerView": 2,
-              "spaceBetween": 30
-            },
-            "1200": {
-              "slidesPerView": 3,
-              "spaceBetween": 30
-            }
-          }
-        }
-      </script>
+    <div class="swiper" data-media-gallery data-gallery-layout="cards" aria-label="Professional certificates">
 
       <div class="swiper-wrapper">
 
         <!-- Certificate Item -->
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/smartech.jpg" class="glightbox" title="Smartech National AI Bootcamp Certificate">
+            <a href="assets/img/Certificates/smartech.jpg" class="glightbox" data-gallery="certificate-gallery" title="Smartech National AI Bootcamp Certificate">
               <img src="assets/img/Certificates/smartech.jpg" class="certificate-img" alt="Smartech National AI Bootcamp Certificate">
             </a>
             <h3>Smartech National AI Bootcamp</h3>
@@ -668,7 +639,7 @@
 
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/artificial intelligence.jpg" class="glightbox" title="Understanding Artificial Intelligence Certificate">
+            <a href="assets/img/Certificates/artificial intelligence.jpg" class="glightbox" data-gallery="certificate-gallery" title="Understanding Artificial Intelligence Certificate">
               <img src="assets/img/Certificates/artificial intelligence.jpg" class="certificate-img" alt="Understanding Artificial Intelligence Certificate">
             </a>
             <h3>Understanding Artificial Intelligence</h3>
@@ -679,7 +650,7 @@
 
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/deep learning.jpg" class="glightbox" title="Introduction to Deep Learning with PyTorch Certificate">
+            <a href="assets/img/Certificates/deep learning.jpg" class="glightbox" data-gallery="certificate-gallery" title="Introduction to Deep Learning with PyTorch Certificate">
               <img src="assets/img/Certificates/deep learning.jpg" class="certificate-img" alt="Introduction to Deep Learning with PyTorch Certificate">
             </a>
             <h3>Deep Learning with PyTorch</h3>
@@ -690,7 +661,7 @@
 
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/machine learning.jpg" class="glightbox" title="Understanding Machine Learning Certificate">
+            <a href="assets/img/Certificates/machine learning.jpg" class="glightbox" data-gallery="certificate-gallery" title="Understanding Machine Learning Certificate">
               <img src="assets/img/Certificates/machine learning.jpg" class="certificate-img" alt="Understanding Machine Learning Certificate">
             </a>
             <h3>Understanding Machine Learning</h3>
@@ -701,7 +672,7 @@
 
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/data engineering.jpg" class="glightbox" title="Understanding Data Engineering Certificate">
+            <a href="assets/img/Certificates/data engineering.jpg" class="glightbox" data-gallery="certificate-gallery" title="Understanding Data Engineering Certificate">
               <img src="assets/img/Certificates/data engineering.jpg" class="certificate-img" alt="Understanding Data Engineering Certificate">
             </a>
             <h3>Understanding Data Engineering</h3>
@@ -712,7 +683,7 @@
 
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/ai ethics.jpg" class="glightbox" title="AI Ethics Certificate">
+            <a href="assets/img/Certificates/ai ethics.jpg" class="glightbox" data-gallery="certificate-gallery" title="AI Ethics Certificate">
               <img src="assets/img/Certificates/ai ethics.jpg" class="certificate-img" alt="AI Ethics Certificate">
             </a>
             <h3>AI Ethics</h3>
@@ -723,7 +694,7 @@
 
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/eeg.jpg" class="glightbox" title="EEG & QEEG AI Applications Certificate">
+            <a href="assets/img/Certificates/eeg.jpg" class="glightbox" data-gallery="certificate-gallery" title="EEG & QEEG AI Applications Certificate">
               <img src="assets/img/Certificates/eeg.jpg" class="certificate-img" alt="EEG & QEEG AI Applications Certificate">
             </a>
             <h3>AI in EEG & QEEG Analysis</h3>
@@ -734,7 +705,7 @@
 
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/genai.jpg" class="glightbox" title="Generative AI Certificate">
+            <a href="assets/img/Certificates/genai.jpg" class="glightbox" data-gallery="certificate-gallery" title="Generative AI Certificate">
               <img src="assets/img/Certificates/genai.jpg" class="certificate-img" alt="Generative AI Certificate">
             </a>
             <h3>Generative AI Concepts</h3>
@@ -745,7 +716,7 @@
 
         <div class="swiper-slide">
           <div class="certificate-item text-center">
-            <a href="assets/img/Certificates/sql.jpg" class="glightbox" title="Introduction to SQL Certificate">
+            <a href="assets/img/Certificates/sql.jpg" class="glightbox" data-gallery="certificate-gallery" title="Introduction to SQL Certificate">
               <img src="assets/img/Certificates/sql.jpg" class="certificate-img" alt="Introduction to SQL Certificate">
             </a>
             <h3>Introduction to SQL</h3>
@@ -755,7 +726,7 @@
         </div>
 
       </div>
-      <div class="swiper-pagination"></div>
+
     </div>
 
   </div>
@@ -791,6 +762,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js?v=compact-nav"></script>
+  <script src="assets/js/media-gallery.js?v=1"></script>
 
 </body>
 

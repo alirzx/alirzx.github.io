@@ -33,6 +33,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=academic-type" rel="stylesheet">
+  <link href="assets/css/media-gallery.css?v=1" rel="stylesheet">
 
   <style>
     .services-list a {
@@ -56,18 +57,6 @@
       padding: 40px 0;
     }
 
-    .mySwiper .swiper-slide img {
-      width: 100%;
-      height: auto;
-      object-fit: contain;
-      display: block;
-      margin: 0 auto;
-      cursor: pointer;
-    }
-
-    .mySwiper {
-      margin-bottom: 5px;
-    }
 
     .paper-section p {
       text-align: justify;
@@ -75,11 +64,6 @@
       line-height: 1.6;
     }
 
-    @media (min-width: 992px) {
-      .mySwiper .swiper-slide img {
-        max-height: 350px;
-      }
-    }
   </style>
 </head>
 
@@ -142,69 +126,79 @@
       <!-- Content -->
       <div class="col-lg-8" data-aos="fade-up">
         <!-- Image Slider -->
-<div class="swiper mySwiper mb-4">
+<div class="swiper mb-4" data-media-gallery aria-label="Publication 2 research figures">
   <div class="swiper-wrapper">
 
     <!-- Workflow / Architecture -->
-    <div class="swiper-slide">
+    <div class="swiper-slide">  <figure>
       <a href="assets/img/papers/paper2/workflow_spi.png" class="glightbox" data-gallery="paper2-gallery">
         <img src="assets/img/papers/paper2/workflow_spi.png"
              class="img-fluid"
              alt="SpiTranNet-LIF overall workflow and architecture">
       </a>
+    <figcaption class="media-gallery-caption">SpiTranNet-LIF architecture and processing flow</figcaption>
+  </figure>
     </div>
 
     <!-- Training Dynamics -->
-    <div class="swiper-slide">
+    <div class="swiper-slide">  <figure>
       <a href="assets/img/papers/paper2/train_dyn_spi.png" class="glightbox" data-gallery="paper2-gallery">
         <img src="assets/img/papers/paper2/train_dyn_spi.png"
              class="img-fluid"
              alt="Training dynamics and convergence behavior of SpiTranNet-LIF">
       </a>
+    <figcaption class="media-gallery-caption">Training curves and convergence</figcaption>
+  </figure>
     </div>
 
     <!-- Confusion Matrix -->
-    <div class="swiper-slide">
+    <div class="swiper-slide">  <figure>
       <a href="assets/img/papers/paper2/confusion_spi.png" class="glightbox" data-gallery="paper2-gallery">
         <img src="assets/img/papers/paper2/confusion_spi.png"
              class="img-fluid"
              alt="Confusion matrix for motor imagery classification">
       </a>
+    <figcaption class="media-gallery-caption">Motor imagery confusion matrix</figcaption>
+  </figure>
     </div>
 
     <!-- ROC / AUC -->
-    <div class="swiper-slide">
+    <div class="swiper-slide">  <figure>
       <a href="assets/img/papers/paper2/auc_spi.png" class="glightbox" data-gallery="paper2-gallery">
         <img src="assets/img/papers/paper2/auc_spi.png"
              class="img-fluid"
              alt="ROC and AUC analysis for SpiTranNet-LIF">
       </a>
+    <figcaption class="media-gallery-caption">ROC curves and AUC results</figcaption>
+  </figure>
     </div>
 
     <!-- Quantitative Metrics -->
-    <div class="swiper-slide">
+    <div class="swiper-slide">  <figure>
       <a href="assets/img/papers/paper2/metrics_spi.png" class="glightbox" data-gallery="paper2-gallery">
         <img src="assets/img/papers/paper2/metrics_spi.png"
              class="img-fluid"
              alt="Evaluation metrics across subjects">
       </a>
+    <figcaption class="media-gallery-caption">Evaluation metrics across subjects</figcaption>
+  </figure>
     </div>
 
     <!-- Model Comparison -->
-    <div class="swiper-slide">
+    <div class="swiper-slide">  <figure>
       <a href="assets/img/papers/paper2/comparison_spi.png" class="glightbox" data-gallery="paper2-gallery">
         <img src="assets/img/papers/paper2/comparison_spi.png"
              class="img-fluid"
              alt="Comparison of SpiTranNet-LIF with baseline models">
       </a>
+    <figcaption class="media-gallery-caption">Comparison with baseline models</figcaption>
+  </figure>
     </div>
 
   </div>
 
   <!-- Navigation -->
-  <div class="swiper-button-next"></div>
-  <div class="swiper-button-prev"></div>
-  <div class="swiper-pagination"></div>
+
 </div>
 
 
@@ -281,16 +275,9 @@
 <script src="assets/vendor/aos/aos.js"></script>
 <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="assets/js/main.js?v=compact-nav"></script>
-
-<script>
-  const swiper = new Swiper(".mySwiper", {
-    loop: true,
-    autoplay: { delay: 3000 },
-    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
-    pagination: { el: ".swiper-pagination", clickable: true }
-  });
-</script>
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/js/main.js?v=compact-nav"></script>
+  <script src="assets/js/media-gallery.js?v=1"></script>
 
 </body>
 </html>

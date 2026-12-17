@@ -23,6 +23,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=academic-type" rel="stylesheet">
+  <link href="assets/css/media-gallery.css?v=1" rel="stylesheet">
 
   <style>
     .services-list a {
@@ -46,20 +47,6 @@
       padding: 40px 0;
     }
 
-    /* Swiper Slide Images - mobile responsive and clickable */
-    .mySwiper .swiper-slide img {
-      width: 100%; /* full width of container */
-      height: auto;
-      object-fit: contain;
-      display: block;
-      margin: 0 auto;
-      cursor: pointer; /* indicate clickable */
-    }
-
-    .mySwiper {
-      margin-bottom: 5px; /* space between slider and content */
-    }
-
     .paper-section p {
       text-align: justify;
       text-justify: inter-word;
@@ -67,11 +54,6 @@
       line-height: 1.6;
     }
 
-    @media (min-width: 992px) {
-      .mySwiper .swiper-slide img {
-        max-height: 350px;
-      }
-    }
   </style>
 </head>
 
@@ -134,44 +116,54 @@
           <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
 
             <!-- Slider -->
-            <div class="swiper mySwiper mb-4">
+            <div class="swiper mb-4" data-media-gallery aria-label="Publication 1 research figures">
               <div class="swiper-wrapper">
                 <!-- Wrap images in <a> for GLightbox zoom -->
-                <div class="swiper-slide">
+                <div class="swiper-slide">  <figure>
                   <a href="assets/img/papers/paper1/data_sample.png" class="glightbox" data-gallery="paper-gallery">
-                    <img src="assets/img/papers/paper1/data_sample.png" class="img-fluid" alt="Slide 1">
+                    <img src="assets/img/papers/paper1/data_sample.png" class="img-fluid" alt="Input histopathology samples">
                   </a>
+    <figcaption class="media-gallery-caption">Input histopathology samples</figcaption>
+  </figure>
                 </div>
-                <div class="swiper-slide">
+                <div class="swiper-slide">  <figure>
                   <a href="assets/img/papers/paper1/framework.png" class="glightbox" data-gallery="paper-gallery">
-                    <img src="assets/img/papers/paper1/framework.png" class="img-fluid" alt="Slide 2">
+                    <img src="assets/img/papers/paper1/framework.png" class="img-fluid" alt="Model and training framework">
                   </a>
+    <figcaption class="media-gallery-caption">Model and training framework</figcaption>
+  </figure>
                 </div>
-                <div class="swiper-slide">
+                <div class="swiper-slide">  <figure>
                   <a href="assets/img/papers/paper1/matrix.png" class="glightbox" data-gallery="paper-gallery">
-                    <img src="assets/img/papers/paper1/matrix.png" class="img-fluid" alt="Slide 3">
+                    <img src="assets/img/papers/paper1/matrix.png" class="img-fluid" alt="Study matrix">
                   </a>
+    <figcaption class="media-gallery-caption">Study matrix</figcaption>
+  </figure>
                 </div>
-                <div class="swiper-slide">
+                <div class="swiper-slide">  <figure>
                   <a href="assets/img/papers/paper1/performance.png" class="glightbox" data-gallery="paper-gallery">
-                    <img src="assets/img/papers/paper1/performance.png" class="img-fluid" alt="Slide 4">
+                    <img src="assets/img/papers/paper1/performance.png" class="img-fluid" alt="Performance summary">
                   </a>
+    <figcaption class="media-gallery-caption">Performance summary</figcaption>
+  </figure>
                 </div>
-                <div class="swiper-slide">
+                <div class="swiper-slide">  <figure>
                   <a href="assets/img/papers/paper1/table.png" class="glightbox" data-gallery="paper-gallery">
-                    <img src="assets/img/papers/paper1/table.png" class="img-fluid" alt="Slide 5">
+                    <img src="assets/img/papers/paper1/table.png" class="img-fluid" alt="Results table">
                   </a>
+    <figcaption class="media-gallery-caption">Results table</figcaption>
+  </figure>
                 </div>
-                <div class="swiper-slide">
+                <div class="swiper-slide">  <figure>
                   <a href="assets/img/papers/paper1/results_sample.png" class="glightbox" data-gallery="paper-gallery">
-                    <img src="assets/img/papers/paper1/results_sample.png" class="img-fluid" alt="Slide 6">
+                    <img src="assets/img/papers/paper1/results_sample.png" class="img-fluid" alt="Example outputs">
                   </a>
+    <figcaption class="media-gallery-caption">Example outputs</figcaption>
+  </figure>
                 </div>
               </div>
               <!-- Navigation -->
-              <div class="swiper-button-next"></div>
-              <div class="swiper-button-prev"></div>
-              <div class="swiper-pagination"></div>
+
             </div>
 
             <!-- Right Content -->
@@ -263,40 +255,15 @@
     });
   </script>
 
-  <!-- Main JS File -->
-  <script src="assets/js/main.js?v=compact-nav"></script>
 
   <!-- Swiper JS -->
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- GLightbox JS -->
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-
-  <script>
-    const swiper = new Swiper(".mySwiper", {
-      loop: true,
-      autoplay: {
-        delay: 3000,
-        disableOnInteraction: false,
-      },
-      navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev",
-      },
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-      },
-    });
-
-    // Initialize GLightbox for clickable zoom images
-    const lightbox = GLightbox({
-      selector: '.glightbox',
-      touchNavigation: true,
-      loop: true,
-      zoomable: true
-    });
-  </script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/js/main.js?v=compact-nav"></script>
+  <script src="assets/js/media-gallery.js?v=1"></script>
 
 </body>
 
