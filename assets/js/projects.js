@@ -1067,13 +1067,34 @@ window.PORTFOLIO_PROJECTS = {
   "system4": {
     "title": "XAUUSD Volatility Forecasting Platform",
     "category": "Machine Learning · AI Infrastructure",
-    "task": "Multi-timeframe volatility forecasting, model registry, API inference, and monitoring",
+    "task": "Four-hour volatility forecasts, model serving, and monitoring",
     "date": "2026",
-    "url": "",
-    "urlLabel": "Private repository - available on request",
-    "description": "A production-oriented forecasting platform for future realized volatility of XAUUSD. The system covers the full lifecycle from OHLCV cleaning, feature engineering, causal sequence creation, chronological model training, model bundle export, production registry promotion, FastAPI inference, Streamlit operations, SQLite prediction storage, delayed labeling, and monitoring. The champion model uses a multi-branch LSTM approach to predict log-relative future realized volatility over a four-hour horizon. Evaluation is based on chronological data splits and monitoring of delayed outcomes, with model lifecycle management separated from live inference.",
+    "url": "https://github.com/alirzx/XAU_volatility_Analysis_Engine",
+    "urlLabel": "GitHub repository",
+    "description": "A forecasting platform for how much XAU/USD is likely to move, not whether gold prices will rise or fall. It uses 5-minute, 15-minute, and hourly OHLCV windows to forecast the change in realized volatility over the next four hours. The platform covers training, model selection, serving, and monitoring after the actual outcome becomes available.",
     "images": [
-      "assets/img/portfolio/bitcoin.png"
+      "assets/img/portfolio/xau-volatility/rmse-by-model.png",
+      "assets/img/portfolio/xau-volatility/target-distribution.png",
+      "assets/img/portfolio/xau-volatility/feature-correlation-matrix.png",
+      "assets/img/portfolio/xau-volatility/validation-loss-by-model.png",
+      "assets/img/portfolio/xau-volatility/correlation-by-model.png",
+      "assets/img/portfolio/xau-volatility/volatility-direction-accuracy.png"
+    ],
+    "imageAlt": [
+      "Validation RMSE across four forecasting models",
+      "Distribution of the four-hour log-relative volatility target",
+      "Five-minute feature correlation heatmap",
+      "Validation loss curves by model and training epoch",
+      "Validation correlation between model predictions and volatility targets",
+      "Validation accuracy for the direction of volatility change"
+    ],
+    "imageCaptions": [
+      "Validation RMSE compares errors on the log-relative volatility target. Lower is better.",
+      "Target distribution from the five-minute feature pipeline. The target measures volatility change, not price change.",
+      "Correlation heatmap for price, return, and volatility features. Correlation is descriptive, not causal.",
+      "Validation loss over training epochs for the four compared models.",
+      "Validation correlation between forecasts and observed volatility targets.",
+      "Validation accuracy for predicting whether volatility rises or falls. This is not price-direction accuracy."
     ],
     "cats": [
       "ml",
@@ -1081,12 +1102,58 @@ window.PORTFOLIO_PROJECTS = {
       "featured"
     ],
     "tags": [
-      "LSTM",
-      "Forecasting",
+      "Time Series",
+      "BiLSTM",
+      "FastAPI",
       "MLOps"
     ],
     "organization": "Independent / selected research",
-    "links": []
+    "links": [
+      {
+        "label": "XAU Volatility Analysis Engine",
+        "url": "https://github.com/alirzx/XAU_volatility_Analysis_Engine"
+      }
+    ],
+    "caseStudy": {
+      "heading": "From market data to a monitored forecast",
+      "sections": [
+        {
+          "title": "Forecast target",
+          "text": "The target compares realized volatility over the next 48 five-minute bars with the realized volatility known at forecast time. The model learns the log of that ratio. Positive and negative values mean volatility expansion and contraction, not rising and falling prices."
+        },
+        {
+          "title": "Data and approach",
+          "text": "The pipeline cleans open, high, low, close, and volume data, builds features from information available at forecast time, and splits the dataset chronologically. It compares a Transformer, a temporal convolutional network, and two multi-branch LSTMs. The repository names the bidirectional multi-branch LSTM as its default model."
+        },
+        {
+          "title": "Serving and monitoring",
+          "text": "A model bundle preserves the feature order, scaler, and input-window contract. FastAPI serves forecasts and a Streamlit dashboard supports operations. The inference path can use CSV replay or MT5, rejects stale or incomplete candle windows, and stores forecasts in SQLite. A delayed job fills in realized outcomes once the four-hour horizon ends."
+        },
+        {
+          "title": "What the plots establish",
+          "text": "The gallery reproduces repository plots for target and feature diagnostics, training loss, and model comparison. The bidirectional multi-branch LSTM has the lowest RMSE among the four models shown in the validation comparison. These plots do not establish live trading returns or performance on an unseen broker feed."
+        }
+      ],
+      "coverCaption": "Six original plots from the public repository. Select a plot to open the full-size image, or use the gallery controls to browse.",
+      "references": [
+        {
+          "label": "Project README: architecture and methodology",
+          "url": "https://github.com/alirzx/XAU_volatility_Analysis_Engine/blob/021cf71993c1da7a651b6ff9e8f097db4f852d7d/README.md"
+        },
+        {
+          "label": "FastAPI service documentation",
+          "url": "https://github.com/alirzx/XAU_volatility_Analysis_Engine/blob/021cf71993c1da7a651b6ff9e8f097db4f852d7d/src/api/README.md"
+        },
+        {
+          "label": "Streamlit operations documentation",
+          "url": "https://github.com/alirzx/XAU_volatility_Analysis_Engine/blob/021cf71993c1da7a651b6ff9e8f097db4f852d7d/src/webapp/README.md"
+        },
+        {
+          "label": "Original pipeline visualizations",
+          "url": "https://github.com/alirzx/XAU_volatility_Analysis_Engine/tree/021cf71993c1da7a651b6ff9e8f097db4f852d7d/reports/pipeline_visualizations"
+        }
+      ]
+    }
   },
   "ml1": {
     "title": "Bitcoin Volatility Forecasting",

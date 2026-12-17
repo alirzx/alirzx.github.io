@@ -135,7 +135,7 @@
   <script src="assets/js/main.js?v=compact-nav"></script>
 
   <!-- Dynamic Content Loading Script -->
-  <script src="assets/js/projects.js?v=fideko-case-study"></script>
+  <script src="assets/js/projects.js?v=xau-volatility-case-study"></script>
   <script>
     const projects = window.PORTFOLIO_PROJECTS;
 
@@ -224,14 +224,32 @@
         project.images.forEach((img, index) => {
           const slide = document.createElement('div');
           slide.className = 'swiper-slide';
-          const photo=document.createElement('img');photo.src=img;photo.alt=project.imageAlt?.[index] || project.title;slide.append(photo);
+          const photo = document.createElement('img');
+          photo.src = img;
+          photo.alt = project.imageAlt?.[index] || project.title;
+          const caption = project.imageCaptions?.[index];
+          if (caption) {
+            const fullSize = document.createElement('a');
+            fullSize.href = img;
+            fullSize.target = '_blank';
+            fullSize.rel = 'noopener noreferrer';
+            fullSize.setAttribute('aria-label', 'Open full-size plot: ' + photo.alt);
+            fullSize.append(photo);
+            const note = document.createElement('p');
+            note.className = 'small mt-2 mb-0';
+            note.textContent = caption;
+            slide.append(fullSize, note);
+          } else {
+            slide.append(photo);
+          }
           swiperWrapper.appendChild(slide);
         });
         // Reinitialize Swiper
         new Swiper('.portfolio-details-slider', {
           loop: project.images.length > 1,
           speed: 600,
-          autoplay: { delay: 5000 },
+          autoplay: project.imageCaptions?.length ? false : { delay: 5000 },
+          autoHeight: Boolean(project.imageCaptions?.length),
           slidesPerView: 'auto',
           pagination: {
             el: '.swiper-pagination',
