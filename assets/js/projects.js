@@ -296,7 +296,7 @@ window.PORTFOLIO_PROJECTS = {
     "url": "https://github.com/alirzx/Sport-Genre-100-Class-Classification",
     "description": "Designed and implemented a deep learning model for multi-class classification on the Sport100 dataset, accurately distinguishing between 100 different sports categories. Leveraged transfer learning with pretrained models such as ResNet18, ResNet50, and YOLOv8m, achieving over 97% accuracy with YOLO. Employed fine-tuning, data augmentation, and optimization techniques to enhance model performance. This project showcases the power of AI in large-scale image classification tasks, demonstrating the effectiveness of deep learning in recognizing complex visual patterns.",
     "images": [
-      "assets/img/portfolio/sport.png"
+      "assets/img/portfolio/sport100cover.png"
     ],
     "cats": [
       "cv"
@@ -305,7 +305,13 @@ window.PORTFOLIO_PROJECTS = {
       "Multi-Class Classification"
     ],
     "organization": "Independent / selected research",
-    "links": []
+    "links": [],
+    "imageAlt": [
+      "Sport100 dataset montage with 16 labeled sports activities"
+    ],
+    "imageMaxWidths": [
+      395
+    ]
   },
   "cv2": {
     "title": "Real-Time Self-Coaching System",
