@@ -13,7 +13,7 @@ window.PORTFOLIO_PROJECTS = {
     "description": "Agentic SOC is a Soorin Security team product for defensive alert triage and investigation. It helps analysts turn security alerts and historical evidence into a traceable investigation report, without treating the model’s judgment as a final verdict.",
     "date": "Selected work",
     "images": [
-      "assets/img/portfolio/agentic-soc/investigation-cover.svg"
+      "assets/img/portfolio/agentic-soc/product-landing.png"
     ],
     "tags": [
       "Multi-agent systems",
@@ -101,7 +101,7 @@ window.PORTFOLIO_PROJECTS = {
           "url": "portfolio-details.html?project=system2"
         }
       ],
-      "coverCaption": "Illustrated investigation workflow, not a screenshot or claim of autonomous response."
+      "coverCaption": "Agentic SOC product landing screen."
     }
   },
   "temporal-graph": {
@@ -118,7 +118,7 @@ window.PORTFOLIO_PROJECTS = {
     "description": "Soorin TKG is a standalone knowledge service that supports Agentic SOC. Built on the upstream Utopia graph foundation, it helps analysts and investigation agents recover relevant history without confusing similar records with the same real-world entity.",
     "date": "Selected work",
     "images": [
-      "assets/img/portfolio/temporal-graph/two-timelines-cover.svg"
+      "assets/img/portfolio/temporal-graph/graph-workspace.png"
     ],
     "imageAlt": [
       "Illustration of the observed and recorded timestamps used to retrieve evidence"
@@ -203,7 +203,7 @@ window.PORTFOLIO_PROJECTS = {
           "url": "portfolio-details.html?project=agentic-soc"
         }
       ],
-      "coverCaption": "Conceptual timeline, not a production screenshot. Observation and recording times are separate."
+      "coverCaption": "Soorin TKG Graph Explorer workspace screenshot."
     }
   },
   "document-intelligence": {
