@@ -58,6 +58,17 @@
       background: var(--home-header);
     }
 
+    .index-page .hero-neuron {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      pointer-events: none;
+      z-index: 0;
+    }
+
     .index-page .hero .hero-video {
       position: absolute;
       inset: 0;
@@ -217,11 +228,13 @@
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <!-- Blurred background video (fills sides) -->
-      <video class="hero-video hero-video-bg" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/img/neurongif1.mp4"></video>
+      <img class="hero-neuron" src="assets/img/hero/neuron.jpg" width="1080" height="1071" alt="" fetchpriority="high">
 
-      <!-- Main sharp video (center, no crop) -->
+      <!-- Animated background retained. To restore, remove the static image and
+           uncomment these two video layers and the playback script below.
+      <video class="hero-video hero-video-bg" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/img/neurongif1.mp4"></video>
       <video class="hero-video hero-video-main" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/img/neurongif1.mp4"></video>
+      -->
 
       <!-- Overlay -->
       <div class="hero-overlay"></div>
@@ -270,6 +283,7 @@
   <!-- Main JS File -->
   <script src="assets/js/main.js?v=performance-pass-1"></script>
 
+  <!-- Playback for the disabled animated background.
   <script>
     (() => {
       const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -298,6 +312,7 @@
       else window.setTimeout(startVideos, 250);
     })();
   </script>
+  -->
 
 </body>
 
