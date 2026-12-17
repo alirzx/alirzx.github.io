@@ -1,0 +1,35 @@
+/* Contact page only: use shared academic typography and mint accent. */
+.contact-page .contact-layout { max-width: 1120px; }
+.contact-page .contact-panel { background: #fff; color: #17272b; border: 1px solid #dce5e2; border-radius: 16px; padding: clamp(20px,3vw,32px); box-shadow: 0 6px 24px rgba(20,40,38,.06); min-width: 0; }
+.contact-page .contact-panel + .contact-panel { margin-top: 20px; }
+.contact-page .contact-kicker { color: #08784a; font-size: .73rem; font-weight: 700; letter-spacing: .12em; margin: 0 0 8px; }
+.contact-page .contact-panel h2 { font-size: clamp(1.35rem,2.1vw,1.7rem); margin: 0 0 12px; line-height: 1.3; }
+.contact-page .contact-muted { color: #52635f; font-size: .95rem; line-height: 1.6; margin-bottom: 20px; }
+.contact-page .contact-profile-list { display: grid; gap: 9px; }
+.contact-page .contact-profile { display: grid; grid-template-columns: 38px minmax(0,1fr) 16px; align-items: center; gap: 12px; padding: 11px 12px; min-height: 60px; border: 1px solid #dce5e2; border-radius: 10px; color: #20352f; transition: background .2s,border-color .2s; }
+.contact-page .contact-profile > i:first-child { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 9px; background: #e9f8ef; color: #096f46; font-size: 19px; }
+.contact-page .contact-profile strong, .contact-page .contact-profile small { display: block; overflow-wrap: anywhere; }
+.contact-page .contact-profile small { color: #52635f; font-size: .81rem; }
+.contact-page .contact-arrow { color: #08784a; }
+.contact-page .contact-profile:hover { background: #f0faf4; border-color: #54ae81; color: #12432e; }
+.contact-page .contact-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.contact-page .contact-chips span { padding: 6px 10px; border: 1px solid #dce5e2; background: #f5f8f6; color: #29443a; border-radius: 20px; font-size: .8rem; }
+.contact-page .contact-note { margin: 20px 0 14px; }
+.contact-page .contact-secondary { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.contact-page .contact-secondary a { color: #08784a; font-weight: 600; font-size: .9rem; }
+.contact-page .contact-message .form-label { color: #24352f; font-weight: 600; font-size: .9rem; margin-bottom: 8px; }
+.contact-page .contact-message .form-control { border: 1px solid #b9c9c1; border-radius: 9px; min-height: 48px; color: #182b25; background: #fbfcfb; font-size: 1rem; padding: 12px 14px; box-shadow: none; }
+.contact-page .contact-message textarea { resize: vertical; min-height: 170px; }
+.contact-page .contact-message .form-control::placeholder { color: #63716b; }
+.contact-page .contact-message .form-control:focus { border-color: #08784a; background: #fff; box-shadow: 0 0 0 3px #08784a22; }
+.contact-page .contact-privacy { color: #52635f; font-size: .84rem; line-height: 1.5; margin: 0; }
+.contact-page .contact-submit-row { display: grid; justify-items: start; gap: 10px; }
+.contact-page .contact-submit { display: inline-flex; gap: 10px; align-items: center; justify-content: center; border: 1px solid #08784a; border-radius: 10px; background: #08784a; color: #fff; padding: 12px 24px; min-height: 48px; font-weight: 600; transition: background .2s; }
+.contact-page .contact-submit:hover:not(:disabled) { background: #065b38; }
+.contact-page .contact-submit:disabled { opacity: .7; cursor: wait; }
+.contact-page .contact-feedback { margin: 0; color: #07673e; font-size: .93rem; overflow-wrap: anywhere; }
+.contact-page .contact-feedback:empty { margin: 0; height: 0; }
+.contact-page .contact-error { color: #a71e30; }
+.contact-page .contact-panel a:focus-visible, .contact-page .contact-submit:focus-visible { outline: 3px solid #08784a; outline-offset: 3px; }
+@media (max-width: 575px) { .contact-page .contact-panel { padding: 20px; border-radius: 12px; } .contact-page .contact-submit { width: 100%; } .contact-page .contact-submit-row { justify-items: stretch; } }
+@media (prefers-reduced-motion: reduce) { .contact-page .contact-panel * { transition: none !important; } }
