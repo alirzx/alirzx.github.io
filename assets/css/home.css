@@ -50,8 +50,9 @@
 .index-page .hero-neuron {
   position: absolute;
   inset: 0 0 0 auto;
-  width: 76%;
-  height: 100%;
+  width: 90%;
+  height: 112%;
+  top: -6%;
   object-fit: contain;
   object-position: center right;
   pointer-events: none;
@@ -60,13 +61,13 @@
 .index-page .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.98) 20%, rgba(255,255,255,.88) 33%, rgba(255,255,255,.25) 54%, transparent 72%);
+  background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 12%, rgba(255,255,255,.70) 25%, rgba(255,255,255,.12) 40%, transparent 53%);
   z-index: 2;
   pointer-events: none;
 }
 .index-page .hero .hero-text { position: relative; z-index: 3; }
 .index-page .hero-panel {
-  max-width: 32rem;
+  max-width: 29rem;
   padding: clamp(.8rem,2vw,1.3rem);
   color: var(--home-ink);
   background: transparent;
@@ -117,7 +118,7 @@
 .index-page .scroll-top { background: var(--home-accent); }
 .index-page .scroll-top i { color: #fff; }
 @media (min-width: 62rem) {
-  .index-page .hero-panel { background: linear-gradient(90deg,rgba(255,255,255,.98),rgba(255,255,255,.94)); border-radius: .6rem; }
+  .index-page .hero-panel { background: linear-gradient(90deg,rgba(255,255,255,.94),rgba(255,255,255,.82)); border-radius: .6rem; }
 }
 @media (width < 62rem) {
   .index-page .site-header-inner { margin: .55rem .65rem 0 auto; padding: 0; min-height: 44px; }
@@ -125,11 +126,11 @@
   .index-page .header .mobile-nav-toggle { border-radius: .55rem; box-shadow: 0 2px 6px rgba(23,39,43,.07); }
   .index-page .header .navmenu ul { background: #fff; border: 1px solid #dce5e2; box-shadow: 0 5px 16px rgba(23,39,43,.09); }
   .index-page .header .navmenu a { font-size: .96rem; }
-  .index-page #hero { align-items: flex-end; padding: 4.5rem 0 clamp(2rem,7vh,4rem); }
-  .index-page .hero-neuron { inset: 0 0 auto; width: 100%; height: 68%; object-fit: contain; object-position: center top; }
-  .index-page .hero-overlay { background: linear-gradient(180deg,transparent 0%,transparent 34%,rgba(255,255,255,.25) 48%,#fff 69%); }
-  .index-page .hero-panel { max-width: 34rem; margin-inline: auto; padding: .85rem; background: rgba(255,255,255,.96); border-radius: .6rem; }
-  .index-page .hero .hero-role { min-height: 4.2em; }
+  .index-page #hero { align-items: flex-end; padding: 4rem 0 clamp(.65rem,2vh,1.3rem); }
+  .index-page .hero-neuron { inset: 0 0 auto; width: 100%; height: 86%; object-fit: cover; object-position: center 42%; }
+  .index-page .hero-overlay { background: linear-gradient(180deg,transparent 0%,transparent 58%,rgba(255,255,255,.18) 68%,rgba(255,255,255,.9) 84%,#fff 98%); }
+  .index-page .hero-panel { max-width: 34rem; margin-inline: auto; padding: .65rem .85rem; background: rgba(255,255,255,.91); border-radius: .6rem; }
+   .index-page .hero .hero-role { min-height: 2.8em; }
 }
 @media (max-width: 479px) {
   .index-page .hero-actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -138,6 +139,16 @@
 @media (max-width: 340px) {
   .index-page .hero-actions { grid-template-columns: 1fr; }
   .index-page .hero .hero-role { min-height: 5.6em; }
+}
+@media (min-width: 62rem) and (hover: none) and (pointer: coarse) {
+  .index-page .hero-neuron { width: 94%; height: 116%; top: -8%; }
+  .index-page .hero-panel { max-width: 27rem; }
+}
+@media (width < 62rem) and (orientation: landscape) {
+  .index-page #hero { align-items: center; padding: 4rem 0 1rem; }
+  .index-page .hero-neuron { inset: -5% 0 auto auto; width: 88%; height: 110%; object-fit: contain; object-position: center right; }
+  .index-page .hero-overlay { background: linear-gradient(90deg,#fff 0%,rgba(255,255,255,.88) 20%,rgba(255,255,255,.2) 47%,transparent 64%); }
+  .index-page .hero-panel { margin-inline: 0; max-width: 26rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .index-page .hero-action, .index-page .header a, .index-page .mobile-nav-toggle { transition: none; }
