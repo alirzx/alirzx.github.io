@@ -832,7 +832,7 @@ window.PORTFOLIO_PROJECTS = {
     "urlLabel": "Private product case study",
     "description": "A production-grade machine learning system for classifying network-connected devices into a hierarchical asset taxonomy. The design supports raw network logs such as Zeek, Nmap, and DHCP as well as engineered tabular features, then routes predictions through hierarchical classifiers for domain, category, asset type, and sector tags. The platform is designed for SOC enrichment, inventory intelligence, and operational security workflows where asset context matters for incident response. The broader product work includes asset identification and fingerprinting, representation learning, clustering, and research into usage forecasting, anomaly detection and UEBA. The classification and discovery engines form complementary components of the asset intelligence architecture.\n\nResearch directions include unsupervised representation learning and behavioral modeling; these are distinguished from implemented classification and discovery workflows.",
     "images": [
-      "assets/img/portfolio/data engineering.jpg"
+      "assets/img/portfolio/soorin_asset_intelligence.png"
     ],
     "cats": [
       "cyber",
@@ -846,7 +846,10 @@ window.PORTFOLIO_PROJECTS = {
       "Hierarchical ML"
     ],
     "organization": "Soorin Security",
-    "links": []
+    "links": [],
+    "imageAlt": [
+      "Soorin Asset Intelligence platform"
+    ]
   },
   "system3": {
     "title": "Jail Reporter: AI Video Analytics Platform",
