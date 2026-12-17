@@ -94,7 +94,7 @@
 }
 @media (min-width: 62rem) and (hover: hover) and (pointer: fine) {
   .index-page .hero-overlay {
-    background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 10%, rgba(255,255,255,.70) 22%, rgba(255,255,255,.12) 35%, transparent 46%);
+    background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 9%, rgba(255,255,255,.70) 19%, rgba(255,255,255,.12) 30%, transparent 40%);
   }
 }
 @media (width < 62rem) {
