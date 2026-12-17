@@ -64,6 +64,18 @@
   }
 }
 
+/* Keep About subheadings below the section heading at every width. */
+.about-page #about .content h3 {
+  font-size: clamp(1.25rem, 1.85vw, 1.375rem);
+  line-height: 1.25;
+}
+
+/* The shared mobile span rule should not shrink parts of section titles. */
+.about-page .section-title > div > span {
+  font-size: inherit;
+  line-height: inherit;
+}
+
   .certificate-item {
     padding: 20px;
     border-radius: 10px;
