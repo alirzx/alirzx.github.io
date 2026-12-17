@@ -274,13 +274,26 @@
     (() => {
       const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
       const videos = document.querySelectorAll('.hero-video[data-src]');
-      function startVideos() {
-        if (motion.matches || navigator.connection?.saveData) return;
+      let ready = false;
+      function syncVideos() {
+        const allowed = ready && !document.hidden && !motion.matches && !navigator.connection?.saveData;
         for (const video of videos) {
-          video.src = video.dataset.src;
+          if (!allowed) {
+            video.pause();
+            if ((motion.matches || navigator.connection?.saveData) && video.hasAttribute('src')) {
+              video.removeAttribute('src');
+              video.load();
+            }
+            continue;
+          }
+          if (!video.hasAttribute('src')) video.src = video.dataset.src;
           video.play().catch(() => {});
         }
       }
+      function startVideos() { ready = true; syncVideos(); }
+      document.addEventListener('visibilitychange', syncVideos);
+      motion.addEventListener?.('change', syncVideos);
+      navigator.connection?.addEventListener?.('change', syncVideos);
       if ('requestIdleCallback' in window) requestIdleCallback(startVideos, { timeout: 850 });
       else window.setTimeout(startVideos, 250);
     })();

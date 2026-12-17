@@ -204,6 +204,7 @@
           slide.className = 'swiper-slide';
           const photo = document.createElement('img');
           if (index > 0) photo.loading = 'lazy';
+          else { photo.loading = 'eager'; photo.fetchPriority = 'high'; }
           photo.decoding = 'async';
           photo.src = img;
           const maxWidth = project.imageMaxWidths?.[index];
