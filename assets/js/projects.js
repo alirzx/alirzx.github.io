@@ -956,7 +956,7 @@ window.PORTFOLIO_PROJECTS = {
     "date": "2026",
     "url": "",
     "urlLabel": "Private product case study",
-    "description": "A production-grade machine learning system for classifying network-connected devices into a hierarchical asset taxonomy. The design supports raw network logs such as Zeek, Nmap, and DHCP as well as engineered tabular features, then routes predictions through hierarchical classifiers for domain, category, asset type, and sector tags. The platform is designed for SOC enrichment, inventory intelligence, and operational security workflows where asset context matters for incident response. The broader product work includes asset identification and fingerprinting, representation learning, clustering, and research into usage forecasting, anomaly detection and UEBA. The classification and discovery engines form complementary components of the asset intelligence architecture.\n\nResearch directions include unsupervised representation learning and behavioral modeling; these are distinguished from implemented classification and discovery workflows.",
+    "description": "Soorin Asset Intelligence is a Soorin Security team product for discovering, classifying, and understanding network-connected assets. My contributions span Soorin Copilot and separate machine learning, deep learning, clustering, and user and entity behavior analytics (UEBA) work related to the product.",
     "images": [
       "assets/img/portfolio/soorin_asset_intelligence.png"
     ],
@@ -975,7 +975,60 @@ window.PORTFOLIO_PROJECTS = {
     "links": [],
     "imageAlt": [
       "Soorin Asset Intelligence platform"
-    ]
+    ],
+    "caseStudy": {
+      "heading": "Asset Intelligence case study",
+      "sections": [
+        {
+          "title": "Problem and goal",
+          "text": "An inventory can tell a security team a device exists without explaining what kind of asset it is or how it normally behaves. Asset Intelligence aims to turn scattered network observations into usable context for inventory review and security investigations."
+        },
+        {
+          "title": "Data and approach",
+          "text": "The component repositories describe two complementary approaches. Discovery groups assets by patterns in behavioral features derived from network telemetry, using clustering to surface similar devices. Classification uses network observations or structured features to assign more specific labels in a hierarchy, from a broad domain to a device type. These are different tasks: behavioral similarity is a clue, not proof of device identity or type."
+        },
+        {
+          "title": "My contributions",
+          "text": "I worked on Soorin Copilot in the Asset Intelligence context and on related ML and deep learning experiments for asset classification, behavioral clustering, and UEBA. Asset Intelligence is a team product, not a single repository that I own. Soorin Copilot is documented separately as its own project."
+        },
+        {
+          "title": "Evaluation and limits",
+          "text": "The discovery repository documents component-level model comparisons and validation on a small labeled set. That is not a benchmark of the full product. Incomplete telemetry, differences between networks, and rare device types can all affect classification. Forecasting and UEBA are related areas of investigation, not production capabilities established by this case study."
+        }
+      ],
+      "flow": {
+        "title": "From observations to asset context",
+        "caption": "Conceptual view of the discovery and classification work. It does not imply a single deployed pipeline.",
+        "steps": [
+          {
+            "label": "Observe",
+            "text": "Collect network observations or structured asset features."
+          },
+          {
+            "label": "Discover",
+            "text": "Group assets that show similar behavior."
+          },
+          {
+            "label": "Classify",
+            "text": "Estimate candidate device labels using a hierarchical taxonomy."
+          },
+          {
+            "label": "Review",
+            "text": "Use the resulting context to support inventory and investigation decisions."
+          }
+        ]
+      },
+      "references": [
+        {
+          "label": "Separate project: Soorin Copilot",
+          "url": "portfolio-details.html?project=soorin-copilot"
+        },
+        {
+          "label": "Related team product: Agentic SOC",
+          "url": "portfolio-details.html?project=agentic-soc"
+        }
+      ]
+    }
   },
   "system3": {
     "title": "Jail Reporter: AI Video Analytics Platform",
