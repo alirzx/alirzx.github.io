@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Deep Learning for EEG-Based Motor Imagery Classification: A 2016–2026 Decade Review | Alireza Hashemi</title>
+  <meta name="description" content="Under-review survey of EEG motor imagery classification research from 2016 to 2026.">
+
+
+
+
+
+
+
+
+
+
+  <meta name="keywords" content="EEG, Motor Imagery, BCI, Deep Learning, Literature Review">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css?v=academic-type" rel="stylesheet">
+
+  <style>
+    .services-list a {
+      display: block;
+      margin-bottom: 10px;
+      padding: 10px 15px;
+      border-radius: 5px;
+      background-color: #f5f5f5;
+      color: #333;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .services-list a.active,
+    .services-list a:hover {
+      background-color: #11d76e;
+      color: #fff;
+    }
+
+    .paper-section {
+      padding: 40px 0;
+    }
+
+    .mySwiper .swiper-slide img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+      cursor: pointer;
+    }
+
+    .mySwiper {
+      margin-bottom: 5px;
+    }
+
+    .paper-section p {
+      text-align: justify;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    @media (min-width: 992px) {
+      .mySwiper .swiper-slide img {
+        max-height: 350px;
+      }
+    }
+  </style>
+</head>
+
+<body class="service-details-page">
+
+<header id="header" class="header fixed-top">
+    <div class="site-header-inner">
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <button type="button" class="mobile-nav-toggle bi bi-list"
+          aria-label="Open navigation" aria-controls="site-navigation-links" aria-expanded="false"></button>
+        <ul id="site-navigation-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="services.html" aria-current="location">Publications</a></li>
+          <li><a href="portfolio.html">Projects</a></li>
+          <li><a href="Awards.html">Honors &amp; Awards</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main class="main">
+<div class="page-title"><div class="container page-intro"><h1>Deep Learning for EEG-Based Motor Imagery Classification: A 2016–2026 Decade Review</h1><p>Duc Thien Pham, Maryam Khoshkhooy Titkanlou, Alireza Hashemi, Kamyab Azizi, Mona Zarei, Behnam Arefi-Rad, Parisa Khatibi Damavandi, Roman Mouček<br>Research manuscript · Under review</p></div><nav class="breadcrumbs"><div class="container"><ol><li><a href="index.html">Home</a></li><li><a href="services.html">Publications</a></li><li class="current">Paper Details</li></ol></div></nav></div>
+<section id="service-details" class="service-details section"><div class="container"><div class="row gy-4"><div class="col-lg-4" data-aos="fade-up"><div class="services-list"><a href="#abstract" class="active">Overview &amp; Scope</a>
+<a href="#data">Datasets &amp; Benchmarks</a>
+<a href="#preprocessing">Signal Processing &amp; Representation</a>
+<a href="#method">Architecture Taxonomy</a>
+<a href="#results">Comparative Findings</a>
+<a href="#future">Challenges &amp; Future Directions</a>
+<a href="#related">Related Research</a></div></div><div class="col-lg-8" data-aos="fade-up"><section id="abstract" class="paper-section"><h3>Overview &amp; Scope</h3><p>This review synthesizes 144 studies spanning 2016–2026, examining non-invasive EEG motor imagery decoding from signal acquisition to application-oriented evaluation. It separates signal preparation, feature extraction and feature-space optimization before comparing classification architectures. Invasive recordings and non-motor-imagery paradigms fall outside its principal scope.</p></section>
+<section id="data" class="paper-section"><h3>Datasets &amp; Benchmarks</h3><p>BCI Competition IV-2a anchors the comparison: nine participants, 22 EEG channels, 250 Hz sampling and four imagery classes. Other benchmarks include IV-2b, PhysioNet, High-Gamma, Cho2017 and OpenBMI. The review also discusses newer clinical and multimodal datasets and the role of MOABB in standardized evaluation.</p></section>
+<section id="preprocessing" class="paper-section"><h3>Signal Processing &amp; Representation</h3><p>The survey organizes preprocessing around filtering and artifact management, trial segmentation, normalization, spatial and spectral transformations, and augmentation. It compares CSP/FBCSP, PSD and time-frequency descriptors with learned spatial-temporal representations. Channel selection and feature-space optimization are treated as distinct methodological decisions.</p></section>
+<section id="method" class="paper-section"><h3>Architecture Taxonomy</h3><p>The review examines convolutional, recurrent, temporal convolutional, attention-based, transformer, spiking, graph-based and hybrid approaches, alongside classical machine learning. It discusses trade-offs between representation capacity, temporal context, data requirements, computational cost and interpretability.</p></section>
+<section id="results" class="paper-section"><h3>Comparative Findings</h3><p>The literature synthesis identifies growing interest in attention and multi-scale representation learning. Reported metrics must be interpreted in the context of dataset, class count, preprocessing and evaluation protocol. Within-subject and cross-subject results are not interchangeable. This is a survey, not a new experimental classifier or pooled meta-analysis.</p></section>
+<section id="future" class="paper-section"><h3>Challenges &amp; Future Directions</h3><p>Persistent challenges include non-stationary EEG, inter-session and inter-subject variability, limited labeled data, calibration overhead and interpretability. The review highlights transfer learning, standardized cross-dataset testing, compact architectures and real-time evaluation for future BCI research.</p></section>
+<section id="related" class="paper-section"><h3>Related Research</h3><p><a href="pub2_details_page.html">SpiTranNet-LIF</a> is a separate published experimental study in the same research domain. This manuscript is under review; no journal acceptance or DOI is claimed. <a href="services.html">Back to publications</a>.</p></section></div></div></div></section></main>
+
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+  <i class="bi bi-arrow-up-short"></i>
+</a>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/js/main.js?v=compact-nav"></script>
+
+
+
+</body>
+</html>
