@@ -58,11 +58,22 @@
 }
 
 .about-page .about-profile-facts dt {
+  position: relative;
+  padding-inline-start: 1.375rem;
   font-weight: 700;
 }
 
+.about-page .about-profile-facts dt .bi {
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0;
+  color: var(--accent-color);
+  font-size: 0.875rem;
+  line-height: 1.55rem;
+}
+
 .about-page .about-profile-facts dd {
-  margin: 0.2rem 0 0;
+  margin: 0.2rem 0 0 1.375rem;
   overflow-wrap: anywhere;
 }
 
@@ -204,27 +215,27 @@
 <p><a href="resume.html">Professional experience</a> · <a href="portfolio.html">Projects</a> · <a href="services.html">Publications</a> · <a href="Awards.html">Honors and awards</a></p>
         <dl class="about-profile-facts">
           <div>
-            <dt>Current focus:</dt>
+            <dt><i class="bi bi-chevron-right" aria-hidden="true"></i>Current focus:</dt>
             <dd>Agentic AI, knowledge representation and multimodal learning</dd>
           </div>
           <div>
-            <dt>Location:</dt>
+            <dt><i class="bi bi-chevron-right" aria-hidden="true"></i>Location:</dt>
             <dd>Iran - Tehran</dd>
           </div>
           <div>
-            <dt>Education:</dt>
+            <dt><i class="bi bi-chevron-right" aria-hidden="true"></i>Education:</dt>
             <dd>B.Sc. in Software Engineering &amp; Technology</dd>
           </div>
           <div>
-            <dt>Research Interests:</dt>
+            <dt><i class="bi bi-chevron-right" aria-hidden="true"></i>Research Interests:</dt>
             <dd>Learning, reasoning, memory, computational neuroscience, mind and language.</dd>
           </div>
           <div>
-            <dt>Engineering approach:</dt>
+            <dt><i class="bi bi-chevron-right" aria-hidden="true"></i>Engineering approach:</dt>
             <dd>Reproducible evaluation, evidence-grounded outputs, and maintainable deployment.</dd>
           </div>
           <div>
-            <dt>Collaboration Status:</dt>
+            <dt><i class="bi bi-chevron-right" aria-hidden="true"></i>Collaboration Status:</dt>
             <dd>Open to research and engineering collaborations across AI and biomedical intelligence.</dd>
           </div>
         </dl>
