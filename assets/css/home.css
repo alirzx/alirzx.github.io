@@ -105,7 +105,10 @@
   .index-page .hero-overlay {
     background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 6%, rgba(255,255,255,.70) 13%, rgba(255,255,255,.12) 22%, transparent 28%);
   }
-  .index-page .hero .hero-text { inset-inline-start: -1rem; }
+  .index-page .hero .hero-text {
+    inset-inline-start: -1rem;
+    inset-block-start: clamp(-5rem, -7svh, -2rem);
+  }
   .index-page .hero-panel { max-width: 26rem; padding: clamp(.65rem,1.3vw,1.05rem); }
   .index-page .hero-panel h1 { font-size: clamp(1.7rem,3.3vw,2.55rem); }
   .index-page .hero .hero-role { font-size: clamp(1rem,1.6vw,1.08rem); }
