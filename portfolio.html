@@ -113,6 +113,115 @@
       text-decoration: none;
     }
 
+    /* Search shares the category controls' palette and focus treatment. */
+    .project-search {
+      width: min(100%, 34rem);
+      margin: 0 auto 1.2rem;
+    }
+
+    .project-search label {
+      display: block;
+      margin-bottom: .45rem;
+      color: #17241e;
+      font-size: .9rem;
+      font-weight: 650;
+    }
+
+    .project-search-field {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) 44px;
+      align-items: center;
+      gap: .65rem;
+      padding: .2rem .3rem .2rem .85rem;
+      border: 1px solid #9caca4;
+      border-radius: .55rem;
+      background: #fff;
+    }
+
+    .project-search-field:focus-within {
+      border-color: #006c45;
+      box-shadow: 0 0 0 3px #006c4526;
+    }
+
+    .project-search-field > .bi {
+      color: #315746;
+      line-height: 1;
+    }
+
+    .project-search-field input {
+      min-width: 0;
+      width: 100%;
+      min-height: 44px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #17241e;
+      font: inherit;
+      font-size: 1rem;
+    }
+
+    .project-search-field input:focus { outline: none; }
+    .project-search-field input::placeholder { color: #52635b; }
+    .project-search-field input::-webkit-search-cancel-button { display: none; }
+
+    .project-search-clear {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 0;
+      border-radius: .4rem;
+      background: transparent;
+      color: #234a37;
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
+
+    .project-search-clear:hover { background: #ecf5ef; }
+
+    .project-search-clear:focus-visible,
+    .project-search-reset:focus-visible {
+      outline: 2px solid #006c45;
+      outline-offset: -2px;
+    }
+
+    .project-search-clear[hidden],
+    .project-search-empty[hidden] { display: none; }
+
+    .project-count {
+      margin: .85rem 0 1.15rem;
+      color: #42584c;
+      font-size: .9rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .project-search-empty {
+      max-width: 34rem;
+      margin: 0 auto 1.5rem;
+      padding: 1.25rem 1rem;
+      border: 1px solid #bdc9c4;
+      border-radius: .55rem;
+      background: #f5f8f6;
+      color: #17241e;
+      text-align: center;
+    }
+
+    .project-search-empty p { margin: 0 0 .45rem; }
+
+    .project-search-reset {
+      min-height: 44px;
+      padding: .3rem .75rem;
+      border: 1px solid #9caca4;
+      border-radius: .4rem;
+      background: #fff;
+      color: #174e34;
+      font: inherit;
+      font-weight: 650;
+    }
+
+    .project-search-reset:hover { background: #ecf5ef; }
+
     /* One responsive grid. Titles and tags stay visible without hover. */
     .portfolio-page .portfolio .portfolio-filters {
       display: flex;
@@ -263,6 +372,14 @@
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio section" style="padding-top:100px;">
       <div class="container">
+        <form class="project-search" role="search" aria-label="Project catalog search">
+          <label for="project-search">Search projects</label>
+          <div class="project-search-field">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input id="project-search" type="search" name="q" placeholder="Try GraphRAG, EEG, or BiRefNet" autocomplete="off" autocapitalize="none" spellcheck="false" aria-controls="portfolio-container">
+            <button type="button" class="project-search-clear" id="project-search-clear" aria-label="Clear search" hidden><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+          </div>
+        </form>
         <ul class="portfolio-filters" aria-label="Project categories"><li><button type="button" data-filter="*" aria-pressed="true" aria-controls="portfolio-container">All Projects</button></li>
 <li><button type="button" data-filter=".filter-featured" aria-pressed="false" aria-controls="portfolio-container">Featured</button></li>
 <li><button type="button" data-filter=".filter-agent" aria-pressed="false" aria-controls="portfolio-container">Agentic AI &amp; LLMs</button></li>
@@ -275,8 +392,12 @@
 <li><button type="button" data-filter=".filter-nlp" aria-pressed="false" aria-controls="portfolio-container">NLP &amp; Document AI</button></li>
 <li><button type="button" data-filter=".filter-speech" aria-pressed="false" aria-controls="portfolio-container">Speech &amp; Audio</button></li>
 <li><button type="button" data-filter=".filter-gen" aria-pressed="false" aria-controls="portfolio-container">Generative AI</button></li>
-<li><button type="button" data-filter=".filter-infra" aria-pressed="false" aria-controls="portfolio-container">AI Infrastructure</button></li></ul><div class="mx-auto mb-3" style="max-width:480px"><label for="project-search" class="form-label">Search projects</label><input id="project-search" type="search" class="form-control" placeholder="Title, technology or domain"></div>
-        <p id="project-count" class="text-center" role="status">64 projects</p>
+<li><button type="button" data-filter=".filter-infra" aria-pressed="false" aria-controls="portfolio-container">AI Infrastructure</button></li></ul>
+        <p id="project-count" class="project-count text-center" role="status" aria-atomic="true">64 projects</p>
+        <div class="project-search-empty" id="project-search-empty" hidden>
+          <p>Try a different title, technology, or category.</p>
+          <button type="button" class="project-search-reset" id="project-search-reset">Show all projects</button>
+        </div>
 
         <div class="row gy-4" id="portfolio-container">
 <article class="col-lg-4 col-md-6 portfolio-item filter-agent filter-cyber filter-knowledge filter-infra filter-featured" data-project="agentic-soc" data-search="Agentic SOC Multi-agent security investigation Soorin Security Agentic AI &amp; LLMs · Cybersecurity AI · Knowledge Systems · AI Infrastructure Multi-agent systems Splunk GraphRAG DLP"><div class="portfolio-content h-100"><img class="project-media-cover" loading="lazy" decoding="async" src="assets/img/portfolio/agentic-soc/product-landing.png" alt="Agentic SOC product landing screen"><div class="portfolio-info"><h4>Agentic SOC</h4><p>Multi-agent security investigation</p><div class="project-tags"><span class="tag">Multi-agent systems</span><span class="tag">Splunk</span><span class="tag">GraphRAG</span><span class="tag">DLP</span></div><a class="details-link" href="portfolio-details.html?project=agentic-soc">Project details <i class="bi bi-arrow-up-right"></i></a> <a class="details-link" href="https://github.com/alirzx/Agentic_SOC" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-github"></i></a></div></div></article>
@@ -379,25 +500,56 @@
   const count = document.getElementById('project-count');
 
   const search = document.getElementById('project-search');
-  let active = buttons.find(button => button.dataset.filter === '*');
+  const clear = document.getElementById('project-search-clear');
+  const reset = document.getElementById('project-search-reset');
+  const empty = document.getElementById('project-search-empty');
+  const all = buttons.find(button => button.dataset.filter === '*');
+  const normalize = value => value.normalize('NFKC').toLowerCase();
+  const catalog = cards.map(card => [card, normalize(card.dataset.search)]);
+  let active = all;
+
   function showCategory(selected) {
     active = selected;
     const filter = selected.dataset.filter;
-    const query = search.value.trim().toLowerCase();
+    const terms = normalize(search.value).trim().split(/\s+/u).filter(Boolean);
     let visible = 0;
-    for (const card of cards) {
-      card.hidden = (filter !== '*' && !card.matches(filter)) || !card.dataset.search.toLowerCase().includes(query);
+    for (const [card, searchable] of catalog) {
+      card.hidden = (filter !== '*' && !card.matches(filter)) || !terms.every(term => searchable.includes(term));
       if (!card.hidden) visible++;
     }
     for (const button of buttons) button.setAttribute('aria-pressed', String(button === selected));
-    count.textContent = visible === 1 ? '1 project' : visible + ' projects';
+    clear.hidden = search.value.length === 0;
+    empty.hidden = visible !== 0;
+    const summary = visible === 0 ? 'No matching projects' : visible === 1 ? '1 project' : visible + ' projects';
+    if (count.textContent !== summary) count.textContent = summary;
   }
+
+  function clearSearch(selected = active) {
+    search.value = '';
+    search.focus({ preventScroll: true });
+    showCategory(selected);
+    const box = search.getBoundingClientRect();
+    const headerBottom = document.getElementById('header')?.getBoundingClientRect().bottom || 0;
+    if (box.top < headerBottom + 8 || box.bottom > window.innerHeight) {
+      search.scrollIntoView({ block: 'center', behavior: 'instant' });
+    }
+  }
+
+  search.form.addEventListener('submit', event => event.preventDefault());
   search.addEventListener('input', () => showCategory(active));
+  search.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && search.value) {
+      event.preventDefault();
+      clearSearch();
+    }
+  });
+  clear.addEventListener('click', () => clearSearch());
+  reset.addEventListener('click', () => clearSearch(all));
 
   for (const button of buttons) {
     button.addEventListener('click', () => showCategory(button));
   }
-  showCategory(buttons.find((button) => button.dataset.filter === '*'));
+  showCategory(all);
 
   for (const card of cards) {
     const image = card.querySelector('img');
