@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title description">
+<title id="title">Fideko profile architecture</title><desc id="description">Hermes Desktop hosts independent personal, accounting, and commercial profiles.</desc>
+<rect width="1200" height="750" fill="#101c29"/>
+<rect x="36" y="36" width="1128" height="678" rx="24" fill="none" stroke="#334858" stroke-width="2"/>
+<g font-family="system-ui, sans-serif">
+<text x="88" y="119" fill="#8de3c3" font-size="24" font-weight="700" letter-spacing="3">PROFILE ARCHITECTURE</text>
+<text x="84" y="232" fill="#f3f8fa" font-size="106" font-weight="700">Fideko</text>
+<text x="90" y="292" fill="#bfd1da" font-size="34">Personal &amp; business assistant</text>
+<rect x="88" y="353" width="1024" height="75" rx="13" fill="#25394b"/>
+<text x="600" y="401" fill="#f3f8fa" text-anchor="middle" font-size="34" font-weight="650">Hermes Desktop</text>
+<path d="M600 428v42M248 513v-43h704v43M600 470v43" stroke="#8de3c3" stroke-width="3" fill="none"/>
+<g fill="#1b2c3b" stroke="#567787" stroke-width="2">
+<rect x="88" y="513" width="320" height="106" rx="14"/><rect x="440" y="513" width="320" height="106" rx="14"/><rect x="792" y="513" width="320" height="106" rx="14"/>
+</g>
+<g fill="#f3f8fa" font-size="30" text-anchor="middle" font-weight="650"><text x="248" y="578">Personal Assistant</text><text x="600" y="578">Head Accountant</text><text x="952" y="578">Commercial Expert</text></g>
+</g></svg>

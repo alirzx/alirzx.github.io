@@ -1189,7 +1189,7 @@ window.PORTFOLIO_PROJECTS = {
     "urlLabel": "GitHub repository"
   },
   "business-assistant": {
-    "title": "Business Agentic Assistant",
+    "title": "Fideko: Business Agentic Assistant",
     "category": "Agentic AI & LLMs · Knowledge Systems · AI Infrastructure",
     "cats": [
       "agent",
@@ -1197,19 +1197,58 @@ window.PORTFOLIO_PROJECTS = {
       "infra",
       "featured"
     ],
-    "task": "Enterprise assistant and workflow automation",
-    "description": "An enterprise agentic assistant project exploring language-model interfaces, business context retrieval and tool-assisted workflows. The case study presents its purpose without disclosing private implementation details.",
+    "task": "Personal, accounting, and commercial workflows in Hermes Desktop",
+    "description": "Fideko extends the native Hermes Desktop runtime with three independent, owner-controlled profiles: a Personal Assistant for inbox and follow-up, a Head Accountant for scoped accounting data, and a Commercial Expert for quotations and supplier follow-up.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/fideko/profile-overview.svg"
+    ],
     "tags": [
-      "LLM",
-      "Enterprise agents",
-      "Automation"
+      "Hermes Desktop",
+      "MCP",
+      "Agent profiles",
+      "Workflow automation"
     ],
     "organization": "Enterprise AI",
-    "links": [],
-    "url": "",
-    "urlLabel": "Case study · source not publicly available"
+    "links": [
+      {
+        "label": "Fideko on GitHub",
+        "url": "https://github.com/alirzx/business_agentic_assistant"
+      }
+    ],
+    "url": "https://github.com/alirzx/business_agentic_assistant",
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Fideko architecture diagram: three independent profiles in Hermes Desktop"
+    ],
+    "caseStudy": {
+      "heading": "How Fideko works",
+      "sections": [
+        {
+          "title": "Profile responsibilities",
+          "text": "The Personal Assistant organizes inbox work, calendar briefs, and follow-up. The Head Accountant works with separately scoped accounting data. The Commercial Expert compares quotations and supports supplier follow-up."
+        },
+        {
+          "title": "Data and approach",
+          "text": "Hermes supplies the desktop shell, sessions, memory, scheduling, and gateway. Fideko adds profile instructions, scoped tool access, an authenticated operations API, audited task storage, and portable installers."
+        },
+        {
+          "title": "Testing and limits",
+          "text": "The project defaults to a synthetic mode. Live connectors require owner configuration and approval; payment, contract, procurement, and ledger writes are outside the supported workflows."
+        }
+      ],
+      "references": [
+        {
+          "label": "Project README",
+          "url": "https://github.com/alirzx/business_agentic_assistant/blob/master/README.md"
+        },
+        {
+          "label": "GitHub Releases",
+          "url": "https://github.com/alirzx/business_agentic_assistant/releases"
+        }
+      ],
+      "coverCaption": "Architecture diagram, not a product screenshot. It shows the three Fideko profiles hosted in Hermes Desktop."
+    }
   },
   "voxcell": {
     "title": "VoxCell",
