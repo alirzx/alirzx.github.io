@@ -111,7 +111,51 @@
 <a href="#method">Architecture Taxonomy</a>
 <a href="#results">Comparative Findings</a>
 <a href="#future">Challenges &amp; Future Directions</a>
-<a href="#related">Related Research</a></div></div><div class="col-lg-8" data-aos="fade-up"><section id="abstract" class="paper-section"><h3>Overview &amp; Scope</h3><p>This review synthesizes 144 studies spanning 2016–2026, examining non-invasive EEG motor imagery decoding from signal acquisition to application-oriented evaluation. It separates signal preparation, feature extraction and feature-space optimization before comparing classification architectures. Invasive recordings and non-motor-imagery paradigms fall outside its principal scope.</p></section>
+<a href="#related">Related Research</a></div></div><div class="col-lg-8" data-aos="fade-up">
+      <!-- Research figures: original uploaded assets -->
+      <div class="swiper mySwiper init-swiper mb-4" aria-label="EEG review research figures">
+        <script type="application/json" class="swiper-config">
+          {"loop":false,"autoHeight":true,"keyboard":{"enabled":true,"onlyInViewport":true},"navigation":{"nextEl":".swiper-button-next","prevEl":".swiper-button-prev"},"pagination":{"el":".swiper-pagination","clickable":true},"a11y":{"enabled":true}}
+        </script>
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <figure class="mb-0">
+              <a href="assets/img/figure1_reviewpaper.png" class="glightbox" data-gallery="paper3-gallery" data-title="EEG motor imagery review — Figure 1" aria-label="Enlarge review figure 1">
+                <img src="assets/img/figure1_reviewpaper.png" class="img-fluid" alt="EEG motor imagery review research illustration 1" fetchpriority="high" decoding="async">
+              </a>
+              <figcaption class="text-center small py-2">Figure 1 · EEG motor imagery decade review</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure class="mb-0">
+              <a href="assets/img/figure2_reviewpaper.png" class="glightbox" data-gallery="paper3-gallery" data-title="EEG motor imagery review — Figure 2" aria-label="Enlarge review figure 2">
+                <img src="assets/img/figure2_reviewpaper.png" class="img-fluid" alt="EEG motor imagery review research illustration 2" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="text-center small py-2">Figure 2 · EEG motor imagery decade review</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure class="mb-0">
+              <a href="assets/img/figure3_reviewpaper.png" class="glightbox" data-gallery="paper3-gallery" data-title="EEG motor imagery review — Figure 3" aria-label="Enlarge review figure 3">
+                <img src="assets/img/figure3_reviewpaper.png" class="img-fluid" alt="EEG motor imagery review research illustration 3" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="text-center small py-2">Figure 3 · EEG motor imagery decade review</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure class="mb-0">
+              <a href="assets/img/figure4_reviewpaper.png" class="glightbox" data-gallery="paper3-gallery" data-title="EEG motor imagery review — Figure 4" aria-label="Enlarge review figure 4">
+                <img src="assets/img/figure4_reviewpaper.png" class="img-fluid" alt="EEG motor imagery review research illustration 4" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="text-center small py-2">Figure 4 · EEG motor imagery decade review</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+      <section id="abstract" class="paper-section"><h3>Overview &amp; Scope</h3><p>This review synthesizes 144 studies spanning 2016–2026, examining non-invasive EEG motor imagery decoding from signal acquisition to application-oriented evaluation. It separates signal preparation, feature extraction and feature-space optimization before comparing classification architectures. Invasive recordings and non-motor-imagery paradigms fall outside its principal scope.</p></section>
 <section id="data" class="paper-section"><h3>Datasets &amp; Benchmarks</h3><p>BCI Competition IV-2a anchors the comparison: nine participants, 22 EEG channels, 250 Hz sampling and four imagery classes. Other benchmarks include IV-2b, PhysioNet, High-Gamma, Cho2017 and OpenBMI. The review also discusses newer clinical and multimodal datasets and the role of MOABB in standardized evaluation.</p></section>
 <section id="preprocessing" class="paper-section"><h3>Signal Processing &amp; Representation</h3><p>The survey organizes preprocessing around filtering and artifact management, trial segmentation, normalization, spatial and spectral transformations, and augmentation. It compares CSP/FBCSP, PSD and time-frequency descriptors with learned spatial-temporal representations. Channel selection and feature-space optimization are treated as distinct methodological decisions.</p></section>
 <section id="method" class="paper-section"><h3>Architecture Taxonomy</h3><p>The review examines convolutional, recurrent, temporal convolutional, attention-based, transformer, spiking, graph-based and hybrid approaches, alongside classical machine learning. It discusses trade-offs between representation capacity, temporal context, data requirements, computational cost and interpretability.</p></section>
