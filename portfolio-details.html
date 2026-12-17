@@ -18,12 +18,9 @@
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=scientific-nav-1" rel="stylesheet">
-  <link href="assets/css/media-gallery.css?v=1" rel="stylesheet">
+  <link href="assets/css/media-gallery.css?v=2" rel="stylesheet">
 </head>
 
 <body class="portfolio-details-page">
@@ -104,12 +101,10 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-
   <!-- Main JS File -->
   <script src="assets/js/main.js?v=performance-pass-1"></script>
-  <script src="assets/js/media-gallery.js?v=1"></script>
+  <script src="assets/js/resource-loader.js?v=1"></script>
+  <script src="assets/js/media-gallery.js?v=2"></script>
 
   <!-- Dynamic Content Loading Script -->
   <script src="assets/js/projects.js?v=performance-pass-1"></script>
@@ -206,7 +201,8 @@
           if (index > 0) photo.loading = 'lazy';
           else { photo.loading = 'eager'; photo.fetchPriority = 'high'; }
           photo.decoding = 'async';
-          photo.src = img;
+          if (index === 0) photo.src = img;
+          else photo.dataset.src = img;
           const maxWidth = project.imageMaxWidths?.[index];
           if (Number.isFinite(maxWidth) && maxWidth > 0) {
             photo.style.display = 'block';
@@ -214,7 +210,7 @@
             photo.style.maxWidth = maxWidth + 'px';
           }
           photo.alt = project.imageAlt?.[index] || (multiple ? project.title + ', image ' + (index + 1) : project.title);
-          if (multiple) {
+          if (multiple || project.images.length === 1) {
             const figure = document.createElement('figure');
             const view = document.createElement('a');
             view.href = img;
@@ -227,20 +223,17 @@
             const caption = document.createElement('figcaption');
             caption.className = 'media-gallery-caption';
             caption.textContent = project.imageCaptions?.[index] || project.imageAlt?.[index] || 'Project image ' + (index + 1);
-            figure.append(view, caption);
+            figure.append(view);
+            if (multiple) figure.append(caption);
             slide.append(figure);
           } else {
             slide.append(photo);
           }
           swiperWrapper.appendChild(slide);
         });
-        if (multiple && window.PortfolioMediaGallery) {
-          slider.setAttribute('aria-label', project.title + ' images');
-          slider.querySelector('.swiper-pagination').remove();
-          window.PortfolioMediaGallery.mount(slider, { dynamic: true });
-        } else {
-          new Swiper(slider, { slidesPerView: 'auto', pagination: { el: slider.querySelector('.swiper-pagination'), clickable: true } });
-        }
+        slider.setAttribute('aria-label', project.title + ' images');
+        slider.querySelector('.swiper-pagination').remove();
+        if (multiple) window.PortfolioMediaGallery.defer(slider);
       } else {
         document.querySelector('.portfolio-description').innerHTML = '<p>Project not found.</p>';
       }

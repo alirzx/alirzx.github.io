@@ -118,3 +118,10 @@
   outline: 2px solid var(--gallery-active);
   outline-offset: -2px;
 }
+
+/* A usable first figure before the carousel is downloaded; native links on failure. */
+.swiper:not(.swiper-initialized):not(.gallery-fallback) > .swiper-wrapper > .swiper-slide:not(:first-child) { display:none; }
+.swiper:not(.swiper-initialized) > .swiper-wrapper { display:block; }
+.swiper:not(.swiper-initialized) > .swiper-wrapper > .swiper-slide { width:100%; }
+.swiper:not(.swiper-initialized) img { max-width:100%; height:auto; }
+.gallery-fallback > .swiper-wrapper > .swiper-slide { display:block; margin-bottom:1rem; }

@@ -52,6 +52,7 @@
       const first = swiper.activeIndex || 0;
       const visible = cards ? Number(swiper.params.slidesPerView) || 1 : 1;
       const last = Math.min(first + visible, total);
+      for (let i = first; i < last; i++) activate(swiper.slides[i]);
       count.textContent = (last === first + 1 ? first + 1 : (first + 1) + '–' + last) + ' / ' + total;
 
       swiper.slides.forEach((slide, index) => {
@@ -113,11 +114,52 @@
       else swiper.slideNext();
     });
 
-    if (options.dynamic && typeof GLightbox === 'function') {
-      GLightbox({ selector: '#portfolio-image-gallery .media-gallery-open', touchNavigation: true, zoomable: true });
-    }
   }
 
-  window.PortfolioMediaGallery = { mount };
-  document.querySelectorAll('[data-media-gallery]').forEach((root) => mount(root));
+  function activate(root) {
+    root?.querySelectorAll('img[data-src]').forEach(img => {
+      img.loading = 'eager';
+      img.src = img.dataset.src;
+      delete img.dataset.src;
+    });
+  }
+
+  const scheduled = new WeakSet();
+  function defer(root) {
+    if (!root || scheduled.has(root)) return;
+    scheduled.add(root);
+    const start = () => {
+      activate(root.querySelector('.swiper-slide'));
+      window.SiteResources.carousel().then(() => mount(root)).catch(() => {
+        activate(root);
+        root.classList.add('gallery-fallback');
+      });
+    };
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          observer.disconnect();
+          start();
+        }
+      }, {rootMargin:'200px'});
+      observer.observe(root);
+    } else start();
+  }
+
+  let zoom, zoomPending;
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a.glightbox, a.media-gallery-open');
+    if (!link || zoom || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (!zoomPending) zoomPending = window.SiteResources.zoom().then(() => {
+      zoom = GLightbox({selector: 'a.glightbox, a.media-gallery-open', touchNavigation:true, zoomable:true});
+      return zoom;
+    }).catch(err => { zoomPending = null; throw err; });
+    zoomPending.then(instance => {
+      const links = [...document.querySelectorAll('a.glightbox, a.media-gallery-open')];
+      instance.openAt(links.indexOf(link));
+    }).catch(() => { location.href = link.href; });
+  });
+  window.PortfolioMediaGallery = { mount, defer };
+  document.querySelectorAll('[data-media-gallery]').forEach(defer);
 })();
