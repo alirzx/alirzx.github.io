@@ -110,7 +110,7 @@
         loop: true,
         typeSpeed: 46,
         backSpeed: 22,
-        backDelay: 1950,
+        backDelay: 1200,
         smartBackspace: false
       });
     }
