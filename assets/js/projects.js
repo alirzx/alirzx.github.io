@@ -1421,15 +1421,18 @@ window.PORTFOLIO_PROJECTS = {
       "cv",
       "infra"
     ],
-    "task": "Foreground segmentation",
-    "description": "A reusable computer vision module for separating foreground subjects from image backgrounds and integrating the operation into applications.",
+    "task": "BiRefNet Lite segmentation, transparent PNGs, and grayscale masks",
+    "description": "An AI SuperApp module that separates foreground subjects using BiRefNet Lite. The Persian right-to-left React interface supports drag-and-drop upload, before-and-after previews, adjustable edge softness, and download as a transparent PNG or grayscale mask. A containerized FastAPI service runs the model on CPU with ONNX Runtime.",
     "date": "Selected work",
-    "images": [],
-    "tags": [
-      "Segmentation",
-      "Image processing"
+    "images": [
+      "assets/img/portfolio/s2backgroundremoval.png"
     ],
-    "organization": "",
+    "tags": [
+      "BiRefNet Lite",
+      "ONNX Runtime",
+      "React"
+    ],
+    "organization": "AI SuperApp",
     "links": [
       {
         "label": "superApp_background_removal_module",
@@ -1437,7 +1440,30 @@ window.PORTFOLIO_PROJECTS = {
       }
     ],
     "url": "https://github.com/alirzx/superApp_background_removal_module",
-    "urlLabel": "GitHub repository"
+    "urlLabel": "GitHub repository",
+    "imageAlt": [
+      "Persian SuperApp background-removal interface with image preview and output settings"
+    ],
+    "caseStudy": {
+      "heading": "Background removal workflow",
+      "sections": [
+        {
+          "title": "From upload to cutout",
+          "text": "The interface sends the uploaded image to the FastAPI service. BiRefNet Lite estimates the foreground opacity, which the service resizes to the original image dimensions and returns as a grayscale mask or applies as the alpha channel of a PNG."
+        },
+        {
+          "title": "Deployment",
+          "text": "The React frontend and FastAPI backend run in separate containers. The model weights are pinned and checksum-verified before use. The screenshot documents the interface, not inference performance."
+        }
+      ],
+      "coverCaption": "Actual Persian-language frontend showing an uploaded sample and the output controls before processing.",
+      "references": [
+        {
+          "label": "Module repository and architecture",
+          "url": "https://github.com/alirzx/superApp_background_removal_module#architecture"
+        }
+      ]
+    }
   },
   "forecasting": {
     "title": "Time-Series Forecasting Module",
