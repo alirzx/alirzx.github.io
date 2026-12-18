@@ -108,9 +108,9 @@
         strings,
         contentType: 'null',
         loop: true,
-        typeSpeed: 46,
-        backSpeed: 22,
-        backDelay: 1200,
+        typeSpeed: 40,
+        backSpeed: 19,
+        backDelay: 950,
         smartBackspace: false
       });
     }
