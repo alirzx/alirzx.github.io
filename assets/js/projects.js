@@ -1382,10 +1382,7 @@ window.PORTFOLIO_PROJECTS = {
     "date": "Selected work",
     "images": [
       "assets/img/portfolio/voxcell/human-connectome.webp",
-      "assets/img/portfolio/voxcell/voxcell-banner.svg",
-      "assets/img/portfolio/voxcell/voxcell-mark.svg",
-      "assets/img/portfolio/voxcell/nih-whole-brain.webp",
-      "assets/img/portfolio/voxcell/nih-brain-lateral.webp"
+      "assets/img/portfolio/voxcell/nih-whole-brain.webp"
     ],
     "tags": [
       "Medical Imaging",
@@ -1399,22 +1396,13 @@ window.PORTFOLIO_PROJECTS = {
     "urlLabel": "Private source code",
     "imageAlt": [
       "Color-coded white matter pathways reconstructed from human imaging data",
-      "Original Voxcell banner with a conceptual brain imaging workflow",
-      "Original Voxcell logo with a volumetric imaging motif",
-      "Lateral 3D rendering of a human brain surface in multiple colors",
-      "Side-view anatomical illustration of a human brain"
+      "Lateral 3D rendering of a human brain surface in multiple colors"
     ],
     "imageCaptions": [
       "The Human Connectome by Andreashorn, CC BY-SA 4.0. Resized and converted to WebP. Illustrative cover, not Voxcell output.",
-      "Original Voxcell banner. Conceptual artwork, not a workstation screenshot.",
-      "Original Voxcell product mark.",
-      "NIH/NIMH whole-brain surface visualization made with SUMA. Public domain; not Voxcell output.",
-      "Brain Lateral by Ryan Kissinger, courtesy of NIAID. Public domain; not Voxcell output."
+      "NIH/NIMH whole-brain surface visualization made with SUMA. Public domain; not Voxcell output."
     ],
     "imageMaxWidths": [
-      null,
-      null,
-      260,
       null,
       null
     ],
@@ -1454,10 +1442,6 @@ window.PORTFOLIO_PROJECTS = {
         {
           "label": "NIH/NIMH SUMA whole-brain render (public domain)",
           "url": "https://commons.wikimedia.org/wiki/File:SumaLateral_Whole_Brain_Image_(23682213069).jpg"
-        },
-        {
-          "label": "NIH BioArt: Brain Lateral (public domain)",
-          "url": "https://bioart.niaid.nih.gov/bioart/60"
         }
       ]
     }
