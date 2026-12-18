@@ -50,7 +50,7 @@
 .index-page .hero-panel h1 {
   margin: 0;
   color: var(--home-ink);
-  font-size: clamp(1.85rem,3.8vw,2.85rem);
+  font-size: clamp(1.72rem,3.1vw,2.4rem);
   font-weight: 700;
   line-height: 1.12;
   overflow-wrap: anywhere;
@@ -110,7 +110,6 @@
     inset-block-start: calc(clamp(-6.75rem, -9.45svh, -2.7rem) - clamp(0px, 50svh - 190px, 55px) - clamp(0px, 112.5svh - 630px, 45px));
   }
   .index-page .hero-panel { max-width: 26rem; padding: clamp(.65rem,1.3vw,1.05rem); }
-  .index-page .hero-panel h1 { font-size: clamp(1.7rem,3.3vw,2.55rem); }
   .index-page .hero .hero-role { font-size: clamp(1rem,1.6vw,1.08rem); }
 }
 @media (width < 62rem) {
