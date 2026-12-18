@@ -1048,15 +1048,21 @@ window.PORTFOLIO_PROJECTS = {
     }
   },
   "system3": {
-    "title": "Jail Reporter: AI Video Analytics Platform",
-    "category": "Computer Vision · AI Infrastructure",
-    "task": "People tracking, line counting, face recognition, and emotion inference",
+    "title": "Bina Platform",
+    "category": "Computer Vision · Video Analytics",
+    "task": "Real-time panoramic video capture and modular computer vision analytics",
     "date": "2026",
     "url": "",
-    "urlLabel": "Private repository - available on request",
-    "description": "Jail Reporter is a modular AI video analytics platform for surveillance and forensic-style workflows. It combines YOLO-based person detection, multi-object tracking, line-based people counting, ArcFace identity recognition, and facial emotion inference behind operational Streamlit dashboards and CLI pipelines. The system is structured for offline and secure environments, with configurable thresholds, identity enrollment, and reusable processing modules.",
+    "urlLabel": "Baseline source link withheld pending a privacy review",
+    "description": "Bina is a team video-monitoring product developed at Hami System Sharif. The later system combined real-time panoramic capture from a six-fisheye-lens camera with modular computer vision. The earlier prototype, originally called Jail Reporter, shows how detection, tracking, counting and recognition were brought together in a single video workflow.",
     "images": [
-      "assets/img/portfolio/object1.jpeg"
+      "assets/img/portfolio/bina/dashboard-redacted.webp"
+    ],
+    "imageAlt": [
+      "Early Bina Streamlit dashboard with processing controls, counters and redacted video previews"
+    ],
+    "imageCaptions": [
+      "Early Streamlit prototype based on the repository screenshot. Video frames and the source filename were replaced for privacy; this is not the final Bina interface."
     ],
     "cats": [
       "cv",
@@ -1064,11 +1070,52 @@ window.PORTFOLIO_PROJECTS = {
     ],
     "tags": [
       "Video analytics",
+      "Panoramic imaging",
       "Object detection",
       "Tracking"
     ],
-    "organization": "Independent / selected research",
-    "links": []
+    "organization": "Hami System Sharif · Team product",
+    "links": [],
+    "caseStudy": {
+      "heading": "From a video analytics prototype to Bina",
+      "coverCaption": "Early Streamlit prototype based on the repository screenshot. Video frames and the source filename were replaced for privacy; this is not the final Bina interface.",
+      "sections": [
+        {
+          "title": "The monitoring problem",
+          "text": "Bina was designed to make wide-angle video easier to review. The camera and stitching layer produced a panoramic view, while the vision modules turned frames into overlays, counts and candidate events. Bina is the team product; the earlier repository documents a narrower software prototype."
+        },
+        {
+          "title": "Panoramic capture in later Bina",
+          "text": "The field setup used a camera with six fisheye lenses for real-time capture. A stitching stage combined the lens views into a panorama. This hardware and stitching stage belong to the later team system, not to the public baseline code. The baseline works with uploaded video and a local webcam. The related Insta360 Pro camera work is separate from the public analytics baseline."
+        },
+        {
+          "title": "People and object analytics",
+          "text": "The baseline uses YOLOv8 for person detection and SORT to maintain track IDs across frames. The original pipeline counts line crossings in both directions; the newer Streamlit workflow tracks entry and exit for a configurable region. OpenCV reads the input and writes annotated video."
+        },
+        {
+          "title": "Face and action modules",
+          "text": "The baseline includes face detection and alignment, ArcFace embeddings for optional identity matching, and an experimental facial-expression classifier. An action module classifies individual frames cropped around tracked people. These labels describe model outputs, not a person’s intent or emotional state."
+        },
+        {
+          "title": "Rules, event logging and review",
+          "text": "An experimental rules layer checks recent labels for a track and can flag a candidate incident. The uploaded-video path has SQLite incident logging, but track-level persistence is incomplete. The webcam path does not save incident records. The prototype dashboard supports selectable pipelines, annotated previews and video export."
+        },
+        {
+          "title": "Vision modules added later",
+          "text": "Later Bina work included dedicated vehicle plate detection and recognition, additional object-detection modules, segmentation and further recognition workflows. Those are part of the team product context; the baseline does not provide their implementations. The baseline already includes face detection and recognition, so those should not be described as later-only additions."
+        },
+        {
+          "title": "Evidence and limits",
+          "text": "The workflow cover illustrates the earlier pipeline, and the dashboard image shows its interface. Neither demonstrates the six-lens setup or production performance. End-to-end latency, accuracy and field operating metrics are not reported here."
+        }
+      ],
+      "references": [
+        {
+          "label": "Insta360 Pro camera integration",
+          "url": "https://github.com/alirzx/insta360pro"
+        }
+      ]
+    }
   },
   "system4": {
     "title": "XAUUSD Volatility Forecasting Platform",
