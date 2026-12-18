@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Voxcell: medical imaging intelligence</title>
+<desc id="desc">Original Voxcell product banner with its volumetric imaging icon, neural nodes, and a conceptual imaging workflow illustration</desc>
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081B32"/><stop offset=".64" stop-color="#102D4C"/><stop offset="1" stop-color="#153B52"/></linearGradient>
+  <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#64F3D2"/><stop offset="1" stop-color="#6EB7FF"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#2DC4C8" stop-opacity=".25"/><stop offset="1" stop-color="#2DC4C8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#panel)"/>
+<circle cx="1040" cy="145" r="240" fill="url(#glow)"/>
+<g stroke="#4A779B" stroke-width="1" opacity=".15">
+ <path d="M0 60h1200M0 120h1200M0 180h1200M0 240h1200M60 0v300M120 0v300M180 0v300M240 0v300M300 0v300M360 0v300M420 0v300M480 0v300M540 0v300M600 0v300M660 0v300M720 0v300M780 0v300M840 0v300M900 0v300M960 0v300M1020 0v300M1080 0v300M1140 0v300"/>
+</g>
+<g transform="translate(48 57)">
+ <rect width="126" height="126" rx="30" fill="#133959" stroke="#3C7591" stroke-width="1.5"/>
+ <path d="M29 58c0-22 15-35 34-35s34 13 34 35-15 39-34 45S29 79 29 58Z" fill="none" stroke="url(#signal)" stroke-width="4.5"/>
+ <path d="M33 60h19l11-24 15 45 10-21h7" fill="none" stroke="#7DF3DA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="63" cy="36" r="4" fill="#7DF3DA"/><circle cx="78" cy="81" r="4" fill="#70B3FF"/>
+</g>
+<text x="197" y="111" font-family="Inter,Arial,Helvetica,sans-serif" fill="#F2FAFF" font-size="58" font-weight="700" letter-spacing="5">VOXCELL</text>
+<text x="199" y="153" font-family="Inter,Arial,Helvetica,sans-serif" fill="#80E6DA" font-size="21" font-weight="600" letter-spacing="2">MEDICAL IMAGING INTELLIGENCE</text>
+<text x="199" y="196" font-family="Inter,Arial,Helvetica,sans-serif" fill="#C1D4E1" font-size="18">Imaging  ·  Deep Learning  ·  3D Visualization  ·  Multimodal AI</text>
+<g transform="translate(865 36)">
+ <rect x="0" y="0" width="286" height="228" rx="19" fill="#0C2038" stroke="#43748C" stroke-width="1.2"/>
+ <rect x="18" y="18" width="158" height="192" rx="13" fill="#102944" stroke="#31536F"/>
+ <g transform="translate(98 112)" fill="none" stroke-width="2">
+  <path d="M0-76C-37-76-59-48-59-10S-36 71 0 77C35 70 60 30 60-10S37-76 0-76Z" stroke="#6299B5" stroke-width="3"/>
+  <path d="M0-65C-27-60-43-36-43-5S-26 53 0 62C26 52 44 30 44-5S26-59 0-65Z" stroke="#5DD7CA" stroke-width="2.2" opacity=".83"/>
+  <path d="M-26-30Q5-45 25-14T8 29Q-3 44-19 29" stroke="#8EC8E6" stroke-width="2.1" opacity=".7"/>
+  <path d="M-12-20C7-38 24-21 17 1C10 20-13 21-16 1Z" fill="#53C6BB" fill-opacity=".23" stroke="#78E7D4" stroke-width="2.4"/>
+  <path d="M-9-18L7-7L15 14M7-7L22-22M7-7L-18 8" stroke="#A8F9EC" stroke-width="2.1"/>
+  <circle cx="-9" cy="-18" r="3.8" fill="#78E7D4"/><circle cx="7" cy="-7" r="3.8" fill="#78E7D4"/><circle cx="15" cy="14" r="3.8" fill="#78E7D4"/>
+ </g>
+ <rect x="190" y="19" width="78" height="27" rx="7" fill="#214A5C"/>
+ <text x="202" y="37" font-family="Arial,sans-serif" font-size="11" fill="#8CE7DA">MRI / 3D</text>
+ <path d="M190 78h71M190 90h44M190 125h71M190 137h58M190 172h71M190 184h51" stroke="#6790A9" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+ <circle cx="196" cy="61" r="5" fill="#69E2CE"/><circle cx="196" cy="108" r="5" fill="#6BB5FF"/><circle cx="196" cy="155" r="5" fill="#69E2CE"/>
+</g>
+<text x="49" y="271" font-family="Inter,Arial,Helvetica,sans-serif" font-size="12" fill="#6E9DB1" letter-spacing="1">ENGINEERED FOR A CLINICAL DEPLOYMENT PATHWAY · PRODUCT DEVELOPMENT BUILD</text>
+</svg>
+

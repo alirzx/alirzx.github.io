@@ -1371,26 +1371,96 @@ window.PORTFOLIO_PROJECTS = {
     }
   },
   "voxcell": {
-    "title": "VoxCell",
+    "title": "Voxcell: Multimodal AI for Neuroimaging",
     "category": "Medical AI · Computer Vision · Multimodal AI",
     "cats": [
       "medical",
       "cv"
     ],
-    "task": "Multimodal medical imaging platform",
-    "description": "VoxCell is a multimodal medical imaging platform focused on brain MRI analysis and computer vision workflows. The project explores integrated image review and model-assisted research workflows. It is a private research and prototyping project, not a clinically validated diagnostic product.",
+    "task": "Brain MRI analysis, 3D visualization, and a study-aware AI assistant",
+    "description": "Voxcell is my research and engineering platform for brain MRI. It combines 2D classification, saved 3D studies, interactive image review, and a vision-language assistant designed to answer questions about a selected image in a study. It is not a clinically validated diagnostic tool.",
     "date": "Selected work",
-    "images": [],
+    "images": [
+      "assets/img/portfolio/voxcell/human-connectome.webp",
+      "assets/img/portfolio/voxcell/voxcell-banner.svg",
+      "assets/img/portfolio/voxcell/voxcell-mark.svg",
+      "assets/img/portfolio/voxcell/nih-whole-brain.webp",
+      "assets/img/portfolio/voxcell/nih-brain-lateral.webp"
+    ],
     "tags": [
       "Medical Imaging",
       "Computer Vision",
       "Multimodal AI",
       "Brain MRI"
     ],
-    "organization": "Selected applied AI",
+    "organization": "Independent research and engineering",
     "links": [],
     "url": "",
-    "urlLabel": "Case study · source not publicly available"
+    "urlLabel": "Private source code",
+    "imageAlt": [
+      "Color-coded white matter pathways reconstructed from human imaging data",
+      "Original Voxcell banner with a conceptual brain imaging workflow",
+      "Original Voxcell logo with a volumetric imaging motif",
+      "Lateral 3D rendering of a human brain surface in multiple colors",
+      "Side-view anatomical illustration of a human brain"
+    ],
+    "imageCaptions": [
+      "The Human Connectome by Andreashorn, CC BY-SA 4.0. Resized and converted to WebP. Illustrative cover, not Voxcell output.",
+      "Original Voxcell banner. Conceptual artwork, not a workstation screenshot.",
+      "Original Voxcell product mark.",
+      "NIH/NIMH whole-brain surface visualization made with SUMA. Public domain; not Voxcell output.",
+      "Brain Lateral by Ryan Kissinger, courtesy of NIAID. Public domain; not Voxcell output."
+    ],
+    "imageMaxWidths": [
+      null,
+      null,
+      260,
+      null,
+      null
+    ],
+    "caseStudy": {
+      "heading": "From MRI images to a study-based workstation",
+      "sections": [
+        {
+          "title": "What I built",
+          "text": "I built Voxcell to bring image review and model-assisted research into the same workstation. It grew from a 2D brain MRI classification project into a platform that keeps the original study, reference annotations, and model-generated artifacts separate."
+        },
+        {
+          "title": "2D MRI classification",
+          "text": "The model pipeline compares 12 backbone configurations using fixed data splits and a held-out evaluation. A selected ResNeXt50 checkpoint was exported with its preprocessing and model metadata, then exercised locally on CPU. The runtime returns class probabilities and can produce a Grad-CAM visualization."
+        },
+        {
+          "title": "3D imaging and segmentation workflows",
+          "text": "The workstation validates NIfTI volumes, saves studies, and supports axial, coronal, and sagittal views, mask overlays, volumetric measurements, and interactive 3D surfaces. Background jobs track inference progress and failures. Expert reference masks and model predictions remain separate; validated segmentation weights are not bundled."
+        },
+        {
+          "title": "Study-aware imaging assistant",
+          "text": "The vision-language workflow lets a user choose a saved study and preview the slice, region, or 3D render supplied to the assistant. Responses can stream in the workstation. The mock provider was tested; real MedGemma inference is not yet verified."
+        },
+        {
+          "title": "Research status and next steps",
+          "text": "Voxcell is a research prototype, not a tool for diagnosis or treatment. The next steps are real-model evaluation, independent imaging validation, and agentic workflows that can coordinate study review and analysis."
+        }
+      ],
+      "references": [
+        {
+          "label": "The Human Connectome, Andreashorn (cover source)",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Human_Connectome.png"
+        },
+        {
+          "label": "Cover adaptation license: CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "label": "NIH/NIMH SUMA whole-brain render (public domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:SumaLateral_Whole_Brain_Image_(23682213069).jpg"
+        },
+        {
+          "label": "NIH BioArt: Brain Lateral (public domain)",
+          "url": "https://bioart.niaid.nih.gov/bioart/60"
+        }
+      ]
+    }
   },
   "sentiment": {
     "title": "Persian Sentiment Analysis",

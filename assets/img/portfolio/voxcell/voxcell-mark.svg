@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Voxcell medical imaging mark</title>
+<desc id="desc">Teal and blue volumetric imaging contour with a connected neural pathway inside a rounded square</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091D37"/><stop offset="1" stop-color="#14365A"/></linearGradient>
+  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#46F0CE"/><stop offset="1" stop-color="#57A9FF"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="124" height="124" rx="29" fill="url(#bg)" stroke="#34648D" stroke-width="2"/>
+<path d="M32 57c0-21 14-33 32-33s32 12 32 33-14 41-32 47S32 78 32 57Z" fill="none" stroke="url(#stroke)" stroke-width="4.5"/>
+<path d="M37 60h17l11-21 12 42 10-18h7" fill="none" stroke="#63E9DC" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 27v17M64 83v19M34 66h-8M102 66h-8" stroke="#659ACB" stroke-width="2" opacity=".65"/>
+<circle cx="65" cy="39" r="4" fill="#7FF5E2"/><circle cx="77" cy="81" r="4" fill="#65AAFF"/>
+<circle cx="26" cy="66" r="2.5" fill="#60CDE9"/><circle cx="102" cy="66" r="2.5" fill="#60CDE9"/>
+</svg>
+
