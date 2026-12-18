@@ -16,6 +16,7 @@
     const total = track.children.length;
     const cards = root.dataset.galleryLayout === 'cards';
     const label = root.getAttribute('aria-label') || 'Image gallery';
+    const item = cards ? 'certificate' : 'image';
     root.classList.add('media-gallery', cards ? 'media-gallery--cards' : 'media-gallery--figures');
     if (!root.hasAttribute('aria-label')) root.setAttribute('aria-label', label);
     root.setAttribute('role', 'region');
@@ -32,7 +33,7 @@
     controls.setAttribute('aria-label', label + ' controls');
     const prev = element('button', 'media-gallery-arrow');
     const next = element('button', 'media-gallery-arrow');
-    [[prev, 'Previous image', '‹'], [next, 'Next image', '›']].forEach(([button, name, glyph]) => {
+    [[prev, 'Previous ' + item, '←'], [next, 'Next ' + item, '→']].forEach(([button, name, glyph]) => {
       button.type = 'button';
       button.setAttribute('aria-label', name);
       const icon = element('span', '', glyph);
@@ -43,8 +44,21 @@
     const count = element('span', 'media-gallery-counter');
     count.setAttribute('aria-live', 'polite');
     count.setAttribute('aria-atomic', 'true');
-    const dots = element('div', 'media-gallery-dots');
-    center.append(count, dots);
+    const jump = element('select', 'media-gallery-jump');
+    jump.setAttribute('aria-label', 'Jump to ' + item);
+    const prompt = element('option', '', 'Jump to…');
+    prompt.value = '';
+    jump.append(prompt);
+    Array.from(track.children).forEach((slide, index) => {
+      const description = (slide.querySelector('figcaption, h3')?.textContent ||
+        slide.querySelector('img')?.alt || '').trim().replace(/\s+/g, ' ');
+      const caption = description.length > 78 ? description.slice(0, 77) + '…' : description;
+      const option = element('option', '', caption ?
+        (index + 1) + '. ' + caption : item.charAt(0).toUpperCase() + item.slice(1) + ' ' + (index + 1));
+      option.value = String(index);
+      jump.append(option);
+    });
+    center.append(count, jump);
     controls.append(prev, center, next);
     root.append(controls);
 
@@ -53,7 +67,7 @@
       const visible = cards ? Number(swiper.params.slidesPerView) || 1 : 1;
       const last = Math.min(first + visible, total);
       for (let i = first; i < last; i++) activate(swiper.slides[i]);
-      count.textContent = (last === first + 1 ? first + 1 : (first + 1) + '–' + last) + ' / ' + total;
+      count.textContent = (last === first + 1 ? first + 1 : (first + 1) + '–' + last) + ' of ' + total;
 
       swiper.slides.forEach((slide, index) => {
         const shown = index >= first && index < last;
@@ -83,26 +97,19 @@
         disabledClass: 'media-gallery-arrow-disabled',
         lockClass: 'media-gallery-arrow-locked'
       },
-      pagination: {
-        el: dots,
-        clickable: true,
-        bulletClass: 'media-gallery-dot',
-        bulletActiveClass: 'media-gallery-dot-active',
-        lockClass: 'media-gallery-dots-locked',
-        renderBullet(index, className) {
-          return '<button type="button" class="' + className + '" aria-label="Go to image ' + (index + 1) + '"></button>';
-        }
-      },
       a11y: {
         enabled: true,
-        prevSlideMessage: 'Previous image',
-        nextSlideMessage: 'Next image',
-        paginationBulletMessage: 'Go to image {{index}}',
+        prevSlideMessage: 'Previous ' + item,
+        nextSlideMessage: 'Next ' + item,
         slideLabelMessage: '{{index}} of {{slidesLength}}',
         scrollOnFocus: false,
         wrapperLiveRegion: false
       },
       on: { init: sync, slideChange: sync, resize: sync, breakpoint: sync, imagesReady: sync }
+    });
+    jump.addEventListener('change', () => {
+      if (jump.value !== '') swiper.slideTo(Number(jump.value));
+      jump.value = '';
     });
     track.addEventListener('load', () => { if (!cards) swiper.updateAutoHeight(); }, true);
     root.addEventListener('keydown', (event) => {
