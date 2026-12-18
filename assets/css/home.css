@@ -59,7 +59,7 @@
   min-height: 2.8em;
   margin: .7rem 0 0;
   color: #394840;
-  font-size: clamp(1rem,1.8vw,1.18rem);
+  font-size: clamp(0.9rem, 0.82rem + 0.22vw, 1rem);
   line-height: 1.4;
   overflow-wrap: anywhere;
 }
@@ -130,7 +130,6 @@
     inset-block-start: calc(clamp(-6.75rem, -9.45svh, -2.7rem) - clamp(0px, 50svh - 190px, 55px) - clamp(0px, 112.5svh - 630px, 45px));
   }
   .index-page .hero-panel { max-width: 26rem; padding: clamp(.65rem,1.3vw,1.05rem); }
-  .index-page .hero .hero-role { font-size: clamp(1rem,1.6vw,1.08rem); }
 }
 @media (width < 62rem) {
   .index-page #hero { align-items: flex-end; padding: 4rem 0 clamp(.65rem,2vh,1.3rem); }
