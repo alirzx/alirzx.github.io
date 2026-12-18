@@ -23,7 +23,6 @@
     const isOpen = () => menuToggle.getAttribute('aria-expanded') === 'true';
     const setOpen = (open) => {
       menuToggle.setAttribute('aria-expanded', String(open));
-      menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
       menuToggle.classList.toggle('bi-list', !open);
       menuToggle.classList.toggle('bi-x', open);
     };
