@@ -86,7 +86,27 @@
 .index-page .hero-action-primary:hover { color: #fff; background: var(--home-accent-hover); }
 .index-page .hero-action:focus-visible { outline: 2px solid var(--home-accent); outline-offset: 3px; }
 .index-page .footer { background: #fff; color: #52635f; border-top: 1px solid #e4ebe7; }
+.index-page .footer .home-footer-tagline {
+  max-inline-size: 62ch;
+  margin: 0 auto 1rem;
+  color: var(--home-ink);
+  font-size: clamp(1rem, 0.94rem + 0.35vw, 1.125rem);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.index-page .footer :is(.copyright, .credits) {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.index-page .footer .copyright { padding-top: 0.75rem; }
+.index-page .footer .copyright span {
+  font-size: inherit;
+  line-height: inherit;
+}
+.index-page .footer .credits { padding-top: 0.2rem; }
 .index-page .footer a { color: var(--home-accent); }
+.index-page .footer .credits a { text-decoration: underline; }
 .index-page .scroll-top { background: var(--home-accent); }
 .index-page .scroll-top i { color: #fff; }
 @media (min-width: 62rem) {
