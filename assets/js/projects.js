@@ -1371,14 +1371,14 @@ window.PORTFOLIO_PROJECTS = {
     }
   },
   "voxcell": {
-    "title": "Voxcell: Multimodal AI for Neuroimaging",
+    "title": "Connectixn: Multimodal AI for Neuroimaging",
     "category": "Medical AI · Computer Vision · Multimodal AI",
     "cats": [
       "medical",
       "cv"
     ],
     "task": "Brain MRI analysis, 3D visualization, and a study-aware AI assistant",
-    "description": "Voxcell is my research and engineering platform for brain MRI. It combines 2D classification, saved 3D studies, interactive image review, and a vision-language assistant designed to answer questions about a selected image in a study. It is not a clinically validated diagnostic tool.",
+    "description": "Connectixn is my research and engineering platform for brain MRI. It combines 2D classification, saved 3D studies, interactive image review, and a vision-language assistant designed to answer questions about a selected image in a study. It is not a clinically validated diagnostic tool.",
     "date": "Selected work",
     "images": [
       "assets/img/portfolio/voxcell/human-connectome.webp",
@@ -1399,8 +1399,8 @@ window.PORTFOLIO_PROJECTS = {
       "Lateral 3D rendering of a human brain surface in multiple colors"
     ],
     "imageCaptions": [
-      "The Human Connectome by Andreashorn, CC BY-SA 4.0. Resized and converted to WebP. Illustrative cover, not Voxcell output.",
-      "NIH/NIMH whole-brain surface visualization made with SUMA. Public domain; not Voxcell output."
+      "The Human Connectome by Andreashorn, CC BY-SA 4.0. Resized and converted to WebP. Illustrative cover, not Connectixn output.",
+      "NIH/NIMH whole-brain surface visualization made with SUMA. Public domain; not Connectixn output."
     ],
     "imageMaxWidths": [
       null,
@@ -1411,7 +1411,7 @@ window.PORTFOLIO_PROJECTS = {
       "sections": [
         {
           "title": "What I built",
-          "text": "I built Voxcell to bring image review and model-assisted research into the same workstation. It grew from a 2D brain MRI classification project into a platform that keeps the original study, reference annotations, and model-generated artifacts separate."
+          "text": "I built Connectixn to bring image review and model-assisted research into the same workstation. It grew from a 2D brain MRI classification project into a platform that keeps the original study, reference annotations, and model-generated artifacts separate."
         },
         {
           "title": "2D MRI classification",
@@ -1427,7 +1427,7 @@ window.PORTFOLIO_PROJECTS = {
         },
         {
           "title": "Research status and next steps",
-          "text": "Voxcell is a research prototype, not a tool for diagnosis or treatment. The next steps are real-model evaluation, independent imaging validation, and agentic workflows that can coordinate study review and analysis."
+          "text": "Connectixn is a research prototype, not a tool for diagnosis or treatment. The next steps are real-model evaluation, independent imaging validation, and agentic workflows that can coordinate study review and analysis."
         }
       ],
       "references": [
