@@ -1381,6 +1381,7 @@ window.PORTFOLIO_PROJECTS = {
     "description": "Connectixn is my research and engineering platform for brain MRI. It combines 2D classification, saved 3D studies, interactive image review, and a vision-language assistant designed to answer questions about a selected image in a study. It is not a clinically validated diagnostic tool.",
     "date": "Selected work",
     "images": [
+      "assets/img/portfolio/voxcell/star-of-neurons.webp",
       "assets/img/portfolio/voxcell/human-connectome.webp",
       "assets/img/portfolio/voxcell/nih-whole-brain.webp"
     ],
@@ -1395,14 +1396,17 @@ window.PORTFOLIO_PROJECTS = {
     "url": "",
     "urlLabel": "Private source code",
     "imageAlt": [
+      "Fluorescence microscopy of a human cell-derived neurospheroid",
       "Color-coded white matter pathways reconstructed from human imaging data",
       "Lateral 3D rendering of a human brain surface in multiple colors"
     ],
     "imageCaptions": [
-      "The Human Connectome by Andreashorn, CC BY-SA 4.0. Resized and converted to WebP. Illustrative cover, not Connectixn output.",
+      "A Star of Neurons by Madalena Simões-Abade, CC BY-SA 4.0. Resized and converted to WebP. Illustrative microscopy, not Connectixn output.",
+      "The Human Connectome by Andreashorn, CC BY-SA 4.0. Resized and converted to WebP. Illustrative scientific image, not Connectixn output.",
       "NIH/NIMH whole-brain surface visualization made with SUMA. Public domain; not Connectixn output."
     ],
     "imageMaxWidths": [
+      null,
       null,
       null
     ],
@@ -1432,11 +1436,15 @@ window.PORTFOLIO_PROJECTS = {
       ],
       "references": [
         {
-          "label": "The Human Connectome, Andreashorn (cover source)",
+          "label": "A Star of Neurons, Madalena Simões-Abade (cover source)",
+          "url": "https://commons.wikimedia.org/wiki/File:A_Star_of_Neurons,_Uma_Estrela_de_Neur%C3%B3nios.jpg"
+        },
+        {
+          "label": "The Human Connectome, Andreashorn (image source)",
           "url": "https://commons.wikimedia.org/wiki/File:The_Human_Connectome.png"
         },
         {
-          "label": "Cover adaptation license: CC BY-SA 4.0",
+          "label": "Image adaptation license: CC BY-SA 4.0",
           "url": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
