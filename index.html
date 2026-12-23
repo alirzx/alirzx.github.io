@@ -33,7 +33,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=nav-polish-1" rel="stylesheet">
-  <link href="assets/css/home.css?v=compact-hero-role" rel="stylesheet">
+  <link href="assets/css/home.css?v=hero-pause-1" rel="stylesheet">
 </head>
 
 
@@ -78,9 +78,17 @@
           <h1>Alireza Hashemi</h1>
           <p class="hero-role">
             <span class="visually-hidden">AI Research and Engineering</span>
-            <span aria-hidden="true">I’m <span class="typed"
+            <span class="hero-role-text" aria-hidden="true">I’m <span class="typed"
               data-typed-items="an AI Research Engineer|an Applied ML Engineer|an Agentic AI &amp; Knowledge Systems Engineer|a Multimodal AI Researcher|a Biomedical AI Researcher"
               data-typed-separator="|">an AI Research Engineer</span></span>
+            <button type="button" class="hero-typing-toggle" data-hero-typing-toggle
+              aria-label="Pause typing animation" title="Pause typing animation" hidden>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path data-typing-pause-icon d="M5.5 3.5v9m5-9v9"/>
+                <path data-typing-play-icon d="M5 3l8 5-8 5z" hidden/>
+              </svg>
+            </button>
           </p>
           <div class="hero-actions">
             <a class="hero-action hero-action-primary" href="portfolio.html">View Projects</a>
@@ -115,7 +123,7 @@
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js?v=nav-polish-1"></script>
+  <script src="assets/js/main.js?v=hero-pause-1"></script>
 
   <!-- Playback for the disabled animated background.
   <script>

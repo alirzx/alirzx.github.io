@@ -94,25 +94,64 @@
    * Init typed.js
    */
   const selectTyped = document.querySelector('.typed');
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (selectTyped && !reducedMotion && typeof Typed === 'function') {
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (selectTyped && typeof Typed === 'function') {
     const separator = selectTyped.dataset.typedSeparator || ',';
     const strings = (selectTyped.dataset.typedItems || '')
       .split(separator).map((item) => item.trim()).filter(Boolean);
+    const typingToggle = document.querySelector('[data-hero-typing-toggle]');
+    const pauseIcon = typingToggle?.querySelector('[data-typing-pause-icon]');
+    const playIcon = typingToggle?.querySelector('[data-typing-play-icon]');
+    let typedInstance = null;
+    let activeIndex = 0;
+    let paused = false;
 
-    if (strings.length) {
+    function startTyping() {
+      if (typedInstance || !strings.length || motionPreference.matches || paused) return;
+      const offset = activeIndex;
+      const orderedTitles = strings.slice(offset).concat(strings.slice(0, offset));
       // Attributes decode &amp; to "&". Render titles as text, not HTML entities.
       selectTyped.textContent = '';
-      new Typed(selectTyped, {
-        strings,
+      typedInstance = new Typed(selectTyped, {
+        strings: orderedTitles,
         contentType: 'null',
         loop: true,
         typeSpeed: 40,
         backSpeed: 19,
         backDelay: 950,
-        smartBackspace: false
+        smartBackspace: false,
+        preStringTyped: (position) => { activeIndex = (offset + position) % strings.length; }
       });
     }
+
+    function stopTyping() {
+      // Destroy the active timer and cursor rather than racing the vendor's
+      // deferred pause state on rapid repeated presses. Keep a complete title.
+      typedInstance?.destroy();
+      typedInstance = null;
+      selectTyped.textContent = strings[activeIndex] || strings[0] || selectTyped.textContent;
+    }
+
+    function syncTyping() {
+      if (!strings.length) return;
+      if (motionPreference.matches || paused) stopTyping();
+      else startTyping();
+      if (typingToggle) {
+        typingToggle.hidden = motionPreference.matches;
+        const label = paused ? 'Resume typing animation' : 'Pause typing animation';
+        typingToggle.setAttribute('aria-label', label);
+        typingToggle.title = label;
+        if (pauseIcon) pauseIcon.hidden = paused;
+        if (playIcon) playIcon.hidden = !paused;
+      }
+    }
+
+    typingToggle?.addEventListener('click', () => {
+      paused = !paused;
+      syncTyping();
+    });
+    motionPreference.addEventListener?.('change', syncTyping);
+    syncTyping();
   }
 
   /**

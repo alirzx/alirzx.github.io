@@ -38,3 +38,49 @@ for(const opts of [{reduced:true},{available:false}]){
  assert.equal(fallback.content,titles[0]);assert.equal(fallback.schedule.length,0);
 }
 console.log('Verified all rotating titles, 40/19 ms typing and erasing settings, the 950 ms hold, and static fallbacks.');
+
+// Exercise the actual bundled Typed.js lifecycle, including rapid presses.
+function runPauseControl() {
+ const timers=new Map();let id=0,content=titles[0];
+ const listeners=new Map(), attrs=new Map(), iconPause={},iconPlay={};
+ const btn={
+  hidden:true,
+  querySelector:s=>s.includes('pause')?iconPause:iconPlay,
+  addEventListener:(type,fn)=>listeners.set(type,fn),
+  setAttribute:(name,value)=>attrs.set(name,value),
+ };
+ const motion={matches:false,addEventListener:(type,fn)=>listeners.set('motion:'+type,fn)};
+ const el={tagName:'SPAN',dataset:{typedItems:titles.join('|'),typedSeparator:'|'},getAttribute(){return null},parentNode:{insertBefore(){}},nextSibling:null};
+ for(const prop of ['textContent','innerHTML'])Object.defineProperty(el,prop,{get:()=>content,set:t=>{content=t}});
+ const makeNode=()=>({setAttribute(){},classList:{add(){},remove(){}},appendChild(){}});
+ const doc={querySelector:s=>s==='.typed'?el:s==='[data-hero-typing-toggle]'?btn:null,createElement:makeNode,head:makeNode(),body:makeNode(),createTextNode:()=>({})};
+ const clear=t=>timers.delete(t);
+ const ctx=vm.createContext({document:doc,window:{matchMedia:()=>motion},setTimeout:(fn,d=0)=>{timers.set(++id,{fn,d});return id},clearTimeout:clear,clearInterval:clear});
+ vm.runInContext(vendor,ctx);vm.runInContext(block,ctx);
+ const step=()=>{assert.equal(timers.size,1,'one active Typed.js timer');const [key,{fn}]=timers.entries().next().value;timers.delete(key);fn()};
+ const click=()=>listeners.get('click')();
+ assert.equal(btn.hidden,false);
+ assert.equal(attrs.get('aria-label'),'Pause typing animation');
+ click(); // Pause before the initial character arrives.
+ assert.equal(timers.size,0);
+ assert.equal(content,titles[0]);
+ assert.equal(attrs.get('aria-label'),'Resume typing animation');
+ assert.equal(iconPause.hidden,true);
+ assert.equal(iconPlay.hidden,false);
+ click();step();step();
+ click();assert.equal(timers.size,0);assert.ok(titles.includes(content),'full title while paused');
+ click();step();click();assert.equal(timers.size,0,'rapid toggle leaves no stale timer');
+ click();
+ motion.matches=true;listeners.get('motion:change')();
+ assert.equal(timers.size,0);
+ assert.equal(btn.hidden,true);
+ assert.ok(titles.includes(content));
+ motion.matches=false;listeners.get('motion:change')();
+ assert.equal(timers.size,1);
+ assert.equal(btn.hidden,false);
+ assert.equal(attrs.get('aria-label'),'Pause typing animation');
+}
+runPauseControl();
+assert.match(home, /data-hero-typing-toggle[\s\S]*?aria-label="Pause typing animation"[^>]+hidden/);
+assert.match(fs.readFileSync('assets/css/home.css','utf8'), /\.hero-typing-toggle:focus-visible/);
+console.log('Verified pause/resume, quick toggles, cursor cleanup, and reduced-motion changes.');
